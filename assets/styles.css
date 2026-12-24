@@ -123,3 +123,79 @@ th, td { border: 1px solid var(--line); padding: 0.5rem; text-align: left; verti
   .home-grid { grid-template-columns: 1fr; }
   h1 { font-size: 1.7rem; }
 }
+
+/* Larger text and high contrast reading mode (toggle in the header, saved in localStorage) */
+.reading-toggle {
+  background: #fff;
+  color: var(--teal-dark);
+  border: 2px solid #fff;
+  font-weight: 700;
+  padding: 0.45rem 0.8rem;
+}
+.reading-toggle[aria-pressed="true"] { background: #ffd84d; color: #000; border-color: #000; }
+html.reading-mode { font-size: 125%; }
+html.reading-mode body { background: #fff; color: #000; }
+html.reading-mode {
+  --ink: #000;
+  --muted: #1a1a1a;
+  --line: #000;
+  --teal: #003d4d;
+  --teal-dark: #000;
+  --focus: #b30000;
+}
+html.reading-mode a { color: #00308f; text-decoration: underline; }
+html.reading-mode .site-header { background: #000; border-bottom: 3px solid #ffd84d; }
+html.reading-mode .nav a, html.reading-mode .brand { color: #fff; }
+html.reading-mode .banner { background: #fff7cc; border-bottom: 2px solid #000; }
+html.reading-mode .card, html.reading-mode .stat, html.reading-mode .signup,
+html.reading-mode .sponsor, html.reading-mode .search-panel, html.reading-mode .faq details,
+html.reading-mode .class-actions, html.reading-mode .class-summary { border: 2px solid #000; }
+html.reading-mode .pill { background: #fff; border: 1px solid #000; color: #000; }
+html.reading-mode button, html.reading-mode .button { background: #003d4d; color: #fff; border: 2px solid #000; }
+html.reading-mode .reading-toggle { background: #fff; color: #000; }
+html.reading-mode .reading-toggle[aria-pressed="true"] { background: #ffd84d; color: #000; }
+html.reading-mode input, html.reading-mode select { border: 2px solid #000; color: #000; background: #fff; }
+
+/* Class page tools: save, calendar, print */
+.class-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 1rem 0;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.class-actions button, .class-actions .button {
+  border: 2px solid var(--teal-dark);
+  font-weight: 650;
+  min-height: 2.75rem;
+}
+.class-actions button.secondary { background: #fff; color: var(--teal-dark); }
+.class-actions button[aria-pressed="true"] { background: var(--gold); color: #fff; border-color: var(--gold); }
+.class-actions .action-status { flex-basis: 100%; margin: 0; color: var(--muted); }
+.class-actions .action-status:empty { display: none; }
+.saved-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+.saved-tools button { border: 2px solid var(--teal-dark); }
+.saved-tools button.secondary { background: #fff; color: var(--teal-dark); }
+
+/* Plain-language class summary (visible Q&A) */
+.class-summary { margin: 1.25rem 0; padding: 0.5rem 1rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.class-summary h2 { font-size: 1.35rem; }
+.class-summary dt { font-weight: 700; margin-top: 0.6rem; }
+.class-summary dd { margin: 0.15rem 0 0; }
+.related-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+
+@media print {
+  .site-header, .banner, .site-footer, .class-actions, .saved-tools, .skip, .search-panel, .pager, form { display: none !important; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  a { color: #000; }
+  .card, .class-summary { border: 1px solid #000; break-inside: avoid; }
+  .print-note { display: block !important; }
+}
+.print-note { display: none; }
+
+/* Keep the hidden attribute effective on buttons (Save/Calendar/Print/reading toggle stay hidden until JS enables them) */
+[hidden] { display: none !important; }

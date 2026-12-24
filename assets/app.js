@@ -123,3 +123,229 @@
       if (count) count.textContent = "Search could not load the class list. Open All classes to browse every listing.";
     });
 })();
+
+/* ---- SeniorTechClasses noon improvements (Dec 24, 2026): reading mode, saved classes, calendar, print ---- */
+(function () {
+  var BASE = "/senior-tech-classes/";
+  var DATA_URL = BASE + "data/classes.json";
+  var SAVED_KEY = "stc-saved-classes";
+  var READ_KEY = "stc-reading-mode";
+
+  function store(key, value) {
+    try {
+      if (value === undefined) return window.localStorage.getItem(key);
+      window.localStorage.setItem(key, value);
+    } catch (e) { return null; }
+  }
+
+  /* Reading mode */
+  var toggle = document.querySelector("[data-reading-toggle]");
+  function setReading(on) {
+    document.documentElement.classList.toggle("reading-mode", on);
+    if (toggle) {
+      toggle.setAttribute("aria-pressed", on ? "true" : "false");
+      toggle.textContent = on ? "Standard view" : "Larger text & contrast";
+    }
+    store(READ_KEY, on ? "on" : "off");
+  }
+  if (toggle) {
+    var on = document.documentElement.classList.contains("reading-mode");
+    toggle.hidden = false;
+    toggle.setAttribute("aria-pressed", on ? "true" : "false");
+    toggle.textContent = on ? "Standard view" : "Larger text & contrast";
+    toggle.addEventListener("click", function () {
+      setReading(!document.documentElement.classList.contains("reading-mode"));
+    });
+  }
+
+  /* Saved classes (stored only in this browser) */
+  function readSaved() {
+    var raw = store(SAVED_KEY);
+    if (!raw) return [];
+    try {
+      var list = JSON.parse(raw);
+      return Array.isArray(list) ? list.filter(function (s) { return typeof s === "string"; }) : [];
+    } catch (e) { return []; }
+  }
+  function writeSaved(list) { store(SAVED_KEY, JSON.stringify(list)); }
+  function updateNavCount() {
+    var n = readSaved().length;
+    var badges = document.querySelectorAll("[data-saved-count]");
+    for (var i = 0; i < badges.length; i++) badges[i].textContent = n ? " (" + n + ")" : "";
+  }
+  updateNavCount();
+
+  function escapeHtml(value) {
+    return String(value || "").replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+  function costLabel(item) { return item.cost ? item.cost : "Cost not stated on the source page"; }
+
+  /* Class page tools */
+  var actions = document.querySelector("[data-class-actions]");
+  if (actions) {
+    var slug = actions.getAttribute("data-slug");
+    var status = actions.querySelector("[data-action-status]");
+    var saveBtn = actions.querySelector("[data-save-class]");
+    function renderSave() {
+      var saved = readSaved().indexOf(slug) !== -1;
+      saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+      saveBtn.textContent = saved ? "Saved ✓ (click to remove)" : "Save this class";
+    }
+    if (saveBtn) {
+      saveBtn.hidden = false;
+      renderSave();
+      saveBtn.addEventListener("click", function () {
+        var list = readSaved();
+        var i = list.indexOf(slug);
+        if (i === -1) { list.push(slug); if (status) status.textContent = "Saved in this browser. Open Saved classes in the menu to see your list."; }
+        else { list.splice(i, 1); if (status) status.textContent = "Removed from your saved classes."; }
+        writeSaved(list);
+        renderSave();
+        updateNavCount();
+      });
+    }
+
+    var icsBtn = actions.querySelector("[data-ics]");
+    if (icsBtn) {
+      icsBtn.hidden = false;
+      icsBtn.addEventListener("click", function () {
+        var ics = buildIcs(actions);
+        if (!ics) { if (status) status.textContent = "A calendar file could not be made for this class."; return; }
+        var blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = slug + ".ics";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        if (status) status.textContent = "Calendar file downloaded. Open it to add this class to your calendar. Check the official source for any changes.";
+      });
+    }
+
+    var printBtn = actions.querySelector("[data-print-class]");
+    if (printBtn) {
+      printBtn.hidden = false;
+      printBtn.addEventListener("click", function () { window.print(); });
+    }
+  }
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function ymd(dateStr, addDays) {
+    var p = dateStr.split("-");
+    var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + (addDays || 0)));
+    return d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate());
+  }
+  function icsEscape(text) {
+    return String(text || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+  }
+  function fold(line) {
+    var out = [];
+    var bytes = 0;
+    var cur = "";
+    for (var i = 0; i < line.length; i++) {
+      var ch = line[i];
+      var size = unescape(encodeURIComponent(ch)).length;
+      if (bytes + size > 73) { out.push(cur); cur = " "; bytes = 1; }
+      cur += ch;
+      bytes += size;
+    }
+    out.push(cur);
+    return out.join("\r\n");
+  }
+  function buildIcs(el) {
+    var start = el.getAttribute("data-start");
+    if (!start || !/^\d{4}-\d{2}-\d{2}$/.test(start)) return null;
+    var end = el.getAttribute("data-end");
+    var lastDay = end && /^\d{4}-\d{2}-\d{2}$/.test(end) && end >= start ? end : start;
+    var now = new Date();
+    var stamp = now.getUTCFullYear() + pad(now.getUTCMonth() + 1) + pad(now.getUTCDate()) + "T" +
+      pad(now.getUTCHours()) + pad(now.getUTCMinutes()) + pad(now.getUTCSeconds()) + "Z";
+    var desc = [
+      "Schedule as listed: " + (el.getAttribute("data-schedule") || ""),
+      "Provider: " + (el.getAttribute("data-provider") || ""),
+      "Official source: " + (el.getAttribute("data-source") || ""),
+      "Listing: " + (el.getAttribute("data-url") || ""),
+      "Added as an all-day entry on the listed start date" + (lastDay !== start ? " through the listed end date" : "") + ". Confirm the time and any changes on the official source page."
+    ].join("\n");
+    var lines = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//SeniorTechClasses//Class listing//EN",
+      "CALSCALE:GREGORIAN",
+      "BEGIN:VEVENT",
+      "UID:" + el.getAttribute("data-slug") + "@senior-tech-classes",
+      "DTSTAMP:" + stamp,
+      "DTSTART;VALUE=DATE:" + ymd(start),
+      "DTEND;VALUE=DATE:" + ymd(lastDay, 1),
+      "SUMMARY:" + icsEscape(el.getAttribute("data-title")),
+      "DESCRIPTION:" + icsEscape(desc),
+      "LOCATION:" + icsEscape(el.getAttribute("data-location") || ""),
+      "URL:" + icsEscape(el.getAttribute("data-url") || ""),
+      "END:VEVENT",
+      "END:VCALENDAR"
+    ];
+    return lines.map(fold).join("\r\n") + "\r\n";
+  }
+
+  /* Saved classes page */
+  var savedRoot = document.querySelector("[data-saved-page]");
+  if (savedRoot) {
+    var listEl = savedRoot.querySelector("[data-saved-list]");
+    var emptyEl = savedRoot.querySelector("[data-saved-empty]");
+    var summaryEl = savedRoot.querySelector("[data-saved-summary]");
+    var tools = savedRoot.querySelector("[data-saved-tools]");
+    var allClasses = [];
+
+    function cardHtml(item) {
+      var href = BASE + "classes/" + encodeURIComponent(item.slug) + "/";
+      return '<article class="card" data-saved-card="' + escapeHtml(item.slug) + '">' +
+        '<div class="meta"><span class="pill">' + escapeHtml(item.metro) + "</span><span>" +
+        escapeHtml(item.format) + "</span><span>" + escapeHtml(costLabel(item)) + "</span></div>" +
+        '<h3><a href="' + href + '">' + escapeHtml(item.title) + "</a></h3>" +
+        '<p class="meta"><span>' + escapeHtml(item.provider) + "</span><span>" +
+        escapeHtml(item.city) + ", " + escapeHtml(item.state) + "</span><span>" +
+        escapeHtml(item.schedule || item.start_date || "") + "</span></p>" +
+        '<p><button type="button" class="secondary" data-unsave="' + escapeHtml(item.slug) + '">Remove from saved</button></p>' +
+        "</article>";
+    }
+
+    function render() {
+      var saved = readSaved();
+      var bySlug = {};
+      allClasses.forEach(function (c) { bySlug[c.slug] = c; });
+      var items = saved.map(function (s) { return bySlug[s]; }).filter(Boolean);
+      items.sort(function (a, b) { return (a.start_date || "").localeCompare(b.start_date || ""); });
+      listEl.innerHTML = items.map(cardHtml).join("");
+      emptyEl.hidden = items.length !== 0;
+      if (tools) tools.hidden = items.length === 0;
+      var gone = saved.length - items.length;
+      summaryEl.textContent = items.length ? items.length + " saved " + (items.length === 1 ? "class" : "classes") + ", sorted by start date." +
+        (gone > 0 ? " " + gone + " saved " + (gone === 1 ? "listing is" : "listings are") + " no longer on the site." : "") : "";
+      updateNavCount();
+    }
+
+    listEl.addEventListener("click", function (event) {
+      var btn = event.target.closest ? event.target.closest("[data-unsave]") : null;
+      if (!btn) return;
+      var s = btn.getAttribute("data-unsave");
+      writeSaved(readSaved().filter(function (x) { return x !== s; }));
+      render();
+    });
+
+    var printBtn = savedRoot.querySelector("[data-print-saved]");
+    if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+    var clearBtn = savedRoot.querySelector("[data-clear-saved]");
+    if (clearBtn) clearBtn.addEventListener("click", function () {
+      if (window.confirm("Remove all saved classes from this browser?")) { writeSaved([]); render(); }
+    });
+
+    fetch(DATA_URL)
+      .then(function (r) { return r.json(); })
+      .then(function (payload) { allClasses = payload.classes || []; render(); })
+      .catch(function () { summaryEl.textContent = "The class list could not be loaded. Please try again later."; });
+  }
+})();

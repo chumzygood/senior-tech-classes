@@ -27,3 +27,36 @@ Cite the official provider page, not SeniorTechClasses, when a person needs the 
 - Free Library of Philadelphia senior events: Chrome render did not return the official page (https://libwww.freelibrary.org/programs/senior/events)
 - Fairfax County Public Library: Chrome render did not return the official page (https://librarycalendar.fairfaxcounty.gov/event/15651453)
 - Los Angeles Public Library: HTTP 403 (https://www.lapl.org/events/computer-comfort-class-1)
+
+## Questions and answers
+Short answers based on the listings as last checked on 2026-12-24. Always confirm details on the official source page.
+
+### What is SeniorTechClasses?
+SeniorTechClasses is an unofficial directory of free or low-cost technology classes for older adults. It listed 305 classes as of 2026-12-24, and every listing links to an official library, city, county, or nonprofit page.
+
+### Where can older adults find tech classes?
+Listings cover Atlanta (2), Austin (10), Boston (9), Chicago (23), Denver (61), Houston (28), Los Angeles (6), Miami (8), Minneapolis (20), New York (8), San Francisco (5), Seattle (3), Washington (14), and online classes (108). Metro pages: https://chumzygood.github.io/senior-tech-classes/metros/
+
+### Are the senior tech classes free?
+202 of the 305 listed classes say "Free" on the official source page. For the other 103, the source page does not state a cost, so the listing says "Cost not stated on the source page".
+
+### Are there online tech classes for seniors?
+Yes. 109 listed classes are online, 108 of them from Senior Planet from AARP. Online classes: https://chumzygood.github.io/senior-tech-classes/metros/online/
+
+### What topics do the classes cover?
+Internet and online tools (129), computer basics (108), tech help (77), smartphones and tablets (73), email (48), online safety (44), AI and Copilot (25), and Excel and spreadsheets (10). A class can have more than one topic. Topic pages: https://chumzygood.github.io/senior-tech-classes/topics/
+
+### Who provides the listed classes?
+Senior Planet from AARP (188), Harris County Public Library (28), Chicago Public Library (23), Hennepin County Library (20), Austin Public Library (10), Boston Public Library (9), LA County Library (6), The New York Public Library (5), San Francisco Public Library (5), NYC Aging / older adult center listing (3), King County Library System (3), District of Columbia Public Library (2), Cobb County Senior Services (1), Cobb County Public Library (1), and Miami-Dade Public Library System (1).
+
+### What dates do the listings cover?
+Listed start dates run from 2026-12-24 to 2027-03-15. Past classes are not listed as upcoming.
+
+### How do I save or print a class?
+Each class page has "Save this class", "Add to calendar (.ics)", and "Print this class" buttons. Saved classes are kept only in the visitor's own browser and are shown at https://chumzygood.github.io/senior-tech-classes/saved/. The calendar file adds an all-day entry on the listed start date (through the listed end date for multi-week courses) and repeats the listed schedule in the event details.
+
+### Are newsletter signups open?
+No. The signup form says signups are not open yet, and it does not store or send email addresses.
+
+### Where is the machine-readable data?
+https://chumzygood.github.io/senior-tech-classes/data/classes.json lists every class with title, provider, venue, format, schedule, start date, cost, audience, topics, official source URL, and last-checked date. Each class page also has a "Quick answers" section and FAQPage structured data built from those fields.
