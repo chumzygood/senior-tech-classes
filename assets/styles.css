@@ -199,3 +199,10 @@ html.reading-mode input, html.reading-mode select { border: 2px solid #000; colo
 
 /* Keep the hidden attribute effective on buttons (Save/Calendar/Print/reading toggle stay hidden until JS enables them) */
 [hidden] { display: none !important; }
+
+/* stc-growth-2026-12-24 */
+.browse-links { margin: 1.25rem 0; }
+.browse-links h2 { font-size: 1.25rem; margin: 0.75rem 0 0.5rem; }
+.link-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0 0 0.75rem; }
+.link-chips a { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; }
+.link-chips a:hover, .link-chips a:focus { text-decoration: underline; }
