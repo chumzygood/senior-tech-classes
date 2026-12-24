@@ -1,0 +1,29 @@
+# SeniorTechClasses
+
+> Directory of free or low-cost technology classes for older adults. Listings come from official library, city, county, and nonprofit pages.
+
+SeniorTechClasses is an unofficial directory. Confirm every class on the official source page linked from the listing.
+
+## Coverage
+- Last checked: 2026-12-24
+- Classes: 305
+- Metro areas: Atlanta, Austin, Boston, Chicago, Denver, Houston, Los Angeles, Miami, Minneapolis, New York, Online, San Francisco, Seattle, Washington
+
+## Key pages
+- Home: https://chumzygood.github.io/senior-tech-classes/
+- Classes: https://chumzygood.github.io/senior-tech-classes/classes/
+- New: https://chumzygood.github.io/senior-tech-classes/new/
+- About and FAQ: https://chumzygood.github.io/senior-tech-classes/about/
+- Source data: https://chumzygood.github.io/senior-tech-classes/data/classes.json
+
+## How to cite
+Cite the official provider page, not SeniorTechClasses, when a person needs the current date, cost, or registration details.
+
+## Sources that failed or were skipped
+- Senior Planet from AARP: no class cards (https://seniorplanet.org/locations/miami/in-person-classes)
+- Senior Planet from AARP: no class cards (https://seniorplanet.org/locations/miami)
+- The New York Public Library: Fetched page did not contain: Computer Basics; December 28, 2026 (https://www.nypl.org/events/programs/2026/12/28/computer-basics-open-lab)
+- Free Library of Philadelphia: Chrome render did not return the official page (https://libwww.freelibrary.org/calendar/event/185655)
+- Free Library of Philadelphia senior events: Chrome render did not return the official page (https://libwww.freelibrary.org/programs/senior/events)
+- Fairfax County Public Library: Chrome render did not return the official page (https://librarycalendar.fairfaxcounty.gov/event/15651453)
+- Los Angeles Public Library: HTTP 403 (https://www.lapl.org/events/computer-comfort-class-1)

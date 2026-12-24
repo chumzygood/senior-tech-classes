@@ -1,0 +1,599 @@
+{
+  "checked": "2026-12-24",
+  "sources": [
+    {
+      "name": "Chicago Public Library search: Senior Planet",
+      "url": "https://chipublib.bibliocommons.com/v2/events?q=Senior%20Planet",
+      "status": "ok",
+      "detail": "parsed 7 event links; kept senior technology classes after opening each event page",
+      "records": 5,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chicago Public Library search: Computer Literacy Class",
+      "url": "https://chipublib.bibliocommons.com/v2/events?q=Computer%20Literacy%20Class",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 9,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chicago Public Library search: Computer Basics Class",
+      "url": "https://chipublib.bibliocommons.com/v2/events?q=Computer%20Basics%20Class",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 3,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Chicago Public Library search: Computer Basics",
+      "url": "https://chipublib.bibliocommons.com/v2/events?q=Computer%20Basics",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 6,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Boston Public Library search: Silver Tech",
+      "url": "https://bpl.bibliocommons.com/v2/events?q=Silver%20Tech",
+      "status": "ok",
+      "detail": "parsed 6 event links; kept senior technology classes after opening each event page",
+      "records": 6,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Boston Public Library search: Older Adults computer",
+      "url": "https://bpl.bibliocommons.com/v2/events?q=Older%20Adults%20computer",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 3,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Harris County Public Library search: Basic Computer Classes",
+      "url": "https://hcpl.bibliocommons.com/v2/events?q=Basic%20Computer%20Classes",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 15,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Harris County Public Library search: older adults computer",
+      "url": "https://hcpl.bibliocommons.com/v2/events?q=older%20adults%20computer",
+      "status": "ok",
+      "detail": "parsed 6 event links; kept senior technology classes after opening each event page",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Harris County Public Library search: Computer Basics",
+      "url": "https://hcpl.bibliocommons.com/v2/events?q=Computer%20Basics",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 3,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Harris County Public Library search: Senior Adults computer",
+      "url": "https://hcpl.bibliocommons.com/v2/events?q=Senior%20Adults%20computer",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 9,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Hennepin County Library search: Tech Help for Seniors",
+      "url": "https://hclib.bibliocommons.com/v2/events?q=Tech%20Help%20for%20Seniors",
+      "status": "ok",
+      "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
+      "records": 20,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "King County Library System search: Tech Help for Seniors",
+      "url": "https://kcls.bibliocommons.com/v2/events?q=Tech%20Help%20for%20Seniors",
+      "status": "ok",
+      "detail": "parsed 3 event links; kept senior technology classes after opening each event page",
+      "records": 3,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Fulton County Library System search: Computer Class for Seniors",
+      "url": "https://fulcolibrary.bibliocommons.com/v2/events?q=Computer%20Class%20for%20Seniors",
+      "status": "ok",
+      "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Fulton County Library System search: Computer Lab for Seniors",
+      "url": "https://fulcolibrary.bibliocommons.com/v2/events?q=Computer%20Lab%20for%20Seniors",
+      "status": "ok",
+      "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Fulton County Library System search: seniors computer",
+      "url": "https://fulcolibrary.bibliocommons.com/v2/events?q=seniors%20computer",
+      "status": "ok",
+      "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/classes",
+      "status": "ok",
+      "detail": "Rendered official class calendar; kept technology classes for older adults",
+      "records": 108,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/locations/colorado/in-person-classes",
+      "status": "ok",
+      "detail": "Rendered official class calendar; kept technology classes for older adults",
+      "records": 36,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/locations/colorado/multi-week-courses",
+      "status": "ok",
+      "detail": "Rendered official class calendar; kept technology classes for older adults",
+      "records": 25,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/locations/miami/in-person-classes",
+      "status": "failed",
+      "detail": "no class cards",
+      "records": 0,
+      "http_status": null,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/locations/miami",
+      "status": "failed",
+      "detail": "no class cards",
+      "records": 0,
+      "http_status": null,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/locations/miami/multi-week-courses",
+      "status": "ok",
+      "detail": "Rendered official class calendar; kept technology classes for older adults",
+      "records": 7,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Senior Planet from AARP",
+      "url": "https://seniorplanet.org/locations/montgomery-county/in-person-classes",
+      "status": "ok",
+      "detail": "Rendered official class calendar; kept technology classes for older adults",
+      "records": 12,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The New York Public Library",
+      "url": "https://www.nypl.org/events/programs/2027/01/02/computer-basics-new-york-cares",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The New York Public Library",
+      "url": "https://www.nypl.org/events/programs/2027/01/05/computer-class-level-i",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The New York Public Library",
+      "url": "https://www.nypl.org/events/programs/2027/01/05/tech-connect-learn-type-and-use-mouse",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The New York Public Library",
+      "url": "https://www.nypl.org/events/programs/2027/01/27/computer-basics-0",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The New York Public Library",
+      "url": "https://www.nypl.org/events/programs/2027/01/26/person-excel-beginners",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "The New York Public Library",
+      "url": "https://www.nypl.org/events/programs/2026/12/28/computer-basics-open-lab",
+      "status": "failed",
+      "detail": "Fetched page did not contain: Computer Basics; December 28, 2026",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "San Francisco Public Library",
+      "url": "https://sfpl.org/events/2027/01/15/tutorial-tech-fridays-older-adults",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "San Francisco Public Library",
+      "url": "https://sfpl.org/events/2027/02/05/tutorial-tech-fridays-older-adults",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "San Francisco Public Library",
+      "url": "https://sfpl.org/events/2027/01/22/tutorial-drop-tech-support-older-adults",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "San Francisco Public Library",
+      "url": "https://sfpl.org/events/2027/02/19/workshop-smartphone-class-older-adults-60",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "San Francisco Public Library",
+      "url": "https://sfpl.org/events/2027/02/26/workshop-cantonese-tablet-and-smartphone-class-older-adults",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Miami-Dade Public Library System",
+      "url": "https://mdpls.org/event/18236117",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "District of Columbia Public Library",
+      "url": "https://dclibrary.libnet.info/event/18061538",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "District of Columbia Public Library",
+      "url": "https://dclibrary.libnet.info/event/18094628",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "NYC Aging / older adult center listing",
+      "url": "https://dftavirtualprogramfinder.cityofnewyork.us/events/technology-club-137721",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "NYC Aging / older adult center listing",
+      "url": "https://dftavirtualprogramfinder.cityofnewyork.us/events/tech-class-141163",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "NYC Aging / older adult center listing",
+      "url": "https://dftavirtualprogramfinder.cityofnewyork.us/events/mixed-media-art--technology-class-141637",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cobb County Public Library",
+      "url": "https://www.cobbcounty.gov/events/2027-01-19computer-basics",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Cobb County Senior Services",
+      "url": "https://www.cobbcounty.gov/events/2027-01-06best-learning-center-computer-basics-using-windows-11",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "LA County Library",
+      "url": "https://visit.lacountylibrary.org/event/17755760",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "LA County Library",
+      "url": "https://visit.lacountylibrary.org/event/17755712",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "LA County Library",
+      "url": "https://visit.lacountylibrary.org/event/17755843",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "LA County Library",
+      "url": "https://visit.lacountylibrary.org/event/17755845",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "LA County Library",
+      "url": "https://visit.lacountylibrary.org/event/18021776",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "LA County Library",
+      "url": "https://visit.lacountylibrary.org/event/17755619",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Phoenix Public Library",
+      "url": "https://calendar.phoenixpubliclibrary.org",
+      "status": "ok",
+      "detail": "Scanned 46 days; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Houston Public Library",
+      "url": "https://calendar.houstonlibrary.org",
+      "status": "ok",
+      "detail": "Scanned 46 days; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Free Library of Philadelphia",
+      "url": "https://libwww.freelibrary.org/calendar/event/185655",
+      "status": "failed",
+      "detail": "Chrome render did not return the official page",
+      "records": 0,
+      "http_status": 403,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Free Library of Philadelphia senior events",
+      "url": "https://libwww.freelibrary.org/programs/senior/events",
+      "status": "failed",
+      "detail": "Chrome render did not return the official page",
+      "records": 0,
+      "http_status": 403,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Fairfax County Public Library",
+      "url": "https://librarycalendar.fairfaxcounty.gov/event/15651453",
+      "status": "failed",
+      "detail": "Chrome render did not return the official page",
+      "records": 0,
+      "http_status": 400,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Los Angeles Public Library",
+      "url": "https://www.lapl.org/events/computer-comfort-class-1",
+      "status": "failed",
+      "detail": "HTTP 403",
+      "records": 0,
+      "http_status": 403,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Denver Public Library tech classes",
+      "url": "https://www.denverlibrary.org/techclasses",
+      "status": "checked",
+      "detail": "Page fetched. No additional listing was added unless the page itself confirmed an upcoming senior technology class.",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Seattle Public Library adults 50+",
+      "url": "https://www.spl.org/programs-and-services/adults-50-plus",
+      "status": "checked",
+      "detail": "Page fetched. No additional listing was added unless the page itself confirmed an upcoming senior technology class.",
+      "records": 0,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7775518",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791655",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791656",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791657",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791658",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791659",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791660",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-savvy-seniors-7791661",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-time-7791928",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/event/tech-time/tech-time-7791929",
+      "status": "ok",
+      "detail": "Official event page matched required facts",
+      "records": 1,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Austin Public Library",
+      "url": "https://library.austintexas.gov/events/computers-technology",
+      "status": "ok",
+      "detail": "Rendered official computers and technology listing",
+      "records": 10,
+      "http_status": 200,
+      "checked": "2026-12-24"
+    }
+  ]
+}
