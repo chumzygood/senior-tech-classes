@@ -105,6 +105,27 @@
     return item.cost ? item.cost : "Cost not stated on the source page";
   }
 
+
+  /* Past one-time classes: hide a class whose start date is before the visitor's local today
+     and that has no end date on or after today. Recurring classes stay unless their end date has passed. */
+  function localToday() {
+    var d = new Date();
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
+  }
+  function isPastClass(start, end, recurring) {
+    var today = localToday();
+    if (end && end >= today) return false;
+    if (recurring === true || recurring === "true") return Boolean(end && end < today);
+    return Boolean(start && start < today);
+  }
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function longDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    if (!m) return iso || "";
+    return MONTHS[+m[2] - 1] + " " + (+m[3]) + ", " + m[1];
+  }
+
   function escapeHtml(value) {
     return String(value || "").replace(/[&<>"']/g, function (ch) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
@@ -121,7 +142,7 @@
       '<p class="meta"><span>' + escapeHtml(item.provider) + "</span><span>" +
       escapeHtml(item.city) + ", " + escapeHtml(item.state) + "</span><span>" +
       escapeHtml(item.schedule || item.start_date || "") + "</span></p>" +
-      "<p>Last checked " + escapeHtml(item.last_checked) + ".</p></article>"
+      "<p>Last checked " + escapeHtml(longDate(item.last_checked)) + ".</p></article>"
     );
   }
 
@@ -185,7 +206,9 @@
   fetch(indexUrl)
     .then(function (response) { return response.json(); })
     .then(function (payload) {
-      classes = payload.classes || [];
+      classes = (payload.classes || []).filter(function (item) {
+        return !isPastClass(item.start_date, item.end_date, item.recurring);
+      });
       start();
     })
     .catch(function () {
@@ -417,4 +440,48 @@
       .then(function (payload) { allClasses = payload.classes || []; render(); })
       .catch(function () { summaryEl.textContent = "The class list could not be loaded. Please try again later."; });
   }
+})();
+
+/* ---- UI Expert fixes Dec 25, 2026: hide past one-time class cards on static lists and refresh current counts ---- */
+(function () {
+  var DATA_URL = "/senior-tech-classes/data/classes.json";
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  var d = new Date();
+  var today = d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
+  function isPast(start, end, recurring) {
+    if (end && end >= today) return false;
+    if (recurring === true || recurring === "true") return Boolean(end && end < today);
+    return Boolean(start && start < today);
+  }
+  var cards = document.querySelectorAll("[data-default-cards] [data-class-card][data-start], [data-filter-results] [data-class-card][data-start]");
+  for (var i = 0; i < cards.length; i++) {
+    var card = cards[i];
+    if (isPast(card.getAttribute("data-start"), card.getAttribute("data-end"), card.getAttribute("data-recurring"))) {
+      card.hidden = true;
+    }
+  }
+  var counters = document.querySelectorAll("[data-current-count]");
+  if (!counters.length || !window.fetch) return;
+  fetch(DATA_URL)
+    .then(function (r) { return r.json(); })
+    .then(function (payload) {
+      var current = (payload.classes || []).filter(function (c) {
+        return !isPast(c.start_date, c.end_date, c.recurring);
+      });
+      for (var j = 0; j < counters.length; j++) {
+        var el = counters[j];
+        var key = el.getAttribute("data-current-count");
+        var n;
+        if (key === "all") n = current.length;
+        else if (key === "free") n = current.filter(function (c) { return (c.cost || "").trim().toLowerCase() === "free"; }).length;
+        else if (key.indexOf("metro:") === 0) n = current.filter(function (c) { return c.metro_slug === key.slice(6); }).length;
+        else if (key.indexOf("topic:") === 0) n = current.filter(function (c) { return (c.topics || []).indexOf(key.slice(6)) !== -1; }).length;
+        else continue;
+        var suffix = el.getAttribute("data-count-suffix");
+        if (suffix !== null) el.textContent = n + suffix;
+        else if (el.tagName === "SPAN") el.textContent = "(" + n + ")";
+        else el.textContent = String(n);
+      }
+    })
+    .catch(function () {});
 })();
