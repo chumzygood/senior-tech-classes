@@ -228,3 +228,8 @@ html.reading-mode input, html.reading-mode select { border: 2px solid #000; colo
   .search-panel { margin: 0.75rem 0; }
   .mobile-browse-link { display: block; margin: 0.25rem 0 0.75rem; }
 }
+
+/* Noon improvements Dec 25, 2026: filter reset/more buttons and saved-page action row */
+.filter-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; }
+.filter-more-wrap { margin-top: 1rem; }
+.saved-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.75rem 0 1rem; }

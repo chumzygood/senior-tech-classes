@@ -161,13 +161,76 @@
     return true;
   }
 
+  var PAGE_SIZE = 25;
+  var shownLimit = PAGE_SIZE;
+  var FILTER_FIELDS = [
+    ["q", "filter-q"],
+    ["metro", "filter-metro"],
+    ["topic", "filter-topic"],
+    ["cost", "filter-cost"],
+    ["format", "filter-format"]
+  ];
+
+  var resetBtn = null;
+  var submitBtn = panel.querySelector("button[type='submit']");
+  if (submitBtn && submitBtn.parentNode) {
+    submitBtn.parentNode.classList.add("filter-actions");
+    resetBtn = document.createElement("button");
+    resetBtn.type = "button";
+    resetBtn.className = "secondary";
+    resetBtn.setAttribute("data-filter-reset", "");
+    resetBtn.textContent = "Clear filters";
+    resetBtn.hidden = true;
+    submitBtn.parentNode.appendChild(resetBtn);
+  }
+
+  var moreWrap = document.createElement("div");
+  moreWrap.className = "filter-more-wrap";
+  moreWrap.hidden = true;
+  var moreBtn = document.createElement("button");
+  moreBtn.type = "button";
+  moreBtn.className = "secondary";
+  moreBtn.setAttribute("data-filter-more", "");
+  moreBtn.textContent = "Show more matching classes";
+  moreWrap.appendChild(moreBtn);
+  if (results && results.parentNode) {
+    results.parentNode.insertBefore(moreWrap, results.nextSibling);
+  }
+
+  function readQueryIntoForm() {
+    if (!window.URLSearchParams) return;
+    var params = new URLSearchParams(window.location.search);
+    for (var i = 0; i < FILTER_FIELDS.length; i++) {
+      var el = document.getElementById(FILTER_FIELDS[i][1]);
+      var val = params.get(FILTER_FIELDS[i][0]);
+      if (el && val !== null) el.value = val;
+    }
+  }
+
+  function syncUrl() {
+    if (!window.history || !window.history.replaceState || !window.URLSearchParams) return;
+    var params = new URLSearchParams();
+    for (var i = 0; i < FILTER_FIELDS.length; i++) {
+      var el = document.getElementById(FILTER_FIELDS[i][1]);
+      var val = el ? el.value.trim() : "";
+      if (val) params.set(FILTER_FIELDS[i][0], val);
+    }
+    var qs = params.toString();
+    var nextUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
+    try { window.history.replaceState(null, "", nextUrl); } catch (e) {}
+  }
+
   function active() {
     return value("filter-q") || value("filter-metro") || value("filter-topic") || value("filter-cost") || value("filter-format");
   }
 
-  function apply() {
+  function apply(keepLimit) {
     if (!classes) return;
-    if (!active()) {
+    if (!keepLimit) shownLimit = PAGE_SIZE;
+    syncUrl();
+    var isActive = Boolean(active());
+    if (resetBtn) resetBtn.hidden = !isActive;
+    if (!isActive) {
       if (results) {
         results.hidden = true;
         results.innerHTML = "";
@@ -175,27 +238,52 @@
       if (defaults) defaults.hidden = false;
       if (count) count.textContent = "";
       if (empty) empty.hidden = true;
+      moreWrap.hidden = true;
       return;
     }
     var matched = classes.filter(matches);
+    var visible = matched.slice(0, shownLimit);
     if (defaults) defaults.hidden = true;
     if (results) {
       results.hidden = false;
-      results.innerHTML = matched.slice(0, 25).map(cardHtml).join("");
+      results.innerHTML = visible.map(cardHtml).join("");
     }
     if (count) {
-      count.textContent = matched.length + " matching classes" + (matched.length > 25 ? ". Showing the first 25." : "");
+      count.textContent = matched.length + " matching " + (matched.length === 1 ? "class" : "classes") +
+        (matched.length > visible.length ? ". Showing " + visible.length + " of " + matched.length + "." : ".");
     }
     if (empty) empty.hidden = matched.length !== 0;
+    if (matched.length > visible.length) {
+      var remaining = matched.length - visible.length;
+      moreBtn.textContent = "Show " + Math.min(PAGE_SIZE, remaining) + " more (" + remaining + " left)";
+      moreWrap.hidden = false;
+    } else {
+      moreWrap.hidden = true;
+    }
   }
 
   function start() {
-    panel.addEventListener("input", apply);
-    panel.addEventListener("change", apply);
+    readQueryIntoForm();
+    panel.addEventListener("input", function () { apply(false); });
+    panel.addEventListener("change", function () { apply(false); });
     panel.addEventListener("submit", function (event) {
       event.preventDefault();
-      apply();
+      apply(false);
     });
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        for (var i = 0; i < FILTER_FIELDS.length; i++) {
+          var el = document.getElementById(FILTER_FIELDS[i][1]);
+          if (el) el.value = "";
+        }
+        apply(false);
+      });
+    }
+    moreBtn.addEventListener("click", function () {
+      shownLimit += PAGE_SIZE;
+      apply(true);
+    });
+    if (active()) apply(false);
   }
 
   if (!indexUrl || !results) {
@@ -323,6 +411,52 @@
       printBtn.hidden = false;
       printBtn.addEventListener("click", function () { window.print(); });
     }
+
+    var copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "secondary";
+    copyBtn.setAttribute("data-copy-class", "");
+    copyBtn.textContent = "Copy class details";
+    var actionsRow = (printBtn && printBtn.parentNode) || actions;
+    if (status && status.parentNode === actionsRow) actionsRow.insertBefore(copyBtn, status);
+    else actionsRow.appendChild(copyBtn);
+    copyBtn.addEventListener("click", function () {
+      var lines = [
+        actions.getAttribute("data-title") || document.title,
+        "Provider: " + (actions.getAttribute("data-provider") || ""),
+        "Schedule: " + (actions.getAttribute("data-schedule") || ""),
+        "Location: " + (actions.getAttribute("data-location") || ""),
+        "Official source: " + (actions.getAttribute("data-source") || ""),
+        "Listing: " + (actions.getAttribute("data-url") || window.location.href)
+      ];
+      copyText(lines.join("\n"), function (ok) {
+        if (status) status.textContent = ok
+          ? "Class details copied. You can paste them into an email or text message."
+          : "Could not copy automatically. You can copy the web address from your browser.";
+      });
+    });
+  }
+
+  function copyText(text, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+      return;
+    }
+    fallbackCopy(text, done);
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(Boolean(ok));
+    } catch (e) { done(false); }
   }
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
@@ -427,6 +561,93 @@
       writeSaved(readSaved().filter(function (x) { return x !== s; }));
       render();
     });
+
+    var savedActionStatus = savedRoot.querySelector("[data-saved-action-status]");
+    function getSavedItems() {
+      var saved = readSaved();
+      var bySlug = {};
+      allClasses.forEach(function (c) { bySlug[c.slug] = c; });
+      return saved.map(function (s) { return bySlug[s]; }).filter(Boolean)
+        .sort(function (a, b) { return (a.start_date || "").localeCompare(b.start_date || ""); });
+    }
+
+    var copySavedBtn = savedRoot.querySelector("[data-copy-saved]");
+    if (copySavedBtn) {
+      copySavedBtn.addEventListener("click", function () {
+        var items = getSavedItems();
+        if (!items.length) return;
+        var text = "Saved SeniorTechClasses (" + items.length + ")\n\n" + items.map(function (c, idx) {
+          var loc = c.format === "online" ? "Online" : [c.venue, c.city, c.state].filter(Boolean).join(", ");
+          return (idx + 1) + ". " + c.title + "\n" +
+            "   Provider: " + c.provider + "\n" +
+            "   Schedule: " + (c.schedule || c.start_date || "") + "\n" +
+            "   Location: " + loc + "\n" +
+            "   Official source: " + (c.registration_url || c.source_url || "") + "\n" +
+            "   Listing: https://chumzygood.github.io" + BASE + "classes/" + encodeURIComponent(c.slug) + "/";
+        }).join("\n\n");
+        copyText(text, function (ok) {
+          if (savedActionStatus) savedActionStatus.textContent = ok
+            ? "Copied " + items.length + " saved " + (items.length === 1 ? "class" : "classes") + ". You can paste the list into an email or text message."
+            : "Could not copy automatically. Use Print saved classes instead.";
+        });
+      });
+    }
+
+    var icsSavedBtn = savedRoot.querySelector("[data-ics-saved]");
+    if (icsSavedBtn) {
+      icsSavedBtn.addEventListener("click", function () {
+        var items = getSavedItems().filter(function (c) { return c.start_date && /^\d{4}-\d{2}-\d{2}$/.test(c.start_date); });
+        if (!items.length) {
+          if (savedActionStatus) savedActionStatus.textContent = "None of your saved classes have a calendar start date.";
+          return;
+        }
+        var now = new Date();
+        var stamp = now.getUTCFullYear() + pad(now.getUTCMonth() + 1) + pad(now.getUTCDate()) + "T" +
+          pad(now.getUTCHours()) + pad(now.getUTCMinutes()) + pad(now.getUTCSeconds()) + "Z";
+        var lines = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//SeniorTechClasses//Saved classes//EN",
+          "CALSCALE:GREGORIAN"
+        ];
+        items.forEach(function (c) {
+          var lastDay = c.end_date && /^\d{4}-\d{2}-\d{2}$/.test(c.end_date) && c.end_date >= c.start_date ? c.end_date : c.start_date;
+          var loc = c.format === "online" ? "Online" : [c.venue, c.city, c.state].filter(Boolean).join(", ");
+          var listingUrl = "https://chumzygood.github.io" + BASE + "classes/" + encodeURIComponent(c.slug) + "/";
+          var desc = [
+            "Schedule as listed: " + (c.schedule || ""),
+            "Provider: " + (c.provider || ""),
+            "Official source: " + (c.registration_url || c.source_url || ""),
+            "Listing: " + listingUrl,
+            "Added as an all-day entry on the listed start date. Confirm the time and any changes on the official source page."
+          ].join("\n");
+          lines.push(
+            "BEGIN:VEVENT",
+            "UID:" + c.slug + "@senior-tech-classes",
+            "DTSTAMP:" + stamp,
+            "DTSTART;VALUE=DATE:" + ymd(c.start_date),
+            "DTEND;VALUE=DATE:" + ymd(lastDay, 1),
+            "SUMMARY:" + icsEscape(c.title),
+            "DESCRIPTION:" + icsEscape(desc),
+            "LOCATION:" + icsEscape(loc),
+            "URL:" + icsEscape(listingUrl),
+            "END:VEVENT"
+          );
+        });
+        lines.push("END:VCALENDAR");
+        var ics = lines.map(fold).join("\r\n") + "\r\n";
+        var blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "senior-tech-classes-saved.ics";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        if (savedActionStatus) savedActionStatus.textContent = "Downloaded calendar file with " + items.length + " saved " + (items.length === 1 ? "class" : "classes") + ". Confirm times on each official source page.";
+      });
+    }
 
     var printBtn = savedRoot.querySelector("[data-print-saved]");
     if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
