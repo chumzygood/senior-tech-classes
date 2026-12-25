@@ -1,13 +1,82 @@
 (function () {
   var form = document.querySelector("[data-signup-form]");
   if (form) {
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var note = document.querySelector("[data-signup-note]");
-      if (note) {
-        note.hidden = false;
-        note.textContent = "Signups are not open yet. This form does not store or send your email.";
+    var note = document.querySelector("[data-signup-note]");
+    var button = form.querySelector("button[type='submit']");
+
+    var show = function (message) {
+      if (!note) return;
+      note.hidden = false;
+      note.textContent = message;
+    };
+
+    var kitCheckUrl = function (value) {
+      try {
+        var url = new URL(value);
+        if (url.protocol === "https:" && (url.hostname === "app.kit.com" || url.hostname === "app.convertkit.com")) {
+          return url.href;
+        }
+      } catch (err) {
+        return "";
       }
+      return "";
+    };
+
+    form.addEventListener("submit", function (event) {
+      if (!form.action || form.action.indexOf("https://app.kit.com/forms/") !== 0 || !window.fetch || !window.URLSearchParams) return;
+      event.preventDefault();
+      var emailInput = form.querySelector("[name='email_address']");
+      var optIn = form.querySelector("[name='class_updates_opt_in']");
+      var email = emailInput ? emailInput.value.trim() : "";
+      if (!email || (optIn && !optIn.checked)) {
+        show("Enter an email address and confirm that you want SeniorTechClasses class updates.");
+        return;
+      }
+      if (button) button.disabled = true;
+      show("Sending your signup to Kit…");
+      var body = new URLSearchParams();
+      body.set("email_address", email);
+      fetch(form.action, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: body,
+      })
+        .then(function (response) {
+          return response.json().then(function (payload) {
+            return { ok: response.ok, payload: payload || {} };
+          });
+        })
+        .then(function (result) {
+          var payload = result.payload;
+          if (payload.status === "success") {
+            show("Signup sent to Kit for SeniorTechClasses class updates. Check your email if Kit asks you to confirm. You can unsubscribe from any update email.");
+            form.reset();
+            return;
+          }
+          if (payload.status === "quarantined") {
+            var checkUrl = kitCheckUrl(payload.url);
+            if (note) {
+              note.hidden = false;
+              note.textContent = "Kit needs one more check before this signup can finish. ";
+              if (checkUrl) {
+                var link = document.createElement("a");
+                link.href = checkUrl;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = "Continue on Kit";
+                note.appendChild(link);
+              }
+            }
+            return;
+          }
+          show("Kit did not accept that signup. Check the email address and try again.");
+        })
+        .catch(function () {
+          show("The signup could not reach Kit. Try again in a moment.");
+        })
+        .then(function () {
+          if (button) button.disabled = false;
+        });
     });
   }
 

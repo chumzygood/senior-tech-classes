@@ -56,7 +56,7 @@ Listed start dates run from 2026-12-24 to 2027-03-15. Past classes are not liste
 Each class page has "Save this class", "Add to calendar (.ics)", and "Print this class" buttons. Saved classes are kept only in the visitor's own browser and are shown at https://chumzygood.github.io/senior-tech-classes/saved/. The calendar file adds an all-day entry on the listed start date (through the listed end date for multi-week courses) and repeats the listed schedule in the event details.
 
 ### Are newsletter signups open?
-No. The signup form says signups are not open yet, and it does not store or send email addresses.
+Yes. The signup form on the homepage sends the email address to Kit for SeniorTechClasses class updates. Subscribers can unsubscribe at any time. SeniorTechClasses does not keep a separate copy of the address.
 
 ### Where is the machine-readable data?
 https://chumzygood.github.io/senior-tech-classes/data/classes.json lists every class with title, provider, venue, format, schedule, start date, cost, audience, topics, official source URL, and last-checked date. Each class page also has a "Quick answers" section and FAQPage structured data built from those fields.
