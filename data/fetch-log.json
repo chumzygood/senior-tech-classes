@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "sources": [
     {
       "name": "Chicago Public Library search: Senior Planet",
@@ -8,7 +8,7 @@
       "detail": "parsed 7 event links; kept senior technology classes after opening each event page",
       "records": 5,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Chicago Public Library search: Computer Literacy Class",
@@ -17,7 +17,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 9,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Chicago Public Library search: Computer Basics Class",
@@ -26,7 +26,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Chicago Public Library search: Computer Basics",
@@ -35,7 +35,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 6,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Boston Public Library search: Silver Tech",
@@ -44,7 +44,7 @@
       "detail": "parsed 6 event links; kept senior technology classes after opening each event page",
       "records": 6,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Boston Public Library search: Older Adults computer",
@@ -53,7 +53,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: Basic Computer Classes",
@@ -62,7 +62,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 15,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: older adults computer",
@@ -71,7 +71,7 @@
       "detail": "parsed 6 event links; kept senior technology classes after opening each event page",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: Computer Basics",
@@ -80,7 +80,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: Senior Adults computer",
@@ -89,7 +89,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 9,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Hennepin County Library search: Tech Help for Seniors",
@@ -98,7 +98,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 20,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "King County Library System search: Tech Help for Seniors",
@@ -107,7 +107,7 @@
       "detail": "parsed 3 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fulton County Library System search: Computer Class for Seniors",
@@ -116,7 +116,7 @@
       "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fulton County Library System search: Computer Lab for Seniors",
@@ -125,7 +125,7 @@
       "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fulton County Library System search: seniors computer",
@@ -134,16 +134,16 @@
       "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
       "url": "https://seniorplanet.org/classes",
       "status": "ok",
-      "detail": "Rendered official class calendar; kept technology classes for older adults",
-      "records": 108,
+      "detail": "Rendered official class calendar (curl returns the JavaScript app shell); Senior Planet class-list data compared with the previous check",
+      "records": 117,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -152,7 +152,7 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 36,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -161,25 +161,25 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 25,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
       "url": "https://seniorplanet.org/locations/miami/in-person-classes",
       "status": "failed",
-      "detail": "no class cards",
+      "detail": "Rendered official page; it shows \"Showing 1\u20130 of 0\" (no class cards)",
       "records": 0,
-      "http_status": null,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
       "url": "https://seniorplanet.org/locations/miami",
       "status": "failed",
-      "detail": "no class cards",
+      "detail": "Rendered official location page; it lists Miami multi-week courses but no in-person class cards",
       "records": 0,
-      "http_status": null,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -188,7 +188,7 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 7,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -197,16 +197,16 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 12,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
       "url": "https://www.nypl.org/events/programs/2027/01/02/computer-basics-new-york-cares",
       "status": "ok",
-      "detail": "Official event page matched required facts",
+      "detail": "Official event page matched required facts (first headless render hit the Incapsula block; a later render and a web fetch returned the page)",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -215,7 +215,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -224,7 +224,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -233,7 +233,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -242,16 +242,16 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
       "url": "https://www.nypl.org/events/programs/2026/12/28/computer-basics-open-lab",
       "status": "failed",
-      "detail": "Fetched page did not contain: Computer Basics; December 28, 2026",
+      "detail": "Official URL redirects (HTTP 307) to https://www.nypl.org/events/calendar; the rendered calendar did not show this event",
       "records": 0,
-      "http_status": 200,
-      "checked": "2026-12-24"
+      "http_status": 307,
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -260,7 +260,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -269,7 +269,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -278,7 +278,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -287,7 +287,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -296,7 +296,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Miami-Dade Public Library System",
@@ -305,7 +305,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "District of Columbia Public Library",
@@ -314,7 +314,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "District of Columbia Public Library",
@@ -323,7 +323,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "NYC Aging / older adult center listing",
@@ -332,7 +332,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "NYC Aging / older adult center listing",
@@ -341,7 +341,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "NYC Aging / older adult center listing",
@@ -350,7 +350,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Cobb County Public Library",
@@ -359,7 +359,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Cobb County Senior Services",
@@ -368,7 +368,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -377,7 +377,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -386,7 +386,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -395,7 +395,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -404,7 +404,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -413,7 +413,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -422,61 +422,61 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Phoenix Public Library",
       "url": "https://calendar.phoenixpubliclibrary.org",
       "status": "ok",
-      "detail": "Scanned 46 days; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
+      "detail": "Scanned 46 days of the public calendar list; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Houston Public Library",
       "url": "https://calendar.houstonlibrary.org",
       "status": "ok",
-      "detail": "Scanned 46 days; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
+      "detail": "Scanned 46 days of the public calendar list; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Free Library of Philadelphia",
       "url": "https://libwww.freelibrary.org/calendar/event/185655",
-      "status": "failed",
-      "detail": "Chrome render did not return the official page",
+      "status": "ok",
+      "detail": "curl returned 403 (Cloudflare challenge); headless Chrome rendered the official event page: Digital Deputies in Central Senior Services, Wed, December 30, 2026, 10:00 A.M., Parkway Central Library, ages Adult and Senior, free technology assistance every Tuesday and Wednesday. Not added: an existing recurring series, not newly listed.",
       "records": 0,
-      "http_status": 403,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Free Library of Philadelphia senior events",
       "url": "https://libwww.freelibrary.org/programs/senior/events",
       "status": "failed",
-      "detail": "Chrome render did not return the official page",
+      "detail": "curl 403 and headless Chrome render showed the Cloudflare security verification page",
       "records": 0,
       "http_status": 403,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fairfax County Public Library",
       "url": "https://librarycalendar.fairfaxcounty.gov/event/15651453",
       "status": "failed",
-      "detail": "Chrome render did not return the official page",
+      "detail": "curl and headless Chrome both returned 400 \"Event not found.\"",
       "records": 0,
       "http_status": 400,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Los Angeles Public Library",
       "url": "https://www.lapl.org/events/computer-comfort-class-1",
-      "status": "failed",
-      "detail": "HTTP 403",
+      "status": "ok",
+      "detail": "curl returned 403 (Cloudflare challenge); headless Chrome rendered the official event page: Computer Comfort Class, weekly on Monday at 1pm, Fairfax Branch Library, audience \"Adults\". Not added: the page does not state a senior audience.",
       "records": 0,
-      "http_status": 403,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Denver Public Library tech classes",
@@ -485,7 +485,7 @@
       "detail": "Page fetched. No additional listing was added unless the page itself confirmed an upcoming senior technology class.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Seattle Public Library adults 50+",
@@ -494,7 +494,7 @@
       "detail": "Page fetched. No additional listing was added unless the page itself confirmed an upcoming senior technology class.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -503,7 +503,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -512,7 +512,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -521,7 +521,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -530,7 +530,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -539,7 +539,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -548,7 +548,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -557,7 +557,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -566,7 +566,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -575,7 +575,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -584,7 +584,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -593,7 +593,7 @@
       "detail": "Rendered official computers and technology listing",
       "records": 10,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     }
   ]
 }

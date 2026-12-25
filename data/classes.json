@@ -1,11 +1,11 @@
 {
   "site": "SeniorTechClasses",
   "generated": "2026-12-24",
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "as_of": "late December 2026",
   "rule": "Official sources only. A class is listed only when the fetched source page confirmed the title, a senior audience, and an upcoming or recurring schedule.",
   "counts": {
-    "classes": 305,
+    "classes": 314,
     "metros": 14
   },
   "metros": [
@@ -52,7 +52,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -81,7 +81,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -110,7 +110,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -139,7 +139,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -168,7 +168,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -197,7 +197,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -228,7 +228,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -258,7 +258,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -290,7 +290,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -323,7 +323,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -353,7 +353,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -385,7 +385,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -414,7 +414,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -443,7 +443,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -472,7 +472,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -504,7 +504,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -535,7 +535,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -566,7 +566,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -597,7 +597,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -628,7 +628,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -660,7 +660,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -692,7 +692,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -724,7 +724,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -753,7 +753,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -785,7 +785,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -816,7 +816,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -847,7 +847,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -879,7 +879,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -911,7 +911,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -940,7 +940,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -969,7 +969,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -998,7 +998,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1027,7 +1027,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1056,7 +1056,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1085,7 +1085,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1114,7 +1114,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1143,7 +1143,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1174,7 +1174,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1203,7 +1203,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1233,7 +1233,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1262,7 +1262,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1291,7 +1291,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1323,7 +1323,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1352,7 +1352,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1384,7 +1384,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1414,7 +1414,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1445,7 +1445,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1474,7 +1474,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1503,7 +1503,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1533,7 +1533,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1562,7 +1562,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1595,7 +1595,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1627,7 +1627,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1657,7 +1657,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1689,7 +1689,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1718,7 +1718,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1747,7 +1747,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1777,7 +1777,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1806,7 +1806,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1835,7 +1835,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1867,7 +1867,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1896,7 +1896,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1925,7 +1925,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1954,7 +1954,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1983,7 +1983,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2012,7 +2012,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2042,7 +2042,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2071,7 +2071,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2100,7 +2100,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2131,7 +2131,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2164,7 +2164,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2193,7 +2193,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2224,7 +2224,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2254,7 +2254,7 @@
         "computer-basics",
         "excel"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2285,7 +2285,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2316,7 +2316,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2348,7 +2348,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2377,7 +2377,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2406,7 +2406,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2435,7 +2435,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2464,7 +2464,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2493,7 +2493,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2522,7 +2522,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2552,7 +2552,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2581,7 +2581,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2610,7 +2610,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2639,7 +2639,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2671,7 +2671,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2701,7 +2701,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2730,7 +2730,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2759,7 +2759,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2788,7 +2788,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2817,7 +2817,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2848,7 +2848,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2880,7 +2880,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2911,7 +2911,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2940,7 +2940,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2970,7 +2970,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2999,7 +2999,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3028,7 +3028,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3057,8 +3057,37 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-home-health-monitors-250411",
+      "slug": "seniorplanet-classes-home-health-monitors-250411-216245b2",
+      "title": "Home Health Monitors",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Wednesday, January 6, 2027; 2:00 PM EST",
+      "start_date": "2027-01-06",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/home-health-monitors/250411",
+      "source_url": "https://seniorplanet.org/classes/home-health-monitors/250411",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Want to better understand your health between doctor visits? Come explore the home health tools that can help you stay informed and involved in your care.",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
       "recurring": false
     },
     {
@@ -3089,7 +3118,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3118,7 +3147,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3148,7 +3177,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3178,7 +3207,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3209,7 +3238,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3238,7 +3267,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3268,7 +3297,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3298,7 +3327,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3327,7 +3356,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3356,7 +3385,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3385,7 +3414,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3415,7 +3444,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3444,7 +3473,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3474,7 +3503,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3505,7 +3534,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3534,7 +3563,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3564,7 +3593,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3593,7 +3622,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3625,7 +3654,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3654,7 +3683,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3683,7 +3712,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3712,7 +3741,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3741,7 +3770,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3770,7 +3799,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3800,7 +3829,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3829,7 +3858,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3862,7 +3891,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3894,7 +3923,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3923,7 +3952,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3953,7 +3982,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3985,7 +4014,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4015,7 +4044,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4045,7 +4074,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4076,7 +4105,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4105,7 +4134,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4137,7 +4166,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4166,7 +4195,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4195,7 +4224,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4225,7 +4254,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4254,7 +4283,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4283,7 +4312,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4312,7 +4341,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4344,7 +4373,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4373,7 +4402,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4402,7 +4431,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4435,7 +4464,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4464,7 +4493,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4494,7 +4523,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4525,7 +4554,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4554,7 +4583,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4583,7 +4612,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4613,7 +4642,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4642,7 +4671,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4671,7 +4700,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4700,7 +4729,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4730,7 +4759,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4759,7 +4788,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4789,7 +4818,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4818,7 +4847,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4847,7 +4876,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4876,7 +4905,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4905,7 +4934,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4934,7 +4963,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4963,7 +4992,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4992,8 +5021,37 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-intro-to-smartphone-photography-250417",
+      "slug": "seniorplanet-classes-intro-to-smartphone-photography-250417-c287228e",
+      "title": "Intro to Smartphone Photography",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Wednesday, January 13, 2027; 6:00 PM EST",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/intro-to-smartphone-photography/250417",
+      "source_url": "https://seniorplanet.org/classes/intro-to-smartphone-photography/250417",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Say cheese! Learn more about your smartphone\u2019s camera.",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
       "recurring": false
     },
     {
@@ -5021,7 +5079,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5051,7 +5109,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5081,7 +5139,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5110,7 +5168,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5139,7 +5197,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5168,7 +5226,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5197,7 +5255,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5226,7 +5284,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5256,7 +5314,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5288,7 +5346,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5317,7 +5375,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5346,7 +5404,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5375,7 +5433,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5404,7 +5462,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5433,7 +5491,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5462,7 +5520,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5492,7 +5550,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5521,7 +5579,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5550,7 +5608,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5582,7 +5640,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5612,7 +5670,7 @@
         "ai",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5641,7 +5699,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5670,7 +5728,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5703,7 +5761,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5732,7 +5790,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5762,7 +5820,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5791,7 +5849,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5821,7 +5879,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5850,7 +5908,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5879,7 +5937,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5908,7 +5966,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5937,7 +5995,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5966,7 +6024,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5996,7 +6054,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6025,7 +6083,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6054,7 +6112,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6083,7 +6141,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6112,7 +6170,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6141,7 +6199,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6170,7 +6228,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6199,7 +6257,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6228,7 +6286,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -6257,7 +6315,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6286,7 +6344,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6315,7 +6373,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6344,7 +6402,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6374,7 +6432,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6403,7 +6461,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6432,7 +6490,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6461,7 +6519,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6490,7 +6548,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6519,7 +6577,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6548,7 +6606,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6578,7 +6636,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6607,7 +6665,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6636,7 +6694,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6665,7 +6723,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6695,7 +6753,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6724,7 +6782,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6753,7 +6811,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6782,7 +6840,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6811,7 +6869,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6840,7 +6898,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6869,7 +6927,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -6901,7 +6959,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6930,7 +6988,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6959,7 +7017,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6992,7 +7050,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7021,7 +7079,7 @@
       "topics": [
         "excel"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7050,7 +7108,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7080,7 +7138,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7109,7 +7167,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7138,7 +7196,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7167,7 +7225,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7196,7 +7254,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7225,7 +7283,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7255,7 +7313,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7284,8 +7342,66 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-exploring-seniorplanetorg-demo-250785",
+      "slug": "seniorplanet-classes-exploring-seniorplanetorg-demo-250785-84ea8753",
+      "title": "Exploring SeniorPlanet.org Demo",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Wednesday, January 27, 2027; 1:00 PM EST",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/exploring-seniorplanetorg-demo/250785",
+      "source_url": "https://seniorplanet.org/classes/exploring-seniorplanetorg-demo/250785",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Get an inside look at Senior Planet\u2019s redesigned website and learn to use its features!",
+      "topics": [
+        "internet"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-intro-to-learning-apps-8211-languages-038-the-arts-250793",
+      "slug": "seniorplanet-classes-intro-to-learning-apps-8211-languages-038-the-art-cae4459f",
+      "title": "Intro to Learning Apps \u2013 Languages & The Arts",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Wednesday, January 27, 2027; 2:00 PM EST",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/intro-to-learning-apps-8211-languages-038-the-arts/250793",
+      "source_url": "https://seniorplanet.org/classes/intro-to-learning-apps-8211-languages-038-the-arts/250793",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Learning has never been so easy! We\u2019ll teach you about apps you can use to teach yourself.",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
       "recurring": false
     },
     {
@@ -7313,7 +7429,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7342,7 +7458,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -7371,7 +7487,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7400,7 +7516,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7429,7 +7545,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7458,8 +7574,124 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-outdoor-adventure-apps-250226",
+      "slug": "seniorplanet-classes-outdoor-adventure-apps-250226-ecfb42a7",
+      "title": "Outdoor Adventure Apps",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Thursday, January 28, 2027; 10:30 AM EST",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/outdoor-adventure-apps/250226",
+      "source_url": "https://seniorplanet.org/classes/outdoor-adventure-apps/250226",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "This session will be recorded Love the great outdoors? Come learn how smartphone apps can enhance your outdoor hobbies!",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-online-travel-sites-250421",
+      "slug": "seniorplanet-classes-online-travel-sites-250421-c402947b",
+      "title": "Online Travel Sites",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Thursday, January 28, 2027; 1:30 PM EST",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/online-travel-sites/250421",
+      "source_url": "https://seniorplanet.org/classes/online-travel-sites/250421",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "This session will be recorded Be your own travel agent with help from these online travel sites!",
+      "topics": [
+        "internet"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-online-communications-and-your-small-business-250751",
+      "slug": "seniorplanet-classes-online-communications-and-your-small-business-250-f5823e71",
+      "title": "Online Communications and Your Small Business",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Thursday, January 28, 2027; 3:00 PM EST",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/online-communications-and-your-small-business/250751",
+      "source_url": "https://seniorplanet.org/classes/online-communications-and-your-small-business/250751",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Explore tools and get tips for boosting your small business\u2019s online communications.",
+      "topics": [
+        "internet"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-using-google-calendar-tech-demo-250758",
+      "slug": "seniorplanet-classes-using-google-calendar-tech-demo-250758-6ea21e1d",
+      "title": "Using Google Calendar Tech Demo",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Thursday, January 28, 2027; 4:30 PM EST",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/using-google-calendar-tech-demo/250758",
+      "source_url": "https://seniorplanet.org/classes/using-google-calendar-tech-demo/250758",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Still using an appointment book? Come learn about the benefits of a using an online calendar.",
+      "topics": [
+        "internet"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
       "recurring": false
     },
     {
@@ -7488,7 +7720,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7517,7 +7749,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7546,7 +7778,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7575,7 +7807,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7604,7 +7836,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7633,7 +7865,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7662,8 +7894,37 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-classes-intro-to-smartphone-photography-250735",
+      "slug": "seniorplanet-classes-intro-to-smartphone-photography-250735-3f560637",
+      "title": "Intro to Smartphone Photography",
+      "provider": "Senior Planet from AARP",
+      "city": "Online",
+      "state": "US",
+      "metro": "Online",
+      "metro_slug": "online",
+      "venue": "Online or by phone",
+      "format": "online",
+      "schedule": "Saturday, January 30, 2027; 10:00 AM EST",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/classes/intro-to-smartphone-photography/250735",
+      "source_url": "https://seniorplanet.org/classes/intro-to-smartphone-photography/250735",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Say cheese! Learn more about your smartphone\u2019s camera.",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-25",
+      "first_added": "2026-12-25",
       "recurring": false
     },
     {
@@ -7691,7 +7952,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7720,7 +7981,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7749,7 +8010,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7778,7 +8039,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7807,7 +8068,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -7839,7 +8100,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7868,7 +8129,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7897,7 +8158,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7926,7 +8187,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7955,7 +8216,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7984,7 +8245,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8013,7 +8274,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8043,7 +8304,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8072,7 +8333,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8105,7 +8366,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8134,7 +8395,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8163,7 +8424,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8192,7 +8453,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8221,7 +8482,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8250,7 +8511,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8279,7 +8540,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8308,7 +8569,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8337,7 +8598,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8366,7 +8627,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8395,7 +8656,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8425,7 +8686,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8456,7 +8717,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8485,7 +8746,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8514,7 +8775,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8543,7 +8804,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8574,7 +8835,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8603,7 +8864,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8632,7 +8893,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8661,7 +8922,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8691,7 +8952,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8721,7 +8982,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8750,7 +9011,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8779,7 +9040,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8808,7 +9069,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8837,7 +9098,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8867,7 +9128,7 @@
         "excel",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8896,7 +9157,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8925,7 +9186,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8955,7 +9216,7 @@
         "excel",
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8988,7 +9249,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9017,7 +9278,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9046,7 +9307,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9075,7 +9336,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "first_added": "2026-12-24",
       "recurring": false
     }
@@ -9088,7 +9349,7 @@
       "detail": "parsed 7 event links; kept senior technology classes after opening each event page",
       "records": 5,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Chicago Public Library search: Computer Literacy Class",
@@ -9097,7 +9358,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 9,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Chicago Public Library search: Computer Basics Class",
@@ -9106,7 +9367,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Chicago Public Library search: Computer Basics",
@@ -9115,7 +9376,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 6,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Boston Public Library search: Silver Tech",
@@ -9124,7 +9385,7 @@
       "detail": "parsed 6 event links; kept senior technology classes after opening each event page",
       "records": 6,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Boston Public Library search: Older Adults computer",
@@ -9133,7 +9394,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: Basic Computer Classes",
@@ -9142,7 +9403,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 15,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: older adults computer",
@@ -9151,7 +9412,7 @@
       "detail": "parsed 6 event links; kept senior technology classes after opening each event page",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: Computer Basics",
@@ -9160,7 +9421,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Harris County Public Library search: Senior Adults computer",
@@ -9169,7 +9430,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 9,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Hennepin County Library search: Tech Help for Seniors",
@@ -9178,7 +9439,7 @@
       "detail": "parsed 20 event links; kept senior technology classes after opening each event page",
       "records": 20,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "King County Library System search: Tech Help for Seniors",
@@ -9187,7 +9448,7 @@
       "detail": "parsed 3 event links; kept senior technology classes after opening each event page",
       "records": 3,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fulton County Library System search: Computer Class for Seniors",
@@ -9196,7 +9457,7 @@
       "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fulton County Library System search: Computer Lab for Seniors",
@@ -9205,7 +9466,7 @@
       "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fulton County Library System search: seniors computer",
@@ -9214,16 +9475,16 @@
       "detail": "parsed 0 event links; kept senior technology classes after opening each event page",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
       "url": "https://seniorplanet.org/classes",
       "status": "ok",
-      "detail": "Rendered official class calendar; kept technology classes for older adults",
-      "records": 108,
+      "detail": "Rendered official class calendar (curl returns the JavaScript app shell); Senior Planet class-list data compared with the previous check",
+      "records": 117,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -9232,7 +9493,7 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 36,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -9241,25 +9502,25 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 25,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
       "url": "https://seniorplanet.org/locations/miami/in-person-classes",
       "status": "failed",
-      "detail": "no class cards",
+      "detail": "Rendered official page; it shows \"Showing 1\u20130 of 0\" (no class cards)",
       "records": 0,
-      "http_status": null,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
       "url": "https://seniorplanet.org/locations/miami",
       "status": "failed",
-      "detail": "no class cards",
+      "detail": "Rendered official location page; it lists Miami multi-week courses but no in-person class cards",
       "records": 0,
-      "http_status": null,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -9268,7 +9529,7 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 7,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Senior Planet from AARP",
@@ -9277,16 +9538,16 @@
       "detail": "Rendered official class calendar; kept technology classes for older adults",
       "records": 12,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
       "url": "https://www.nypl.org/events/programs/2027/01/02/computer-basics-new-york-cares",
       "status": "ok",
-      "detail": "Official event page matched required facts",
+      "detail": "Official event page matched required facts (first headless render hit the Incapsula block; a later render and a web fetch returned the page)",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -9295,7 +9556,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -9304,7 +9565,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -9313,7 +9574,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
@@ -9322,16 +9583,16 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "The New York Public Library",
       "url": "https://www.nypl.org/events/programs/2026/12/28/computer-basics-open-lab",
       "status": "failed",
-      "detail": "Fetched page did not contain: Computer Basics; December 28, 2026",
+      "detail": "Official URL redirects (HTTP 307) to https://www.nypl.org/events/calendar; the rendered calendar did not show this event",
       "records": 0,
-      "http_status": 200,
-      "checked": "2026-12-24"
+      "http_status": 307,
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -9340,7 +9601,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -9349,7 +9610,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -9358,7 +9619,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -9367,7 +9628,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "San Francisco Public Library",
@@ -9376,7 +9637,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Miami-Dade Public Library System",
@@ -9385,7 +9646,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "District of Columbia Public Library",
@@ -9394,7 +9655,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "District of Columbia Public Library",
@@ -9403,7 +9664,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "NYC Aging / older adult center listing",
@@ -9412,7 +9673,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "NYC Aging / older adult center listing",
@@ -9421,7 +9682,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "NYC Aging / older adult center listing",
@@ -9430,7 +9691,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Cobb County Public Library",
@@ -9439,7 +9700,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Cobb County Senior Services",
@@ -9448,7 +9709,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -9457,7 +9718,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -9466,7 +9727,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -9475,7 +9736,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -9484,7 +9745,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -9493,7 +9754,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "LA County Library",
@@ -9502,61 +9763,61 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Phoenix Public Library",
       "url": "https://calendar.phoenixpubliclibrary.org",
       "status": "ok",
-      "detail": "Scanned 46 days; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
+      "detail": "Scanned 46 days of the public calendar list; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Houston Public Library",
       "url": "https://calendar.houstonlibrary.org",
       "status": "ok",
-      "detail": "Scanned 46 days; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
+      "detail": "Scanned 46 days of the public calendar list; 0 day requests failed. No upcoming technology class on this calendar was tagged for seniors.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Free Library of Philadelphia",
       "url": "https://libwww.freelibrary.org/calendar/event/185655",
-      "status": "failed",
-      "detail": "Chrome render did not return the official page",
+      "status": "ok",
+      "detail": "curl returned 403 (Cloudflare challenge); headless Chrome rendered the official event page: Digital Deputies in Central Senior Services, Wed, December 30, 2026, 10:00 A.M., Parkway Central Library, ages Adult and Senior, free technology assistance every Tuesday and Wednesday. Not added: an existing recurring series, not newly listed.",
       "records": 0,
-      "http_status": 403,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Free Library of Philadelphia senior events",
       "url": "https://libwww.freelibrary.org/programs/senior/events",
       "status": "failed",
-      "detail": "Chrome render did not return the official page",
+      "detail": "curl 403 and headless Chrome render showed the Cloudflare security verification page",
       "records": 0,
       "http_status": 403,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Fairfax County Public Library",
       "url": "https://librarycalendar.fairfaxcounty.gov/event/15651453",
       "status": "failed",
-      "detail": "Chrome render did not return the official page",
+      "detail": "curl and headless Chrome both returned 400 \"Event not found.\"",
       "records": 0,
       "http_status": 400,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Los Angeles Public Library",
       "url": "https://www.lapl.org/events/computer-comfort-class-1",
-      "status": "failed",
-      "detail": "HTTP 403",
+      "status": "ok",
+      "detail": "curl returned 403 (Cloudflare challenge); headless Chrome rendered the official event page: Computer Comfort Class, weekly on Monday at 1pm, Fairfax Branch Library, audience \"Adults\". Not added: the page does not state a senior audience.",
       "records": 0,
-      "http_status": 403,
-      "checked": "2026-12-24"
+      "http_status": 200,
+      "checked": "2026-12-25"
     },
     {
       "name": "Denver Public Library tech classes",
@@ -9565,7 +9826,7 @@
       "detail": "Page fetched. No additional listing was added unless the page itself confirmed an upcoming senior technology class.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Seattle Public Library adults 50+",
@@ -9574,7 +9835,7 @@
       "detail": "Page fetched. No additional listing was added unless the page itself confirmed an upcoming senior technology class.",
       "records": 0,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9583,7 +9844,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9592,7 +9853,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9601,7 +9862,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9610,7 +9871,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9619,7 +9880,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9628,7 +9889,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9637,7 +9898,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9646,7 +9907,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9655,7 +9916,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9664,7 +9925,7 @@
       "detail": "Official event page matched required facts",
       "records": 1,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Austin Public Library",
@@ -9673,7 +9934,7 @@
       "detail": "Rendered official computers and technology listing",
       "records": 10,
       "http_status": 200,
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     }
   ]
 }

@@ -5,8 +5,8 @@
 SeniorTechClasses is an unofficial directory. Confirm every class on the official source page linked from the listing.
 
 ## Coverage
-- Last checked: 2026-12-24
-- Classes: 305
+- Last checked: 2026-12-25
+- Classes: 314
 - Metro areas: Atlanta, Austin, Boston, Chicago, Denver, Houston, Los Angeles, Miami, Minneapolis, New York, Online, San Francisco, Seattle, Washington
 
 ## Key pages
@@ -22,32 +22,30 @@ Cite the official provider page, not SeniorTechClasses, when a person needs the 
 ## Sources that failed or were skipped
 - Senior Planet from AARP: no class cards (https://seniorplanet.org/locations/miami/in-person-classes)
 - Senior Planet from AARP: no class cards (https://seniorplanet.org/locations/miami)
-- The New York Public Library: Fetched page did not contain: Computer Basics; December 28, 2026 (https://www.nypl.org/events/programs/2026/12/28/computer-basics-open-lab)
-- Free Library of Philadelphia: Chrome render did not return the official page (https://libwww.freelibrary.org/calendar/event/185655)
-- Free Library of Philadelphia senior events: Chrome render did not return the official page (https://libwww.freelibrary.org/programs/senior/events)
-- Fairfax County Public Library: Chrome render did not return the official page (https://librarycalendar.fairfaxcounty.gov/event/15651453)
-- Los Angeles Public Library: HTTP 403 (https://www.lapl.org/events/computer-comfort-class-1)
+- The New York Public Library: official URL redirects (HTTP 307) to the NYPL events calendar (https://www.nypl.org/events/programs/2026/12/28/computer-basics-open-lab)
+- Free Library of Philadelphia senior events: Cloudflare security verification page (HTTP 403) (https://libwww.freelibrary.org/programs/senior/events)
+- Fairfax County Public Library: HTTP 400 "Event not found." (https://librarycalendar.fairfaxcounty.gov/event/15651453)
 
 ## Questions and answers
-Short answers based on the listings as last checked on 2026-12-24. Always confirm details on the official source page.
+Short answers based on the listings as last checked on 2026-12-25. Always confirm details on the official source page.
 
 ### What is SeniorTechClasses?
-SeniorTechClasses is an unofficial directory of free or low-cost technology classes for older adults. It listed 305 classes as of 2026-12-24, and every listing links to an official library, city, county, or nonprofit page.
+SeniorTechClasses is an unofficial directory of free or low-cost technology classes for older adults. It listed 314 classes as of 2026-12-25, and every listing links to an official library, city, county, or nonprofit page.
 
 ### Where can older adults find tech classes?
-Listings cover Atlanta (2), Austin (10), Boston (9), Chicago (23), Denver (61), Houston (28), Los Angeles (6), Miami (8), Minneapolis (20), New York (8), San Francisco (5), Seattle (3), Washington (14), and online classes (108). Metro pages: https://chumzygood.github.io/senior-tech-classes/metros/
+Listings cover Atlanta (2), Austin (10), Boston (9), Chicago (23), Denver (61), Houston (28), Los Angeles (6), Miami (8), Minneapolis (20), New York (8), San Francisco (5), Seattle (3), Washington (14), and online classes (117). Metro pages: https://chumzygood.github.io/senior-tech-classes/metros/
 
 ### Are the senior tech classes free?
-202 of the 305 listed classes say "Free" on the official source page. For the other 103, the source page does not state a cost, so the listing says "Cost not stated on the source page".
+211 of the 314 listed classes say "Free" on the official source page. For the other 103, the source page does not state a cost, so the listing says "Cost not stated on the source page".
 
 ### Are there online tech classes for seniors?
-Yes. 109 listed classes are online, 108 of them from Senior Planet from AARP. Online classes: https://chumzygood.github.io/senior-tech-classes/metros/online/
+Yes. 118 listed classes are online, 117 of them from Senior Planet from AARP. Online classes: https://chumzygood.github.io/senior-tech-classes/metros/online/
 
 ### What topics do the classes cover?
-Internet and online tools (129), computer basics (108), tech help (77), smartphones and tablets (73), email (48), online safety (44), AI and Copilot (25), and Excel and spreadsheets (10). A class can have more than one topic. Topic pages: https://chumzygood.github.io/senior-tech-classes/topics/
+Internet and online tools (133), computer basics (109), tech help (77), smartphones and tablets (77), email (48), online safety (44), AI and Copilot (25), and Excel and spreadsheets (10). A class can have more than one topic. Topic pages: https://chumzygood.github.io/senior-tech-classes/topics/
 
 ### Who provides the listed classes?
-Senior Planet from AARP (188), Harris County Public Library (28), Chicago Public Library (23), Hennepin County Library (20), Austin Public Library (10), Boston Public Library (9), LA County Library (6), The New York Public Library (5), San Francisco Public Library (5), NYC Aging / older adult center listing (3), King County Library System (3), District of Columbia Public Library (2), Cobb County Senior Services (1), Cobb County Public Library (1), and Miami-Dade Public Library System (1).
+Senior Planet from AARP (197), Harris County Public Library (28), Chicago Public Library (23), Hennepin County Library (20), Austin Public Library (10), Boston Public Library (9), LA County Library (6), The New York Public Library (5), San Francisco Public Library (5), NYC Aging / older adult center listing (3), King County Library System (3), District of Columbia Public Library (2), Cobb County Senior Services (1), Cobb County Public Library (1), and Miami-Dade Public Library System (1).
 
 ### What dates do the listings cover?
 Listed start dates run from 2026-12-24 to 2027-03-15. Past classes are not listed as upcoming.
