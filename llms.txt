@@ -50,7 +50,7 @@ Current upcoming listings cover Atlanta (2), Austin (10), Boston (9), Chicago (2
 226 of the 326 current upcoming classes say "Free" on the official source page. For the other 100, the source page does not state a cost, so the listing says "Cost not stated on the source page".
 
 ### Are there online tech classes for seniors?
-Yes. 113 current upcoming classes are online (112 on the Online metro page from Senior Planet from AARP, plus 1 local library online session). Online classes: https://chumzygood.github.io/senior-tech-classes/metros/online/
+Yes. 113 current upcoming classes are online (112 on the Online page from Senior Planet from AARP, plus 1 local library online session). Online classes: https://chumzygood.github.io/senior-tech-classes/metros/online/
 
 ### What topics do the classes cover?
 Internet and online tools (132), computer basics (111), smartphones and tablets (83), tech help (75), email (49), online safety (49), AI and Copilot (29), and Excel and spreadsheets (10). A class can have more than one topic. Topic pages: https://chumzygood.github.io/senior-tech-classes/topics/
