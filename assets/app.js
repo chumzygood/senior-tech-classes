@@ -706,3 +706,74 @@
     })
     .catch(function () {});
 })();
+
+/* ---- Noon improvements Dec 28, 2026: recently viewed classes (stored only in this browser) ---- */
+(function () {
+  var BASE = "/senior-tech-classes/";
+  var KEY = "stc-recent-classes";
+  var MAX = 8;
+  function readRecent() {
+    try {
+      var list = JSON.parse(window.localStorage.getItem(KEY) || "[]");
+      return Array.isArray(list) ? list.filter(function (s) { return typeof s === "string"; }) : [];
+    } catch (e) { return []; }
+  }
+  function writeRecent(list) {
+    try { window.localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function escapeHtml(value) {
+    return String(value || "").replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function localToday() {
+    var d = new Date();
+    return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
+  }
+  function isPast(c) {
+    var today = localToday();
+    if (c.end_date && c.end_date >= today) return false;
+    if (c.recurring === true) return Boolean(c.end_date && c.end_date < today);
+    return Boolean(c.start_date && c.start_date < today);
+  }
+
+  /* Record a visit on class detail pages */
+  var actions = document.querySelector("[data-class-actions][data-slug]");
+  if (actions) {
+    var slug = actions.getAttribute("data-slug");
+    var list = readRecent().filter(function (s) { return s !== slug; });
+    list.unshift(slug);
+    writeRecent(list.slice(0, MAX));
+  }
+
+  /* Show the list on the homepage and the saved-classes page */
+  var box = document.querySelector("[data-recent-classes]");
+  if (!box || !window.fetch) return;
+  var listEl = box.querySelector("[data-recent-list]");
+  var clearBtn = box.querySelector("[data-recent-clear]");
+  fetch(BASE + "data/classes.json")
+    .then(function (r) { return r.json(); })
+    .then(function (payload) {
+      var bySlug = {};
+      (payload.classes || []).forEach(function (c) { bySlug[c.slug] = c; });
+      function render() {
+        var items = readRecent().map(function (s) { return bySlug[s]; }).filter(Boolean);
+        if (!items.length) { box.hidden = true; listEl.innerHTML = ""; return; }
+        listEl.innerHTML = items.map(function (c) {
+          var href = BASE + "classes/" + encodeURIComponent(c.slug) + "/";
+          var place = c.metro_slug === "online" ? "Online" : c.city + ", " + c.state;
+          return "<li><a href=\"" + href + "\">" + escapeHtml(c.title) + "</a>" +
+            '<span class="meta"> — ' + escapeHtml(c.schedule || c.start_date || "") + " · " + escapeHtml(place) +
+            (isPast(c) ? " · <strong>Past class</strong>" : "") + "</span></li>";
+        }).join("");
+        box.hidden = false;
+      }
+      if (clearBtn) clearBtn.addEventListener("click", function () {
+        writeRecent([]);
+        render();
+      });
+      render();
+    })
+    .catch(function () {});
+})();

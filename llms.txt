@@ -63,3 +63,75 @@ Current upcoming start dates run from 2026-12-28 to 2027-03-15. Past one-time cl
 
 ### How do I register, save, or share a class with a family member?
 Every class page has a direct registration link to the official provider, plus buttons to save the class in the browser, copy class details to paste into an email or text, download a calendar (.ics) file, or print. On /saved/, visitors can copy their entire saved list or download all saved classes in one .ics file. Filtered searches on /classes/ update the URL so a caregiver can share a link like https://chumzygood.github.io/senior-tech-classes/classes/?metro=online&cost=free directly.
+
+## Metro and topic summaries
+Short answers copied from the "at a glance" sections on the metro and topic pages, based on current upcoming listings as last checked on 2026-12-28. Counts change as classes are added or end.
+
+### Atlanta classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 2 upcoming technology classes for older adults in the Atlanta area, with start dates from January 6, 2027 to January 19, 2027. None of the source pages states that the class is free, so each listing shows the cost as the source gives it or as not stated. All are in person. Providers: Cobb County Senior Services (1) and Cobb County Public Library (1). Locations listed: Marietta (1) and Mableton (1). Most common topics: Computer basics (2). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/atlanta/
+
+### Austin classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 10 upcoming technology classes for older adults in the Austin area, with start dates from December 29, 2026 to February 18, 2027. All 10 of these classes say free on the official source page. All are in person. Provider: Austin Public Library (10). Most common topics: Tech help (10). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/austin/
+
+### Boston classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 9 upcoming technology classes for older adults in the Boston area, with start dates from December 29, 2026 to February 2, 2027. None of the source pages states that the class is free, so each listing shows the cost as the source gives it or as not stated. All are in person. Provider: Boston Public Library (9). Locations listed: Mattapan (6), Charlestown (1), Dorchester (1) and Boston (1). Most common topics: Smartphones and tablets (9), Internet and online tools (9), Tech help (9) and Computer basics (6). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/boston/
+
+### Chicago classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 20 upcoming technology classes for older adults in the Chicago area, with start dates from December 29, 2026 to March 12, 2027. 1 of them says free on the official source page; for the other 19, the source page does not state a cost. All are in person. Provider: Chicago Public Library (20). Most common topics: Computer basics (15), Internet and online tools (14), Tech help (4) and AI and Copilot (3). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/chicago/
+
+### Denver classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 61 upcoming technology classes for older adults in the Denver area, with start dates from January 4, 2027 to March 15, 2027. All 61 of these classes say free on the official source page. All are in person. Provider: Senior Planet from AARP (61). Most common topics: Internet and online tools (20), Tech help (15), Smartphones and tablets (14) and Computer basics (9). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/denver/
+
+### Houston classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 28 upcoming technology classes for older adults in the Houston area, with start dates from December 28, 2026 to January 26, 2027. 3 of them say free on the official source page; for the other 25, the source page does not state a cost. All are in person. Provider: Harris County Public Library (28). Locations listed: Houston (16), Humble (4), Highlands (3), Galena Park (2), Spring (2) and South Houston (1). Most common topics: Computer basics (16), Internet and online tools (13), Email (12) and Smartphones and tablets (12). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/houston/
+
+### Los Angeles classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 6 upcoming technology classes for older adults in the Los Angeles area, with start dates from January 8, 2027 to January 29, 2027. None of the source pages states that the class is free, so each listing shows the cost as the source gives it or as not stated. All are in person. Provider: LA County Library (6). Locations listed: West Hollywood (5) and Bell Gardens (1). Most common topics: Smartphones and tablets (3), Tech help (2) and Computer basics (2). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/los-angeles/
+
+### Miami classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 8 upcoming technology classes for older adults in the Miami area, with start dates from January 11, 2027 to January 28, 2027. 7 of them say free on the official source page; for the other one, the source page does not state a cost. All are in person. Providers: Senior Planet from AARP (7) and Miami-Dade Public Library System (1). Locations listed: Miami (7) and Miami Beach (1). Most common topics: Internet and online tools (4), Email (3), Computer basics (3) and Smartphones and tablets (2). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/miami/
+
+### Minneapolis classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 20 upcoming technology classes for older adults in the Minneapolis area, with start dates from December 28, 2026 to January 12, 2027. None of the source pages states that the class is free, so each listing shows the cost as the source gives it or as not stated. All are in person. Provider: Hennepin County Library (20). Locations listed: Minneapolis (11), Maple Grove (2), Brooklyn Center (2), Minnetonka (2), Eden Prairie (2) and Bloomington (1). Most common topics: Tech help (20), Smartphones and tablets (17), Email (17) and Internet and online tools (17). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/minneapolis/
+
+### New York classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 28 upcoming technology classes for older adults in the New York area, with start dates from December 30, 2026 to February 25, 2027. 20 of them say free on the official source page; for the other 8, the source page does not state a cost. All are in person. Providers: Senior Planet from AARP (20), The New York Public Library (5) and NYC Aging / older adult center listing (3). Locations listed: Plattsburgh (20), New York (5), Brooklyn (2) and Bronx (1). Most common topics: Computer basics (15), Smartphones and tablets (6), Online safety (6) and Internet and online tools (4). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/new-york/
+
+### Online classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 112 online technology classes for older adults, with start dates from December 28, 2026 to February 24, 2027. All 112 of these classes say free on the official source page. All 112 are held online. Provider: Senior Planet from AARP (112). Most common topics: Internet and online tools (43), Computer basics (37), Online safety (22) and Smartphones and tablets (12). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/online/
+
+### San Francisco classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 5 upcoming technology classes for older adults in the San Francisco area, with start dates from January 15, 2027 to February 26, 2027. None of the source pages states that the class is free, so each listing shows the cost as the source gives it or as not stated. All are in person. Provider: San Francisco Public Library (5). Most common topics: Computer basics (2), Smartphones and tablets (2) and Tech help (1). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/san-francisco/
+
+### Seattle classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 3 upcoming technology classes for older adults in the Seattle area, with start dates from January 9, 2027 to March 6, 2027. None of the source pages states that the class is free, so each listing shows the cost as the source gives it or as not stated. All are in person. Provider: King County Library System (3). Most common topics: Computer basics (3), Smartphones and tablets (3), Email (3) and Internet and online tools (3). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/seattle/
+
+### Washington classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 14 upcoming technology classes for older adults in the Washington area, with start dates from January 5, 2027 to February 9, 2027. 12 of them say free on the official source page; for the other 2, the source page does not state a cost. 13 are in person and 1 is online. Providers: Senior Planet from AARP (12) and District of Columbia Public Library (2). Locations listed: Montgomery County (12) and Washington (2). Most common topics: Internet and online tools (5), Online safety (4), Tech help (2) and AI and Copilot (1). A class can have more than one topic. Page: https://chumzygood.github.io/senior-tech-classes/metros/washington/
+
+### AI and Copilot classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 29 upcoming AI and Copilot classes for older adults, with start dates from December 29, 2026 to February 17, 2027. 26 of them say free on the official source page; for the other 3, the source page does not state a cost. 10 are online and 19 are in person. Where: online (10), Denver (9), New York (4), Chicago (3), Houston (1), Miami (1) and Washington (1). Page: https://chumzygood.github.io/senior-tech-classes/topics/ai/
+
+### Computer basics classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 111 upcoming computer basics classes for older adults, with start dates from December 28, 2026 to March 6, 2027. 60 of them say free on the official source page; for the other 51, the source page does not state a cost. 37 are online and 74 are in person. Where: online (37), Houston (16), Chicago (15), New York (15), Denver (9), Boston (6), Seattle (3), Miami (3), Atlanta (2), San Francisco (2), Los Angeles (2) and Washington (1). Page: https://chumzygood.github.io/senior-tech-classes/topics/computer-basics/
+
+### Email classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 49 upcoming email classes for older adults, with start dates from December 28, 2026 to March 6, 2027. 14 of them say free on the official source page; for the other 35, the source page does not state a cost. All are in person. Where: Minneapolis (17), Houston (12), Denver (8), Boston (3), Seattle (3), Miami (3), New York (2) and Chicago (1). Page: https://chumzygood.github.io/senior-tech-classes/topics/email/
+
+### Excel and spreadsheets classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 10 upcoming Excel and spreadsheet classes for older adults, with start dates from December 28, 2026 to March 1, 2027. 2 of them say free on the official source page; for the other 8, the source page does not state a cost. All are in person. Where: Houston (7), Denver (2) and New York (1). Page: https://chumzygood.github.io/senior-tech-classes/topics/excel/
+
+### Internet and online tools classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 132 upcoming internet and online tools classes for older adults, with start dates from December 28, 2026 to March 15, 2027. 79 of them say free on the official source page; for the other 53, the source page does not state a cost. 43 are online and 89 are in person. Where: online (43), Denver (20), Minneapolis (17), Chicago (14), Houston (13), Boston (9), Washington (5), New York (4), Miami (4) and Seattle (3). Page: https://chumzygood.github.io/senior-tech-classes/topics/internet/
+
+### Online safety classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 49 upcoming online safety classes for older adults, with start dates from December 28, 2026 to February 17, 2027. 39 of them say free on the official source page; for the other 10, the source page does not state a cost. 22 are online and 27 are in person. Where: online (22), Houston (9), Denver (6), New York (6), Washington (4) and Chicago (2). Page: https://chumzygood.github.io/senior-tech-classes/topics/online-safety/
+
+### Smartphones and tablets classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 83 upcoming smartphone and tablet classes for older adults, with start dates from December 28, 2026 to March 6, 2027. 35 of them say free on the official source page; for the other 48, the source page does not state a cost. 12 are online and 71 are in person. Where: Minneapolis (17), Denver (14), Houston (12), online (12), Boston (9), New York (6), Los Angeles (3), Seattle (3), Chicago (2), Miami (2), San Francisco (2) and Washington (1). Page: https://chumzygood.github.io/senior-tech-classes/topics/smartphones/
+
+### Tech help classes at a glance
+As of December 28, 2026, SeniorTechClasses lists 75 upcoming tech help classes for older adults, with start dates from December 28, 2026 to March 6, 2027. 25 of them say free on the official source page; for the other 50, the source page does not state a cost. 1 is online and 74 are in person. Where: Minneapolis (20), Denver (15), Austin (10), Houston (9), Boston (9), Chicago (4), Seattle (3), Washington (2), Los Angeles (2) and San Francisco (1). Page: https://chumzygood.github.io/senior-tech-classes/topics/tech-help/
+
+### Can I find classes I looked at earlier?
+Yes. The homepage and the saved-classes page show a "Recently viewed classes" list of class pages opened in the same browser, newest first. The list is kept only in that browser on that device and can be cleared with "Clear recently viewed". Each class page also lists up to 4 other upcoming classes, preferring the same metro area and shared topics.

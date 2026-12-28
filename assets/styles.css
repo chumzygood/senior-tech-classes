@@ -234,3 +234,10 @@ html.reading-mode input, html.reading-mode select { border: 2px solid #000; colo
 .filter-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; }
 .filter-more-wrap { margin-top: 1rem; }
 .saved-tools { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.75rem 0 1rem; }
+
+/* Noon improvements Dec 28, 2026: recently viewed, related classes */
+.recent-classes, .related-classes { margin: 1.25rem 0; }
+.recent-list, .related-class-list { padding-left: 1.25rem; margin: 0.5rem 0; }
+.recent-list li, .related-class-list li { margin: 0.4rem 0; }
+.recent-list a, .related-class-list a { font-weight: 600; }
+.glance { margin: 1rem 0 1.25rem; }
