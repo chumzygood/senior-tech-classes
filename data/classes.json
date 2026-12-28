@@ -1,11 +1,11 @@
 {
   "site": "SeniorTechClasses",
   "generated": "2026-12-24",
-  "last_checked": "2026-12-27",
+  "last_checked": "2026-12-28",
   "as_of": "late December 2026",
   "rule": "Official sources only. A class is listed only when the fetched source page confirmed the title, a senior audience, and an upcoming or recurring schedule.",
   "counts": {
-    "classes": 314,
+    "classes": 335,
     "metros": 14
   },
   "metros": [
@@ -52,7 +52,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -81,7 +81,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -110,7 +110,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -139,7 +139,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -168,7 +168,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -197,7 +197,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -228,7 +228,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -258,7 +258,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -290,7 +290,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -323,7 +323,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -353,7 +353,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -385,7 +385,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -414,7 +414,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -443,7 +443,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -472,7 +472,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -504,7 +504,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -535,7 +535,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -566,7 +566,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -597,7 +597,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -628,7 +628,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -660,7 +660,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -692,7 +692,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -724,7 +724,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -753,7 +753,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -785,7 +785,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -816,7 +816,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -847,7 +847,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -879,7 +879,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -911,7 +911,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -940,7 +940,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -969,7 +969,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -998,7 +998,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1027,7 +1027,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1056,7 +1056,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1085,7 +1085,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1114,7 +1114,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1143,7 +1143,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1174,7 +1174,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1203,7 +1203,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1233,7 +1233,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1262,7 +1262,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1291,7 +1291,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1323,7 +1323,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1352,7 +1352,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1384,7 +1384,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1414,7 +1414,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1445,7 +1445,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1474,7 +1474,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1503,7 +1503,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1533,7 +1533,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1562,7 +1562,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1595,7 +1595,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1627,7 +1627,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1657,7 +1657,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1689,7 +1689,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1718,7 +1718,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1747,7 +1747,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1777,7 +1777,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1806,9 +1806,99 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-multi-week-courses-digital-skills-for-managing-your-health-251546",
+      "slug": "seniorplanet-locations-north-country-multi-week-courses-digital-skills-c280fb9a",
+      "title": "Digital Skills for Managing Your Health",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Monday & Wednesday, 10:15 AM - 11:30 AM EST",
+      "format": "in-person",
+      "schedule": "January 4, 2027 to February 3, 2027; 10:15 AM - 11:30 AM EST",
+      "start_date": "2027-01-04",
+      "end_date": "2027-02-03",
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/digital-skills-for-managing-your-health/251546",
+      "source_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/digital-skills-for-managing-your-health/251546",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Curious about how the internet and technology can help you manage and improve your health? Join this 10-session series as we explore a variety of online tools and resources you can use to learn about health topics and reach your health goals. We\u2019ll cover how to find and evaluate information online, review features of health portals, use apps to track nutrition and fitness, and more! You\u2019ll also learn about privacy and security best practices.",
+      "topics": [
+        "computer-basics",
+        "internet"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": true
+    },
+    {
+      "id": "seniorplanet-locations-north-country-multi-week-courses-exploring-smartphone-apps-222365",
+      "slug": "seniorplanet-locations-north-country-multi-week-courses-exploring-smar-0f3158f7",
+      "title": "Exploring Smartphone Apps",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Monday & Wednesday, 10:15 AM - 11:30 AM EST",
+      "format": "in-person",
+      "schedule": "January 4, 2027 to February 3, 2027; 10:15 AM - 11:30 AM EST",
+      "start_date": "2027-01-04",
+      "end_date": "2027-02-03",
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/exploring-smartphone-apps/222365",
+      "source_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/exploring-smartphone-apps/222365",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "In this 10-session series, we\u2019ll explore useful and fun apps that are relevant to the group, such as messaging apps, entertainment apps, fitness apps, and more! The series includes lectures and hands-on sessions to really get to know the apps. It is open to both iPhone and Android users. Please note that this series focuses on using apps on your smartphone and will not cover every smartphone question.",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": true
+    },
+    {
+      "id": "seniorplanet-locations-north-country-multi-week-courses-ipad-essentials-5-232191",
+      "slug": "seniorplanet-locations-north-country-multi-week-courses-ipad-essential-2f6e7101",
+      "title": "iPad Essentials",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Monday & Wednesday, 1:30 PM - 2:45 PM EST",
+      "format": "in-person",
+      "schedule": "January 4, 2027 to March 10, 2027; 1:30 PM - 2:45 PM EST",
+      "start_date": "2027-01-04",
+      "end_date": "2027-03-10",
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/ipad-essentials-5/232191",
+      "source_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/ipad-essentials-5/232191",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "This 5-week course will cover the essentials of how to use the Apple iPad, how to navigate the internet, and how to send and receive email. By the end of the course, you\u2019ll have a foundation for using an iPad and the internet to enrich your life. We highly recommend that you follow iPad Essentials with Tech Resources for Everyday Life, which will offer additional practice.",
+      "topics": [
+        "smartphones",
+        "email",
+        "internet"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": true
     },
     {
       "id": "austin-7791655",
@@ -1835,7 +1925,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1867,7 +1957,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1896,7 +1986,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1925,7 +2015,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1954,7 +2044,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1983,7 +2073,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2012,7 +2102,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2042,7 +2132,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2071,7 +2161,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2100,7 +2190,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2131,7 +2221,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2164,7 +2254,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2193,7 +2283,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2224,7 +2314,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2254,7 +2344,7 @@
         "computer-basics",
         "excel"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2285,7 +2375,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2316,7 +2406,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2348,7 +2438,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2377,7 +2467,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2406,7 +2496,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2435,7 +2525,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2464,7 +2554,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2493,7 +2583,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2522,7 +2612,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2552,7 +2642,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2581,7 +2671,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2610,8 +2700,100 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-multi-week-courses-navigating-life-transitions-in-a-digital-world-3-231474",
+      "slug": "seniorplanet-locations-north-country-multi-week-courses-navigating-lif-5c608db2",
+      "title": "Navigating Life Transitions in a Digital World",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Tuesday & Thursday, 10:15 AM - 11:30 AM EST",
+      "format": "in-person",
+      "schedule": "January 5, 2027 to February 4, 2027; 10:15 AM - 11:30 AM EST",
+      "start_date": "2027-01-05",
+      "end_date": "2027-02-04",
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/navigating-life-transitions-in-a-digital-world-3/231474",
+      "source_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/navigating-life-transitions-in-a-digital-world-3/231474",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "This practical multi-week series is designed to help you stay organized and confident as life evolves.\u00a0 We\u2019ll explore online resources and tools for estate planning, caregiving, understanding Medicare options, and safely storing important documents.\u00a0 You\u2019ll also learn how to use Facebook Marketplace for selling online and get an inside look at the AARP Digital Vault.\u00a0 This series will show you how digital tools can help you plan ahead, protect what matters, and move forward with clarity.",
+      "topics": [
+        "internet",
+        "online-safety"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": true
+    },
+    {
+      "id": "seniorplanet-locations-north-country-multi-week-courses-beyond-the-basics-browser-based-3-231475",
+      "slug": "seniorplanet-locations-north-country-multi-week-courses-beyond-the-bas-7c57e9e6",
+      "title": "Beyond the Basics- Browser-Based",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Tuesday & Thursday, 1:30 PM - 2:45 PM EST",
+      "format": "in-person",
+      "schedule": "January 5, 2027 to March 11, 2027; 1:30 PM - 2:45 PM EST",
+      "start_date": "2027-01-05",
+      "end_date": "2027-03-11",
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/beyond-the-basics-browser-based-3/231475",
+      "source_url": "https://seniorplanet.org/locations/north-country/multi-week-courses/beyond-the-basics-browser-based-3/231475",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "This 10-week, PC-based course expands on the concepts and skills taught in Computer Basics and explores the internet as an everyday resource. You\u2019ll improve your research skills; explore more email features; use Google Drive, Photos, and Docs; and go over how to stay safe online. You\u2019ll also learn how the internet can be a great source for entertainment, health information, and more! This course is a good opportunity to expand your ability to use computers to improve and enrich your daily life.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "internet",
+        "online-safety"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": true
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-intro-to-digital-wallets-11-251571",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-intro-to-digita-7510218a",
+      "title": "Intro to Digital Wallets",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, January 5, 2027; 3:00 PM EST",
+      "start_date": "2027-01-05",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/intro-to-digital-wallets-11/251571",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/intro-to-digital-wallets-11/251571",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "What item can you not leave home without? If you said your phone, this lecture is for you! If you said your wallet, you should probably come too! The digital wallets on our smartphones allow us to go about our daily lives without ever needing to pull out our actual wallets. In this presentation, we\u2019ll review the basic features of the most popular digital wallets: Apple Wallet and Google Wallet and talk about their many uses beyond purchases. We\u2019ll also discuss features/considerations for security and privacy.",
+      "topics": [
+        "smartphones",
+        "online-safety"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -2639,7 +2821,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2671,7 +2853,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2701,7 +2883,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2730,7 +2912,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2759,7 +2941,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2788,7 +2970,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2817,7 +2999,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2848,7 +3030,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2880,7 +3062,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2911,7 +3093,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2940,7 +3122,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2970,7 +3152,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2999,7 +3181,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3028,7 +3210,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3057,7 +3239,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3086,7 +3268,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -3118,7 +3300,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3147,7 +3329,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3177,7 +3359,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3207,7 +3389,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3238,7 +3420,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3267,7 +3449,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3297,7 +3479,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3327,7 +3509,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3356,7 +3538,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3385,7 +3567,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3414,7 +3596,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3444,7 +3626,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3473,8 +3655,38 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-p2p-payments-2-251574",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-p2p-payments-2-f468e8fa",
+      "title": "P2P Payments",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, January 7, 2027; 3:00 PM EST",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/p2p-payments-2/251574",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/p2p-payments-2/251574",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Since PayPal debuted over twenty years ago, person-to-person payments have become commonplace. In this lecture, you\u2019ll learn about some of today\u2019s most popular P2P payment services, including PayPal, Venmo, and CashApp. We\u2019ll cover some of the basic functions of these services, how they compare, and tips for using them safely.",
+      "topics": [
+        "smartphones",
+        "online-safety"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -3503,7 +3715,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3534,7 +3746,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3563,7 +3775,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3593,7 +3805,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3622,7 +3834,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3654,7 +3866,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3683,7 +3895,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3712,7 +3924,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3741,7 +3953,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3770,7 +3982,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3799,7 +4011,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3829,7 +4041,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3858,7 +4070,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3891,7 +4103,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3923,7 +4135,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3952,7 +4164,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3982,7 +4194,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4014,7 +4226,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4044,7 +4256,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4074,7 +4286,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4105,7 +4317,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4134,7 +4346,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4166,7 +4378,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4195,7 +4407,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4224,7 +4436,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4254,7 +4466,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4283,7 +4495,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4312,7 +4524,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4341,7 +4553,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4373,7 +4585,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4402,7 +4614,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4431,7 +4643,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4464,7 +4676,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4493,7 +4705,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4523,7 +4735,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4554,7 +4766,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4583,7 +4795,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4612,7 +4824,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -4642,7 +4854,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4671,7 +4883,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4700,7 +4912,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4729,7 +4941,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4759,7 +4971,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4788,8 +5000,68 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-ai-disinformation-9-251555",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-ai-disinformati-f3a7ab91",
+      "title": "AI & Disinformation",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, January 12, 2027; 3:00 PM EST",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/ai-disinformation-9/251555",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/ai-disinformation-9/251555",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Disinformation refers to false information created to mislead people, and it\u2019s nothing new. But today\u2019s AI-powered tools and social media have made it easier and faster to create and spread disinformation. In this lecture, we\u2019ll explore how AI is used to create convincing deepfakes and clone voices, making it challenging to distinguish between real and fake content. We\u2019ll also review best practices for evaluating information and explore tech tools that can help identify content created with AI.",
+      "topics": [
+        "ai",
+        "online-safety"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": false
+    },
+    {
+      "id": "hclib-6b123773f73c4c0284f4b070",
+      "slug": "hclib-6b123773f73c4c0284f4b070-cefe1441",
+      "title": "Tech Help for Seniors",
+      "provider": "Hennepin County Library",
+      "city": "Bloomington",
+      "state": "MN",
+      "metro": "Minneapolis",
+      "metro_slug": "minneapolis",
+      "venue": "Penn Lake",
+      "format": "in-person",
+      "schedule": "Tuesday, January 12, 2027, 1:00pm \u2013 4:00pm",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hclib.bibliocommons.com/v2/events/6b123773f73c4c0284f4b070",
+      "source_url": "https://hclib.bibliocommons.com/v2/events/6b123773f73c4c0284f4b070",
+      "source_name": "Hennepin County Library",
+      "source_type": "public library calendar",
+      "audience": "Computers and Technology Seniors English",
+      "description": "Seniors, get one-on-one technology support for your personal device (smartphone, tablet or laptop). This program is staffed by tech support volunteers with expertise in working with adults age 60 and older to navigate the digital landscape. Bring your own device, or a library computer will be available. Registration required. Please call the library at 612-543-5800 to make an appointment for one 55-minute session. Registration is limited. If you need to cancel your appointment, please call the library to open a spot for another patron. Collaborator: Senior Community Services (SCS). Please note: This Tech Help for Seniors program with SCS is for people age 60+. You must be registered with SCS to attend an appointment; registration is free. This age limit is a condition of the funding for this program provided by the State of Minnesota Department of Human Services. If you are younger than 60, please see the additional Tech Help programs provided at other Hennepin County libraries.",
+      "topics": [
+        "smartphones",
+        "tech-help"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -4818,7 +5090,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4847,7 +5119,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4876,7 +5148,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4905,7 +5177,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4934,7 +5206,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4963,7 +5235,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4992,7 +5264,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5021,7 +5293,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5050,7 +5322,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -5079,7 +5351,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5109,7 +5381,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5139,7 +5411,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5168,7 +5440,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5197,7 +5469,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5226,7 +5498,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5255,7 +5527,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5284,8 +5556,37 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-is-that-ai-251572",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-is-that-ai-2515-c919d541",
+      "title": "Is that AI?",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, January 14, 2027; 3:00 PM EST",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/is-that-ai/251572",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/is-that-ai/251572",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "With the advances in artificial intelligence (AI) technology, AI programs can now create text, images, and much more. At first sight, it may be hard to tell if what you see was created or altered by AI. In this session, we\u2019ll teach you tips and tools to help you determine if an image or piece of writing was generated by AI. We\u2019ll also discuss what tech companies like Google are doing to create systems to detect the use of AI.",
+      "topics": [
+        "ai"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -5314,7 +5615,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5346,7 +5647,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5375,7 +5676,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5404,7 +5705,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5433,7 +5734,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5462,7 +5763,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5491,7 +5792,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5520,7 +5821,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5550,7 +5851,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5579,7 +5880,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5608,7 +5909,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5640,7 +5941,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5670,7 +5971,7 @@
         "ai",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5699,7 +6000,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5728,7 +6029,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5761,7 +6062,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5790,7 +6091,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5820,7 +6121,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5849,7 +6150,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5879,7 +6180,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5908,7 +6209,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5937,7 +6238,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5966,7 +6267,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5995,7 +6296,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6024,8 +6325,37 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-3d-printing-at-a-glance-4-251554",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-3d-printing-at-2b50fcbc",
+      "title": "3D Printing at a Glance",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, January 19, 2027; 3:00 PM EST",
+      "start_date": "2027-01-19",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/3d-printing-at-a-glance-4/251554",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/3d-printing-at-a-glance-4/251554",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Explore how 3D printing is becoming a practical tool for everyday life. This presentation offers an introductory look at what 3D printers can do, how they work, and how they can help with everything from simple home fixes to creative custom projects.",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -6054,7 +6384,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6083,7 +6413,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6112,7 +6442,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6141,7 +6471,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6170,7 +6500,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6199,7 +6529,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6228,7 +6558,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6257,7 +6587,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6286,7 +6616,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -6315,7 +6645,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6344,7 +6674,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6373,7 +6703,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6402,7 +6732,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6432,7 +6762,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6461,7 +6791,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6490,7 +6820,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6519,8 +6849,37 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-virtual-reality-at-a-glance-4-251584",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-virtual-reality-08a07382",
+      "title": "Virtual Reality at a Glance",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, January 21, 2027; 3:00 PM EST",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/virtual-reality-at-a-glance-4/251584",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/virtual-reality-at-a-glance-4/251584",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Virtual reality technology is quickly growing in popularity and expanding across multiple industries. This lecture will explain what it is, how it works, and introduce a few of the most popular VR devices. We will also cover some exciting VR games, programs and apps that can help you exercise, explore the world, connect with others, and have fun!",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -6548,7 +6907,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6577,7 +6936,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6606,7 +6965,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6636,7 +6995,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6665,7 +7024,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6694,7 +7053,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6723,7 +7082,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6753,7 +7112,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6782,7 +7141,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6811,7 +7170,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6840,7 +7199,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6869,7 +7228,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6898,7 +7257,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6927,7 +7286,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -6959,7 +7318,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6988,7 +7347,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7017,7 +7376,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7050,7 +7409,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7079,7 +7438,7 @@
       "topics": [
         "excel"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7108,8 +7467,37 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-intro-to-chatting-with-ai-251570",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-intro-to-chatti-24e38321",
+      "title": "Intro to Chatting with AI",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, January 26, 2027; 3:00 PM EST",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/intro-to-chatting-with-ai/251570",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/intro-to-chatting-with-ai/251570",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Curious about using ChatGPT or Gemini but not sure where to start? In this lecture, we\u2019ll explore tips for using generative AI chat programs so you can make them work for you. You\u2019ll learn how to write questions, or prompts, that are specific and effective at getting helpful responses. Whether you plan to use them at work, for personal projects, or just for fun, we\u2019ll show you how this tech can help you with all sorts of tasks. We\u2019ll also cover best practices for privacy and security so you can be a confident user.",
+      "topics": [
+        "ai"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -7138,7 +7526,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7167,7 +7555,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7196,7 +7584,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7225,7 +7613,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7254,7 +7642,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7283,7 +7671,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7313,7 +7701,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7342,7 +7730,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7371,7 +7759,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -7400,7 +7788,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -7429,7 +7817,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7458,7 +7846,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -7487,7 +7875,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7516,7 +7904,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7545,7 +7933,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7574,7 +7962,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7603,7 +7991,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -7632,7 +8020,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -7661,7 +8049,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -7690,8 +8078,37 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-vpns-5-251585",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-vpns-5-251585-526994d7",
+      "title": "VPNs",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, January 28, 2027; 3:00 PM EST",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/vpns-5/251585",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/vpns-5/251585",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "In this lecture, you\u2019ll learn what VPNs (or Virtual Private Networks) do, when they can be helpful, and why many people can safely go without one. We\u2019ll review how to choose a VPN if you really need one, as well as simpler ways to protect your privacy online. You\u2019ll leave better informed, so you can make choices that feel right for you.",
+      "topics": [
+        "online-safety"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -7720,7 +8137,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7749,7 +8166,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7778,7 +8195,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7807,7 +8224,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7836,7 +8253,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7865,7 +8282,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7894,7 +8311,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7923,7 +8340,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -7952,7 +8369,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7981,7 +8398,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8010,7 +8427,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8039,7 +8456,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8068,7 +8485,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8100,7 +8517,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8129,7 +8546,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8158,7 +8575,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8187,7 +8604,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8216,7 +8633,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8245,7 +8662,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8274,8 +8691,37 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-ai-chatbots-nutrition-2-252201",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-ai-chatbots-nut-5d1ef4ad",
+      "title": "AI Chatbots & Nutrition",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, February 2, 2027; 3:00 PM EST",
+      "start_date": "2027-02-02",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/ai-chatbots-nutrition-2/252201",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/ai-chatbots-nutrition-2/252201",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Can AI help you eat better? In this lecture, we\u2019ll explore practical ways to use popular AI chatbots to learn about food and nutrition, plan meals, create grocery lists, and more. You\u2019ll learn best practices for getting good responses, verifying information, and protecting your privacy. We\u2019ll also discuss the limitations of using AI for nutrition and why it should complement, not replace, guidance from qualified healthcare professionals.",
+      "topics": [
+        "ai"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -8304,8 +8750,37 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-nutrition-tracking-apps-7-252222",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-nutrition-track-33f4911a",
+      "title": "Nutrition Tracking Apps",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, February 4, 2027; 3:00 PM EST",
+      "start_date": "2027-02-04",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/nutrition-tracking-apps-7/252222",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/nutrition-tracking-apps-7/252222",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Did you know understanding what you eat can help you eat healthier? Nutrition tracking apps make it easy to log what you eat and learn about the calories, protein, fiber, and other nutrients you\u2019re getting (or not getting) each day. You can also set goals and find healthy recipes to change your eating habits. In this introductory session, we\u2019ll give an overview of some popular nutrition apps. We\u2019ll look briefly at common features, including logging meals and tracking nutrients over time. We\u2019ll also share tips for choosing the best one for you.",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -8333,7 +8808,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8366,7 +8841,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8395,7 +8870,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8424,7 +8899,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8453,7 +8928,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8482,7 +8957,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8511,7 +8986,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8540,8 +9015,37 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-mindfulness-apps-2-252220",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-mindfulness-app-a1f59ee9",
+      "title": "Mindfulness Apps",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, February 9, 2027; 3:00 PM EST",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/mindfulness-apps-2/252220",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/mindfulness-apps-2/252220",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Mindfulness is the ability to be fully present and aware. You can practice mindfulness through simple activities. This lecture introduces mindfulness and its physical and mental benefits, such as reducing anxiety, improving memory, and lowering blood pressure. You\u2019ll learn about popular apps that teach breathing and meditation techniques, as well as new technology like wearable breath monitors and smart yoga mats.",
+      "topics": [
+        "smartphones"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -8569,7 +9073,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8598,8 +9102,37 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-wearables-at-a-glance-2-252231",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-wearables-at-a-3a4ef662",
+      "title": "Wearables at a Glance",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, February 11, 2027; 3:00 PM EST",
+      "start_date": "2027-02-11",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/wearables-at-a-glance-2/252231",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/wearables-at-a-glance-2/252231",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "From fitness trackers to smart glasses, wearable technology is here to stay! Whether you\u2019re a tech enthusiast or a tech newbie, there\u2019s something for everyone. Come to this lecture to learn about the health, wellness, and personal safety benefits of wearable technology.",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -8627,7 +9160,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8656,7 +9189,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8686,7 +9219,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8717,7 +9250,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8746,7 +9279,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8775,7 +9308,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8804,7 +9337,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8835,7 +9368,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8864,7 +9397,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8893,7 +9426,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8922,7 +9455,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8952,7 +9485,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -8982,7 +9515,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -9011,7 +9544,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -9040,7 +9573,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -9069,9 +9602,38 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": true
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-home-health-monitors-14-252218",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-home-health-mon-1412c17e",
+      "title": "Home Health Monitors",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, February 18, 2027; 3:00 PM EST",
+      "start_date": "2027-02-18",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/home-health-monitors-14/252218",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/home-health-monitors-14/252218",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Health technology is making it easier than ever to manage chronic conditions and monitor important health information from home. In this lecture, we\u2019ll explore tools like cholesterol monitors, glucometers, and digital weight and food scales. We\u2019ll discuss how these tools can track changes and patterns over time, making it easier to stay informed and have meaningful conversations with healthcare providers. We\u2019ll also cover practical considerations such as costs, convenience, privacy, and what to look for when choosing a device or service.",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
+      "recurring": false
     },
     {
       "id": "san-francisco-workshop-smartphone-class-for-older-adults-60-2027-02-19-sunset-branch-1305-",
@@ -9098,7 +9660,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9128,8 +9690,37 @@
         "excel",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-digital-tools-for-brain-health-8-252214",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-digital-tools-f-0623b36c",
+      "title": "Digital Tools for Brain Health",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Tuesday, February 23, 2027; 3:00 PM EST",
+      "start_date": "2027-02-23",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/digital-tools-for-brain-health-8/252214",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/digital-tools-for-brain-health-8/252214",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Stay sharp with technology! In this lecture, we\u2019ll explore digital tools to support habits that can help you stay sharp, including wearable devices, engaging websites, and informative podcasts. Discover practical resources to keep your mind active and enhance your cognitive well-being in today\u2019s digital world.",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -9157,8 +9748,37 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
+      "recurring": false
+    },
+    {
+      "id": "seniorplanet-locations-north-country-in-person-classes-intro-to-sleep-technologies-14-252219",
+      "slug": "seniorplanet-locations-north-country-in-person-classes-intro-to-sleep-21fec53b",
+      "title": "Intro to Sleep Technologies",
+      "provider": "Senior Planet from AARP",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "metro": "New York",
+      "metro_slug": "new-york",
+      "venue": "Senior Planet North Country",
+      "format": "in-person",
+      "schedule": "Thursday, February 25, 2027; 3:00 PM EST",
+      "start_date": "2027-02-25",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://seniorplanet.org/locations/north-country/in-person-classes/intro-to-sleep-technologies-14/252219",
+      "source_url": "https://seniorplanet.org/locations/north-country/in-person-classes/intro-to-sleep-technologies-14/252219",
+      "source_name": "Senior Planet from AARP",
+      "source_type": "recognized nonprofit program page",
+      "audience": "Older adults",
+      "description": "Sleep troubles? What if tech could help you sleep? This lecture gives an overview of different devices and wearable technologies that track sleep patterns, monitor sleep disorders, and may even improve your sleep. You\u2019ll also learn about mindfulness apps that offer guided meditations and other ways to promote healthy sleep habits.",
+      "topics": [
+        "computer-basics"
+      ],
+      "last_checked": "2026-12-28",
+      "first_added": "2026-12-28",
       "recurring": false
     },
     {
@@ -9186,7 +9806,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9216,7 +9836,7 @@
         "excel",
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9249,7 +9869,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9278,7 +9898,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9307,7 +9927,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9336,7 +9956,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-28",
       "first_added": "2026-12-24",
       "recurring": false
     }
