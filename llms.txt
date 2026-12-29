@@ -135,3 +135,13 @@ As of December 29, 2026, SeniorTechClasses lists 73 upcoming tech help classes f
 
 ### Can I find classes I looked at earlier?
 Yes. The homepage and the saved-classes page show a "Recently viewed classes" list of class pages opened in the same browser, newest first. The list is kept only in that browser on that device and can be cleared with "Clear recently viewed". Each class page also lists up to 4 other upcoming classes, preferring the same metro area and shared topics.
+
+## Finding classes by date (added December 29, 2026)
+
+- The search on https://chumzygood.github.io/senior-tech-classes/ and https://chumzygood.github.io/senior-tech-classes/classes/ has a "When" filter. Link to it with ?when=7, ?when=14, or ?when=30, for example https://chumzygood.github.io/senior-tech-classes/?when=7&metro=denver. It can be combined with metro, topic, cost, format, and q.
+- As of December 29, 2026: 95 current classes start within 7 days (by January 5, 2027), 187 within 14 days, and 332 within 30 days, out of 408 current classes. Multi-week and recurring classes that already started are counted.
+- Each class page shows a relative date note in the browser ("Starts today", "Starts in 5 days", or "This class has ended").
+- Each class page's Course structured data now includes hasCourseInstance (courseMode online or onsite, startDate, endDate when listed, and location for in-person classes), the audience as the source lists it, and topics.
+
+Q: How can I find senior tech classes happening this week?
+A: Open https://chumzygood.github.io/senior-tech-classes/?when=7 and add a metro, such as https://chumzygood.github.io/senior-tech-classes/?when=7&metro=new-york. Confirm the date and registration on the official source page linked from each class.

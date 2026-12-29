@@ -241,3 +241,7 @@ html.reading-mode input, html.reading-mode select { border: 2px solid #000; colo
 .recent-list li, .related-class-list li { margin: 0.4rem 0; }
 .recent-list a, .related-class-list a { font-weight: 600; }
 .glance { margin: 1rem 0 1.25rem; }
+
+/* Noon Dec 29, 2026 */
+.when-badge{display:inline-block;margin:.5rem 0;padding:.35rem .75rem;border-radius:999px;background:#e7f3ec;color:#14502f;font-weight:600}
+.when-badge.is-past{background:#f6e7e7;color:#7a1f1f}

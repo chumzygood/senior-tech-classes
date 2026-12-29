@@ -152,13 +152,29 @@
     var topic = value("filter-topic");
     var cost = value("filter-cost");
     var format = value("filter-format");
+    var when = value("filter-when");
     var hay = [item.title, item.provider, item.city, item.metro, item.venue, item.description].join(" ").toLowerCase();
     if (q && hay.indexOf(q) === -1) return false;
     if (metro && item.metro_slug !== metro) return false;
     if (topic && (item.topics || []).indexOf(topic) === -1) return false;
     if (cost && costKey(item) !== cost) return false;
     if (format && item.format !== format) return false;
+    if (when && !startsWithin(item, parseInt(when, 10))) return false;
     return true;
+  }
+
+  /* Noon Dec 29, 2026: "When" filter. A class matches when it is not past and starts on or before today + N days
+     (multi-week and recurring classes that already started still match). */
+  function addDaysIso(n) {
+    var d = new Date();
+    d.setDate(d.getDate() + n);
+    function pad2(x) { return (x < 10 ? "0" : "") + x; }
+    return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
+  }
+  function startsWithin(item, days) {
+    if (!days || isNaN(days)) return true;
+    if (isPastClass(item.start_date, item.end_date, item.recurring)) return false;
+    return Boolean(item.start_date && item.start_date <= addDaysIso(days));
   }
 
   var PAGE_SIZE = 25;
@@ -168,7 +184,8 @@
     ["metro", "filter-metro"],
     ["topic", "filter-topic"],
     ["cost", "filter-cost"],
-    ["format", "filter-format"]
+    ["format", "filter-format"],
+    ["when", "filter-when"]
   ];
 
   var resetBtn = null;
@@ -221,7 +238,7 @@
   }
 
   function active() {
-    return value("filter-q") || value("filter-metro") || value("filter-topic") || value("filter-cost") || value("filter-format");
+    return value("filter-q") || value("filter-metro") || value("filter-topic") || value("filter-cost") || value("filter-format") || value("filter-when");
   }
 
   function apply(keepLimit) {
@@ -776,4 +793,32 @@
       render();
     })
     .catch(function () {});
+})();
+
+/* ---- Noon Dec 29, 2026: relative date badge on class pages ("Starts today", "Starts in 5 days", "This class has ended") ---- */
+(function () {
+  var box = document.querySelector("[data-class-actions][data-slug]");
+  if (!box || document.querySelector("[data-when-badge]")) return;
+  var start = box.getAttribute("data-start") || "";
+  var end = box.getAttribute("data-end") || "";
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(start)) return;
+  function dayNum(iso) { var p = iso.split("-"); return Date.UTC(+p[0], +p[1] - 1, +p[2]) / 86400000; }
+  var now = new Date();
+  var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000;
+  var s = dayNum(start);
+  var e = /^\d{4}-\d{2}-\d{2}$/.test(end) ? dayNum(end) : null;
+  var text = "";
+  var cls = "when-badge";
+  if (e !== null && e < today) { text = "This class has ended."; cls += " is-past"; }
+  else if (e === null && s < today) { text = "This class date has passed."; cls += " is-past"; }
+  else if (s === today) text = "Starts today.";
+  else if (s === today + 1) text = "Starts tomorrow.";
+  else if (s > today) text = "Starts in " + (s - today) + " days.";
+  else text = "Under way now. Check the official page for the next session.";
+  if (!/is-past/.test(cls)) text += " Confirm with the provider before you go.";
+  var p = document.createElement("p");
+  p.className = cls;
+  p.setAttribute("data-when-badge", "");
+  p.textContent = text;
+  box.parentNode.insertBefore(p, box);
 })();
