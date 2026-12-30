@@ -140,6 +140,7 @@
       escapeHtml(item.format) + "</span><span>" + escapeHtml(costLabel(item)) + "</span></div>" +
       "<h3><a href=\"" + href + "\">" + escapeHtml(item.title) + "</a></h3>" +
       '<p class="meta"><span>' + escapeHtml(item.provider) + "</span><span>" +
+      (item.address && item.venue ? escapeHtml(item.venue) + "</span><span>" : "") +
       escapeHtml(item.city) + ", " + escapeHtml(item.state) + "</span><span>" +
       escapeHtml(item.schedule || item.start_date || "") + "</span></p>" +
       "<p>Last checked " + escapeHtml(longDate(item.last_checked)) + ".</p></article>"
@@ -153,7 +154,7 @@
     var cost = value("filter-cost");
     var format = value("filter-format");
     var when = value("filter-when");
-    var hay = [item.title, item.provider, item.city, item.metro, item.venue, item.description].join(" ").toLowerCase();
+    var hay = [item.title, item.provider, item.city, item.metro, item.venue, item.description].concat(item.meeting_schedule ? [item.address ? item.address.postalCode : "", item.meeting_schedule] : []).join(" ").toLowerCase();
     if (q && hay.indexOf(q) === -1) return false;
     if (metro && item.metro_slug !== metro) {
       var includeOnline = document.getElementById("filter-include-online");
@@ -580,6 +581,7 @@
         '<h3><a href="' + href + '">' + escapeHtml(item.title) + "</a></h3>" +
         (item.status === "canceled" ? '<p><strong>Canceled class</strong></p>' : "") +
         '<p class="meta"><span>' + escapeHtml(item.provider) + "</span><span>" +
+        (item.address && item.venue ? escapeHtml(item.venue) + "</span><span>" : "") +
         escapeHtml(item.city) + ", " + escapeHtml(item.state) + "</span><span>" +
         escapeHtml(item.schedule || item.start_date || "") + "</span></p>" +
         '<p><button type="button" class="secondary" data-unsave="' + escapeHtml(item.slug) + '">Remove from saved</button></p>' +
@@ -624,10 +626,11 @@
         var items = getSavedItems();
         if (!items.length) return;
         var text = "Saved SeniorTechClasses (" + items.length + ")\n\n" + items.map(function (c, idx) {
-          var loc = c.format === "online" ? "Online" : [c.venue, c.city, c.state].filter(Boolean).join(", ");
+          var loc = c.format === "online" ? "Online" : [c.venue, c.city, c.state + (c.address && c.address.postalCode ? " " + c.address.postalCode : "")].filter(Boolean).join(", ");
           return (idx + 1) + ". " + c.title + "\n" +
             "   Provider: " + c.provider + "\n" +
             "   Schedule: " + (c.schedule || c.start_date || "") + "\n" +
+            (c.meeting_schedule ? "   Meeting days and times: " + c.meeting_schedule + "\n" : "") +
             "   Location: " + loc + "\n" +
             "   Official source: " + (c.registration_url || c.source_url || "") + "\n" +
             "   Listing: https://chumzygood.github.io" + BASE + "classes/" + encodeURIComponent(c.slug) + "/";
@@ -659,7 +662,7 @@
         ];
         items.forEach(function (c) {
           var lastDay = c.end_date && /^\d{4}-\d{2}-\d{2}$/.test(c.end_date) && c.end_date >= c.start_date ? c.end_date : c.start_date;
-          var loc = c.format === "online" ? "Online" : [c.venue, c.city, c.state].filter(Boolean).join(", ");
+          var loc = c.format === "online" ? "Online" : [c.venue, c.city, c.state + (c.address && c.address.postalCode ? " " + c.address.postalCode : "")].filter(Boolean).join(", ");
           var listingUrl = "https://chumzygood.github.io" + BASE + "classes/" + encodeURIComponent(c.slug) + "/";
           var desc = [
             "Schedule as listed: " + (c.schedule || ""),
