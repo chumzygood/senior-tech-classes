@@ -1986,7 +1986,8 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": false
+      "recurring": false,
+      "status": "canceled"
     },
     {
       "id": "seniorplanet-classes-affordable-home-internet-250490",
@@ -2370,7 +2371,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "bpl-6ada6d30901b02002cc467b3",
@@ -5531,7 +5532,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "bpl-6ada6d30901b02002cc467b4",
@@ -7603,7 +7604,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "bpl-6ada6d30901b02002cc467b5",
@@ -8488,7 +8489,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "seniorplanet-locations-colorado-in-person-classes-is-this-ai-252325",
@@ -9601,7 +9602,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "bpl-6ada6d30901b02002cc467b6",
@@ -11510,7 +11511,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "bpl-6ada6d30901b02002cc467b7",
@@ -12074,7 +12075,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "chipublib-6b29725a89c5d52f8361f4e5",
@@ -12485,7 +12486,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "seniorplanet-locations-colorado-multi-week-courses-beyond-the-basics-browser-based-7-251174",
@@ -13020,7 +13021,7 @@
       ],
       "last_checked": "2026-12-30",
       "first_added": "2026-12-24",
-      "recurring": true
+      "recurring": false
     },
     {
       "id": "seniorplanet-locations-north-country-in-person-classes-home-health-monitors-14-252218",

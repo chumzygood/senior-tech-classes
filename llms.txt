@@ -16,6 +16,7 @@ SeniorTechClasses is an unofficial directory. Confirm every class on the officia
 - New: https://chumzygood.github.io/senior-tech-classes/new/
 - Metro areas: https://chumzygood.github.io/senior-tech-classes/metros/
 - Topics: https://chumzygood.github.io/senior-tech-classes/topics/
+- Classes by library and provider (all current classes): https://chumzygood.github.io/senior-tech-classes/providers/
 - About and FAQ: https://chumzygood.github.io/senior-tech-classes/about/
 - Source data (JSON): https://chumzygood.github.io/senior-tech-classes/data/classes.json
 
@@ -145,3 +146,39 @@ Yes. The homepage and the saved-classes page show a "Recently viewed classes" li
 
 Q: How can I find senior tech classes happening this week?
 A: Open https://chumzygood.github.io/senior-tech-classes/?when=7 and add a metro, such as https://chumzygood.github.io/senior-tech-classes/?when=7&metro=new-york. Confirm the date and registration on the official source page linked from each class.
+
+## Classes by library and provider (added December 30, 2026)
+As of December 30, 2026, https://chumzygood.github.io/senior-tech-classes/providers/ lists all 427 current classes, grouped by the library or organization offering them. Ended and canceled classes are not included.
+- [Austin Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-austin-public-library): 9 current classes; 0 online; 9 with a source that states the class is free.
+- [Boston Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-boston-public-library): 15 current classes; 0 online; 0 with a source that states the class is free.
+- [Chicago Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-chicago-public-library): 19 current classes; 0 online; 0 with a source that states the class is free.
+- [Cobb County Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-cobb-county-public-library): 1 current class; 0 online; 0 with a source that states the class is free.
+- [Cobb County Senior Services](https://chumzygood.github.io/senior-tech-classes/providers/#provider-cobb-county-senior-services): 1 current class; 0 online; 0 with a source that states the class is free.
+- [District of Columbia Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-district-of-columbia-public-library): 2 current classes; 1 online; 0 with a source that states the class is free.
+- [Fulton County Library System](https://chumzygood.github.io/senior-tech-classes/providers/#provider-fulton-county-library-system): 14 current classes; 0 online; 0 with a source that states the class is free.
+- [Harris County Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-harris-county-public-library): 33 current classes; 0 online; 3 with a source that states the class is free.
+- [Hennepin County Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-hennepin-county-library): 21 current classes; 0 online; 0 with a source that states the class is free.
+- [King County Library System](https://chumzygood.github.io/senior-tech-classes/providers/#provider-king-county-library-system): 3 current classes; 0 online; 0 with a source that states the class is free.
+- [LA County Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-la-county-library): 6 current classes; 0 online; 0 with a source that states the class is free.
+- [Miami-Dade Public Library System](https://chumzygood.github.io/senior-tech-classes/providers/#provider-miami-dade-public-library-system): 1 current class; 0 online; 0 with a source that states the class is free.
+- [NYC Aging / older adult center listing](https://chumzygood.github.io/senior-tech-classes/providers/#provider-nyc-aging-older-adult-center-listing): 3 current classes; 0 online; 0 with a source that states the class is free.
+- [San Francisco Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-san-francisco-public-library): 5 current classes; 0 online; 0 with a source that states the class is free.
+- [Senior Planet from AARP](https://chumzygood.github.io/senior-tech-classes/providers/#provider-senior-planet-from-aarp): 289 current classes; 173 online; 289 with a source that states the class is free.
+- [The New York Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-the-new-york-public-library): 5 current classes; 0 online; 0 with a source that states the class is free.
+
+## Preparing to attend
+Each current class page includes a short summary with its provider, location, listed schedule, and cost. Where the recorded official description gives explicit instructions about registration or what to bring, the page also quotes those instructions. Absence of a quote does not mean that registration is unnecessary or that no device is needed. Check the official source before attending.
+
+- [Tech Help by Appointment, Boston Public Library, 2026-12-30](https://chumzygood.github.io/senior-tech-classes/classes/bpl-6a8f12c160ccaf01c0212c72-665a381f/): “Make an appointment with a librarian by calling 617-242-1248 or emailing eerickson@bpl.org .”
+- [Basic Computer Skills Help, Chicago Public Library, 2026-12-30](https://chumzygood.github.io/senior-tech-classes/classes/chipublib-6971383a2c65973d00192501-71914d23/): “Book a 1-on-1 appointment, or just drop by the desk on the 2nd floor with any tech-related questions.”
+- [Drop-in Tech Help, Hennepin County Library, 2027-01-03](https://chumzygood.github.io/senior-tech-classes/classes/hclib-6a938c8a1c197d11325bd05c-11a8d274/): “No registration required.”
+- [Basic Tech Help, Harris County Public Library, 2027-01-04](https://chumzygood.github.io/senior-tech-classes/classes/hcpl-6b22da324f94b82ff0527048-dbb08672/): “Registration is required.”
+- [Group Tech Talk: Android, Senior Planet from AARP, 2027-01-04](https://chumzygood.github.io/senior-tech-classes/classes/seniorplanet-locations-colorado-in-person-classes-group-tech-talk-andr-74a727e5/): “Please bring your Android devices to the center with you!”
+- [Computer Class Level I, The New York Public Library, 2027-01-05](https://chumzygood.github.io/senior-tech-classes/classes/new-york-computer-class-level-i-2027-01-05-westchester-square-library-c4145f3b/): “This class is in Bengali.”
+- [Tech Help for Seniors, King County Library System, 2027-01-09](https://chumzygood.github.io/senior-tech-classes/classes/kcls-6b0f11db2bec4a0046a71867-bf104f80/): “Bring your smart phone, iPad or laptop and your questions.” “Please register.”
+
+Q: Can I see local and online senior tech classes together?
+A: Yes. On https://chumzygood.github.io/senior-tech-classes/classes/, choose a metro area and select "Also show online classes with this metro area", or open a link such as https://chumzygood.github.io/senior-tech-classes/classes/?metro=seattle&include_online=1. Other selected filters still apply.
+
+Q: Can SeniorTechClasses remember my metro area?
+A: Yes, if you choose "Remember ... as my area". The preference is stored only in that browser on that device, and "Forget my area" removes it. You can also save classes directly from listing cards without opening each class page.

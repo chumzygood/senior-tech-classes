@@ -155,7 +155,10 @@
     var when = value("filter-when");
     var hay = [item.title, item.provider, item.city, item.metro, item.venue, item.description].join(" ").toLowerCase();
     if (q && hay.indexOf(q) === -1) return false;
-    if (metro && item.metro_slug !== metro) return false;
+    if (metro && item.metro_slug !== metro) {
+      var includeOnline = document.getElementById("filter-include-online");
+      if (!(includeOnline && includeOnline.checked && metro !== "online" && item.format === "online")) return false;
+    }
     if (topic && (item.topics || []).indexOf(topic) === -1) return false;
     if (cost && costKey(item) !== cost) return false;
     if (format && item.format !== format) return false;
@@ -187,6 +190,24 @@
     ["format", "filter-format"],
     ["when", "filter-when"]
   ];
+
+  /* Noon Dec 30, 2026: optionally include online classes with a local metro. */
+  var includeWrap = document.createElement("div");
+  includeWrap.className = "include-online filter-include-online";
+  includeWrap.hidden = true;
+  includeWrap.innerHTML = '<label for="filter-include-online"><input type="checkbox" id="filter-include-online"> Also show online classes with this metro area</label>' +
+    '<p class="form-note" id="filter-include-online-note">Other filters still apply. To see online classes, leave Format set to any format or choose Online.</p>';
+  var filterGrid = panel.querySelector(".filter-grid");
+  if (filterGrid) filterGrid.parentNode.insertBefore(includeWrap, filterGrid.nextSibling);
+  var includeBox = document.getElementById("filter-include-online");
+  function updateIncludeOnline() {
+    var m = value("filter-metro");
+    var available = Boolean(m && m !== "online");
+    includeWrap.hidden = !available;
+    if (!available) includeBox.checked = false;
+  }
+  var metroControl = document.getElementById("filter-metro");
+  if (metroControl) metroControl.addEventListener("change", updateIncludeOnline);
 
   var resetBtn = null;
   var submitBtn = panel.querySelector("button[type='submit']");
@@ -232,6 +253,7 @@
       var val = el ? el.value.trim() : "";
       if (val) params.set(FILTER_FIELDS[i][0], val);
     }
+    if (includeBox.checked && value("filter-metro") && value("filter-metro") !== "online") params.set("include_online", "1");
     var qs = params.toString();
     var nextUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
     try { window.history.replaceState(null, "", nextUrl); } catch (e) {}
@@ -281,6 +303,10 @@
 
   function start() {
     readQueryIntoForm();
+    if (window.URLSearchParams) {
+      includeBox.checked = new URLSearchParams(window.location.search).get("include_online") === "1";
+    }
+    updateIncludeOnline();
     panel.addEventListener("input", function () { apply(false); });
     panel.addEventListener("change", function () { apply(false); });
     panel.addEventListener("submit", function (event) {
@@ -293,6 +319,8 @@
           var el = document.getElementById(FILTER_FIELDS[i][1]);
           if (el) el.value = "";
         }
+        includeBox.checked = false;
+        updateIncludeOnline();
         apply(false);
       });
     }
@@ -301,6 +329,7 @@
       apply(true);
     });
     if (active()) apply(false);
+    panel.dispatchEvent(new Event("stc-filters-ready"));
   }
 
   if (!indexUrl || !results) {
@@ -312,7 +341,7 @@
     .then(function (response) { return response.json(); })
     .then(function (payload) {
       classes = (payload.classes || []).filter(function (item) {
-        return !isPastClass(item.start_date, item.end_date, item.recurring);
+        return item.status !== "canceled" && !isPastClass(item.start_date, item.end_date, item.recurring);
       });
       start();
     })
@@ -549,6 +578,7 @@
         '<div class="meta"><span class="pill">' + escapeHtml(item.metro) + "</span><span>" +
         escapeHtml(item.format) + "</span><span>" + escapeHtml(costLabel(item)) + "</span></div>" +
         '<h3><a href="' + href + '">' + escapeHtml(item.title) + "</a></h3>" +
+        (item.status === "canceled" ? '<p><strong>Canceled class</strong></p>' : "") +
         '<p class="meta"><span>' + escapeHtml(item.provider) + "</span><span>" +
         escapeHtml(item.city) + ", " + escapeHtml(item.state) + "</span><span>" +
         escapeHtml(item.schedule || item.start_date || "") + "</span></p>" +
@@ -613,7 +643,7 @@
     var icsSavedBtn = savedRoot.querySelector("[data-ics-saved]");
     if (icsSavedBtn) {
       icsSavedBtn.addEventListener("click", function () {
-        var items = getSavedItems().filter(function (c) { return c.start_date && /^\d{4}-\d{2}-\d{2}$/.test(c.start_date); });
+        var items = getSavedItems().filter(function (c) { return c.status !== "canceled" && c.start_date && /^\d{4}-\d{2}-\d{2}$/.test(c.start_date); });
         if (!items.length) {
           if (savedActionStatus) savedActionStatus.textContent = "None of your saved classes have a calendar start date.";
           return;
@@ -678,6 +708,95 @@
       .then(function (payload) { allClasses = payload.classes || []; render(); })
       .catch(function () { summaryEl.textContent = "The class list could not be loaded. Please try again later."; });
   }
+  /* Noon Dec 30, 2026: save classes directly from listings and search results. */
+  var listingContainers = document.querySelectorAll("[data-default-cards], [data-filter-results]");
+  if (listingContainers.length) {
+    var listingStatus = document.createElement("div");
+    listingStatus.className = "listing-save-status";
+    listingStatus.setAttribute("role", "status");
+    listingStatus.setAttribute("aria-live", "polite");
+    listingContainers[0].parentNode.insertBefore(listingStatus, listingContainers[0]);
+
+    function refreshListingSaves() {
+      var saved = readSaved();
+      var buttons = document.querySelectorAll("[data-card-save]");
+      for (var i = 0; i < buttons.length; i++) {
+        var b = buttons[i];
+        var on = saved.indexOf(b.getAttribute("data-card-save")) !== -1;
+        b.textContent = on ? "Saved ✓ (click to remove)" : "Save class";
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.setAttribute("aria-label", (on ? "Remove from saved classes: " : "Save class: ") + b.getAttribute("data-card-title"));
+      }
+    }
+    function addListingSaves() {
+      for (var i = 0; i < listingContainers.length; i++) {
+        var cards = listingContainers[i].querySelectorAll("article.card");
+        for (var j = 0; j < cards.length; j++) {
+          var card = cards[j];
+          if (card.querySelector("[data-card-save]")) continue;
+          var a = card.querySelector("h3 a, h2 a");
+          if (!a) continue;
+          var m = /^\/senior-tech-classes\/classes\/([^/?#]+)\/$/.exec(a.getAttribute("href") || "");
+          if (!m) continue;
+          var p = document.createElement("p");
+          p.className = "card-save";
+          var b = document.createElement("button");
+          b.type = "button";
+          var slug;
+          try { slug = decodeURIComponent(m[1]); } catch (e) { continue; }
+          b.setAttribute("data-card-save", slug);
+          b.setAttribute("data-card-title", a.textContent);
+          p.appendChild(b);
+          card.appendChild(p);
+        }
+      }
+      refreshListingSaves();
+    }
+    document.addEventListener("click", function (event) {
+      var b = event.target.closest ? event.target.closest("[data-card-save]") : null;
+      if (!b) return;
+      var slug = b.getAttribute("data-card-save");
+      var list = readSaved();
+      var i = list.indexOf(slug);
+      var removing = i !== -1;
+      if (removing) list.splice(i, 1); else list.push(slug);
+      writeSaved(list);
+      listingStatus.textContent = "";
+      if ((readSaved().indexOf(slug) !== -1) === removing) {
+        listingStatus.textContent = "Your browser could not save this change. Check that browser storage is allowed.";
+      } else if (removing) {
+        listingStatus.textContent = "Removed " + b.getAttribute("data-card-title") + " from your saved classes.";
+      } else {
+        listingStatus.appendChild(document.createTextNode("Saved " + b.getAttribute("data-card-title") + " in this browser. "));
+        var link = document.createElement("a");
+        link.href = BASE + "saved/";
+        link.textContent = "Open saved classes";
+        listingStatus.appendChild(link);
+      }
+      refreshListingSaves();
+      updateNavCount();
+    });
+    if (window.MutationObserver) {
+      var observer = new MutationObserver(function (changes) {
+        for (var i = 0; i < changes.length; i++) {
+          for (var j = 0; j < changes[i].addedNodes.length; j++) {
+            var node = changes[i].addedNodes[j];
+            if (node.nodeType === 1 && node.matches && node.matches("article.card")) {
+              addListingSaves();
+              return;
+            }
+          }
+        }
+      });
+      for (var li = 0; li < listingContainers.length; li++) observer.observe(listingContainers[li], { childList: true });
+    }
+    window.addEventListener("storage", function (event) {
+      if (!event.key || event.key === SAVED_KEY) { refreshListingSaves(); updateNavCount(); }
+    });
+    window.addEventListener("pageshow", refreshListingSaves);
+    addListingSaves();
+  }
+
 })();
 
 /* ---- UI Expert fixes Dec 25, 2026: hide past one-time class cards on static lists and refresh current counts ---- */
@@ -704,7 +823,7 @@
     .then(function (r) { return r.json(); })
     .then(function (payload) {
       var current = (payload.classes || []).filter(function (c) {
-        return !isPast(c.start_date, c.end_date, c.recurring);
+        return c.status !== "canceled" && !isPast(c.start_date, c.end_date, c.recurring);
       });
       for (var j = 0; j < counters.length; j++) {
         var el = counters[j];
@@ -782,7 +901,7 @@
           var place = c.metro_slug === "online" ? "Online" : c.city + ", " + c.state;
           return "<li><a href=\"" + href + "\">" + escapeHtml(c.title) + "</a>" +
             '<span class="meta"> — ' + escapeHtml(c.schedule || c.start_date || "") + " · " + escapeHtml(place) +
-            (isPast(c) ? " · <strong>Past class</strong>" : "") + "</span></li>";
+            (c.status === "canceled" ? " · <strong>Canceled class</strong>" : isPast(c) ? " · <strong>Past class</strong>" : "") + "</span></li>";
         }).join("");
         box.hidden = false;
       }
@@ -815,10 +934,130 @@
   else if (s === today + 1) text = "Starts tomorrow.";
   else if (s > today) text = "Starts in " + (s - today) + " days.";
   else text = "Under way now. Check the official page for the next session.";
+  var canceledNote = document.querySelector("[data-past-note]");
+  if (canceledNote && /Canceled class/.test(canceledNote.textContent)) {
+    text = "This class was canceled.";
+    cls = "when-badge is-past";
+  }
   if (!/is-past/.test(cls)) text += " Confirm with the provider before you go.";
   var p = document.createElement("p");
   p.className = cls;
   p.setAttribute("data-when-badge", "");
   p.textContent = text;
   box.parentNode.insertBefore(p, box);
+})();
+
+/* ---- Noon Dec 30, 2026: optional remembered metro area, stored only in this browser ---- */
+(function () {
+  var KEY = "stc-preferred-metro";
+  var BASE = "/senior-tech-classes/";
+  var names = {
+    "atlanta": "Atlanta", "austin": "Austin", "boston": "Boston", "chicago": "Chicago",
+    "denver": "Denver", "houston": "Houston", "los-angeles": "Los Angeles", "miami": "Miami",
+    "minneapolis": "Minneapolis", "new-york": "New York", "online": "Online",
+    "san-francisco": "San Francisco", "seattle": "Seattle", "washington": "Washington"
+  };
+  function known(s) { return Boolean(s && Object.prototype.hasOwnProperty.call(names, s)); }
+  function get() {
+    try { var s = window.localStorage.getItem(KEY); return known(s) ? s : ""; }
+    catch (e) { return ""; }
+  }
+  var panel = document.querySelector("[data-filter-panel][data-index-url]");
+  var select = panel ? document.getElementById("filter-metro") : null;
+  var match = /^\/senior-tech-classes\/metros\/([^/]+)\/(?:page\/\d+\/)?(?:index\.html)?$/.exec(window.location.pathname);
+  var pageMetro = match && known(match[1]) ? match[1] : "";
+  if (!select && !pageMetro) return;
+
+  var box = document.createElement("div");
+  box.className = "preferred-metro no-print";
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", "My preferred area");
+  if (panel) panel.parentNode.insertBefore(box, panel);
+  else {
+    var heading = document.querySelector("main h1");
+    var lede = heading && heading.nextElementSibling;
+    if (!heading) return;
+    var anchor = lede && lede.classList.contains("lede") ? lede : heading;
+    anchor.parentNode.insertBefore(box, anchor.nextSibling);
+  }
+
+  function button(text, action) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "outline-button";
+    b.textContent = text;
+    b.addEventListener("click", action);
+    box.appendChild(b);
+    return b;
+  }
+  function announce(text) {
+    render();
+    var p = document.createElement("p");
+    p.className = "form-note";
+    p.setAttribute("role", "status");
+    p.textContent = text;
+    box.appendChild(p);
+  }
+  function render() {
+    box.textContent = "";
+    var preferred = get();
+    var current = select ? select.value : pageMetro;
+    if (preferred) {
+      var span = document.createElement("span");
+      var strong = document.createElement("strong");
+      strong.textContent = "My area: " + names[preferred];
+      span.appendChild(strong);
+      box.appendChild(span);
+      if (current !== preferred || !pageMetro) {
+        var a = document.createElement("a");
+        a.href = preferred === "online" ? BASE + "metros/online/" : BASE + "metros/" + preferred + "/";
+        a.textContent = preferred === "online" ? "Browse online classes" : "Browse " + names[preferred] + " classes";
+        box.appendChild(a);
+      }
+      button("Forget my area", function () {
+        try {
+          window.localStorage.removeItem(KEY);
+          announce("Your preferred area is no longer remembered.");
+          box.querySelector("button") && box.querySelector("button").focus();
+        } catch (e) { announce("Your browser could not remove this setting."); }
+      });
+    }
+    if (known(current) && current !== preferred) {
+      button("Remember " + names[current] + " as my area", function () {
+        try {
+          window.localStorage.setItem(KEY, current);
+          announce("Remembered in this browser only.");
+          var link = box.querySelector("a, button");
+          if (link) link.focus();
+        } catch (e) { announce("Your browser could not remember this area. Check that browser storage is allowed."); }
+      });
+    }
+    box.hidden = !box.childNodes.length;
+  }
+  if (select) {
+    select.addEventListener("change", render);
+    panel.addEventListener("stc-filters-ready", render);
+    panel.addEventListener("click", function (event) {
+      if (event.target.closest && event.target.closest("[data-filter-reset]")) setTimeout(render, 0);
+    });
+  }
+  window.addEventListener("pageshow", render);
+  window.addEventListener("storage", function (event) { if (!event.key || event.key === KEY) render(); });
+  render();
+})();
+
+(function () {
+  var d = new Date();
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  var today = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  var items = document.querySelectorAll("[data-provider-class]");
+  for (var i = 0; i < items.length; i++) {
+    var el = items[i], start = el.getAttribute("data-start"), end = el.getAttribute("data-end");
+    var past = end ? end < today && (!start || start < today) : (el.getAttribute("data-recurring") !== "true" && Boolean(start && start < today));
+    if (past) {
+      var label = document.createElement("strong");
+      label.textContent = " (Past class)";
+      el.appendChild(label);
+    }
+  }
 })();

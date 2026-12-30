@@ -245,3 +245,34 @@ html.reading-mode input, html.reading-mode select { border: 2px solid #000; colo
 /* Noon Dec 29, 2026 */
 .when-badge{display:inline-block;margin:.5rem 0;padding:.35rem .75rem;border-radius:999px;background:#e7f3ec;color:#14502f;font-weight:600}
 .when-badge.is-past{background:#f6e7e7;color:#7a1f1f}
+
+/* Noon Dec 30, 2026 */
+.preferred-metro { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1rem; margin:1rem 0; }
+.preferred-metro .form-note { flex-basis:100%; margin:0; }
+.include-online { margin-top:.85rem; }
+.include-online label { display:flex; align-items:center; gap:.6rem; margin:0; }
+.include-online input { width:22px; height:22px; flex:0 0 22px; padding:0; }
+.include-online .form-note { margin:.2rem 0 0 34px; }
+.card-save { margin:.75rem 0 0; }
+button[data-card-save], .preferred-metro button {
+ background:#fff; color:var(--teal-dark); border:1px solid var(--teal-dark);
+ min-height:2.6rem; padding:.4rem .8rem; font-size:1rem;
+}
+button[data-card-save][aria-pressed="true"] { background:#e5f2f4; border-width:2px; font-weight:650; }
+html.reading-mode button[data-card-save], html.reading-mode .preferred-metro button {
+ background:#fff; color:#000; border:2px solid #000;
+}
+.listing-save-status:not(:empty) { margin:0 0 .75rem; padding:.65rem .85rem; background:#e5f2f4; color:var(--ink); border-radius:8px; }
+.pager { align-items:center; }
+.pager-numbers { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; flex-basis:100%; }
+.pager-numbers ol { display:flex; flex-wrap:wrap; gap:.35rem; list-style:none; padding:0; margin:0; }
+.pager-numbers a, .pager-numbers li > span { display:inline-block; min-width:2.3rem; padding:.3rem .5rem; text-align:center; border:1px solid var(--line); border-radius:6px; }
+.pager-numbers [aria-current="page"] { background:var(--teal-dark); color:#fff; font-weight:700; }
+.citable-answer { margin:1.25rem 0; }
+.citable-answer h2 { font-size:1.35rem; }
+.citable-answer h3 { font-size:1.1rem; }
+.provider-section { margin:1.75rem 0; }
+.provider-list { padding-left:1.25rem; }
+.provider-list li { margin:.55rem 0; overflow-wrap:anywhere; }
+.provider-detail { color:var(--muted); }
+@media print { .card-save, .listing-save-status, .preferred-metro, .provider-link { display:none !important; } }
