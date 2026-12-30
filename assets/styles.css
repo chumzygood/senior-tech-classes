@@ -276,3 +276,9 @@ html.reading-mode button[data-card-save], html.reading-mode .preferred-metro but
 .provider-list li { margin:.55rem 0; overflow-wrap:anywhere; }
 .provider-detail { color:var(--muted); }
 @media print { .card-save, .listing-save-status, .preferred-metro, .provider-link { display:none !important; } }
+
+/* Wrap long URLs and other unbroken text without changing normal line breaks */
+main .wrap {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

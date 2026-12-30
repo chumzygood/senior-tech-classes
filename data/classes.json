@@ -2292,8 +2292,8 @@
         "addressCountry": "US"
       },
       "format": "in-person",
-      "schedule": "January 4, 2027 to February 3, 2027; 4:00 PM - 5:15 PM EST",
-      "meeting_schedule": "Monday & Wednesday, 4:00 PM - 5:15 PM EST",
+      "schedule": "January 4, 2027 to February 3, 2027; 2:00 PM - 3:15 PM Mountain Time (MST)",
+      "meeting_schedule": "Monday & Wednesday, 2:00 PM - 3:15 PM Mountain Time (MST)",
       "start_date": "2027-01-04",
       "end_date": "2027-02-03",
       "cost": "Free",
