@@ -182,3 +182,28 @@ A: Yes. On https://chumzygood.github.io/senior-tech-classes/classes/, choose a m
 
 Q: Can SeniorTechClasses remember my metro area?
 A: Yes, if you choose "Remember ... as my area". The preference is stored only in that browser on that device, and "Forget my area" removes it. You can also save classes directly from listing cards without opening each class page.
+
+## Exact start times and time zones (added December 31, 2026)
+As of December 31, 2026, 242 current one-time classes have Course structured data with the exact start date, time, and UTC offset: 164 online classes and 78 in-person classes. These values come only from schedules that explicitly list a single start time and a time zone. Other class pages retain their listed start dates in structured data; check the visible schedule and official source for their times.
+
+### What time zone are online senior tech classes listed in?
+164 of the 165 current online classes list their start time in Eastern Standard Time (EST), which is UTC−05:00. Current online listings on the Online page: https://chumzygood.github.io/senior-tech-classes/metros/online/. One additional online class is listed by the District of Columbia Public Library under Washington; its stored schedule does not name a time zone.
+
+### How do online class times compare across the United States?
+Each current online class page with an explicit time zone shows the start time converted to the visitor's device time zone, below the original schedule. For example, Cloud Storage is listed for Thursday, December 31, 2026; 11:00 AM EST.
+
+- Eastern: Thursday, December 31, 2026, 11:00 AM EST
+- Central: Thursday, December 31, 2026, 10:00 AM CST
+- Mountain (Denver): Thursday, December 31, 2026, 9:00 AM MST
+- Pacific: Thursday, December 31, 2026, 8:00 AM PST
+- Alaska: Thursday, December 31, 2026, 7:00 AM AKST
+- Hawaii: Thursday, December 31, 2026, 6:00 AM HST
+
+Source: https://seniorplanet.org/classes/cloud-storage/247746
+Directory listing: https://chumzygood.github.io/senior-tech-classes/classes/seniorplanet-classes-cloud-storage-247746-c11ce0af/
+
+Q: Can I remember a search to use when I return?
+A: Yes. On https://chumzygood.github.io/senior-tech-classes/ or https://chumzygood.github.io/senior-tech-classes/classes/, search or filter classes and choose "Remember this search". The search is kept only in that browser on that device. Home, Classes, and Saved classes offer a link to reopen it, and "Forget my remembered search" removes it.
+
+Q: Can I search for a class and a place using several words?
+A: Yes. Search matches separate words across the class title, provider, location, description, and topics. For example, searching for "Denver iPhone" finds listings that mention both Denver and iPhone: https://chumzygood.github.io/senior-tech-classes/classes/?q=Denver+iPhone

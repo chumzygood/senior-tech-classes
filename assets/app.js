@@ -155,7 +155,17 @@
     var format = value("filter-format");
     var when = value("filter-when");
     var hay = [item.title, item.provider, item.city, item.metro, item.venue, item.description].concat(item.meeting_schedule ? [item.address ? item.address.postalCode : "", item.meeting_schedule] : []).join(" ").toLowerCase();
-    if (q && hay.indexOf(q) === -1) return false;
+    /* Noon Dec 31, 2026: match every search word, even when words occur in different fields. */
+    if (q && hay.indexOf(q) === -1) {
+      var topicLabels = {
+        "computer-basics": "Computer basics", "smartphones": "Smartphones and tablets",
+        "email": "Email", "excel": "Excel and spreadsheets", "ai": "AI and Copilot",
+        "online-safety": "Online safety", "internet": "Internet and online tools", "tech-help": "Tech help"
+      };
+      var words = q.split(/[\s,;]+/).filter(Boolean);
+      var searchHay = hay + " " + (item.topics || []).map(function (topic) { return topicLabels[topic] || topic; }).join(" ").toLowerCase();
+      if (!words.length || !words.every(function (word) { return searchHay.indexOf(word) !== -1; })) return false;
+    }
     if (metro && item.metro_slug !== metro) {
       var includeOnline = document.getElementById("filter-include-online");
       if (!(includeOnline && includeOnline.checked && metro !== "online" && item.format === "online")) return false;
@@ -1063,4 +1073,211 @@
       el.appendChild(label);
     }
   }
+})();
+
+/* ---- Noon Dec 31, 2026: optional remembered search, visitor time zone, and expired session links ---- */
+(function () {
+  var KEY = "stc-remembered-search";
+  var FIELDS = [
+    ["q", "filter-q", "Search"], ["metro", "filter-metro", "Metro area"],
+    ["topic", "filter-topic", "Topic"], ["cost", "filter-cost", "Cost"],
+    ["format", "filter-format", "Format"], ["when", "filter-when", "When"]
+  ];
+  var panel = document.querySelector("[data-filter-panel][data-index-url]");
+  var savedRoot = document.querySelector("[data-saved-page]");
+
+  function clean(query) {
+    if (typeof query !== "string" || !window.URLSearchParams) return "";
+    var input = new URLSearchParams(query), output = new URLSearchParams();
+    FIELDS.forEach(function (f) {
+      var v = (input.get(f[0]) || "").trim();
+      if (v) output.set(f[0], v.slice(0, 300));
+    });
+    if (!output.toString()) return "";
+    if (output.get("metro") && output.get("metro") !== "online" && input.get("include_online") === "1") output.set("include_online", "1");
+    return output.toString();
+  }
+  function read() {
+    try {
+      var v = JSON.parse(window.localStorage.getItem(KEY) || "null");
+      if (!v || typeof v.query !== "string" || typeof v.label !== "string") return null;
+      var query = clean(v.query);
+      return query ? {query: query, label: v.label.slice(0, 1500)} : null;
+    } catch (e) { return null; }
+  }
+  function current() {
+    if (!panel || !window.URLSearchParams) return null;
+    var params = new URLSearchParams(), labels = [];
+    FIELDS.forEach(function (f) {
+      var el = document.getElementById(f[1]);
+      var v = el ? el.value.trim() : "";
+      if (!v) return;
+      params.set(f[0], v);
+      var label = v;
+      if (el.tagName === "SELECT" && el.selectedIndex >= 0) label = el.options[el.selectedIndex].textContent.trim();
+      labels.push(f[2] + ": " + label);
+    });
+    var inc = document.getElementById("filter-include-online");
+    if (inc && inc.checked && params.get("metro") && params.get("metro") !== "online") {
+      params.set("include_online", "1");
+      labels.push("Including online classes");
+    }
+    var query = clean(params.toString());
+    return query ? {query: query, label: labels.join(" · ")} : null;
+  }
+
+  var box = null, status = null;
+  if ((panel || savedRoot) && window.URLSearchParams) {
+    box = document.createElement("div");
+    box.className = "remembered-search no-print";
+    box.setAttribute("data-remembered-search", "");
+    box.setAttribute("role", "group");
+    box.setAttribute("aria-label", "Remembered search");
+    box.hidden = true;
+    if (panel) panel.parentNode.insertBefore(box, panel.nextSibling);
+    else {
+      var anchor = savedRoot.querySelector("[data-saved-tools]");
+      if (anchor) anchor.parentNode.insertBefore(box, anchor);
+      else savedRoot.appendChild(box);
+    }
+    status = document.createElement("p");
+    status.className = "form-note";
+    status.setAttribute("role", "status");
+    status.setAttribute("aria-live", "polite");
+    status.setAttribute("data-remembered-search-status", "");
+    box.parentNode.insertBefore(status, box.nextSibling);
+  }
+
+  function button(text, action, name) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "secondary";
+    b.textContent = text;
+    b.setAttribute("data-remembered-action", name);
+    b.addEventListener("click", action);
+    return b;
+  }
+  function focusControls() {
+    var next = box.querySelector("a, button");
+    if (next) next.focus();
+    else {
+      var search = document.getElementById("filter-q");
+      if (search) search.focus();
+      else {
+        var heading = document.querySelector("main h1");
+        if (heading) { heading.setAttribute("tabindex", "-1"); heading.focus(); }
+      }
+    }
+  }
+  function render() {
+    if (!box) return;
+    var saved = read(), now = current();
+    box.textContent = "";
+    if (saved) {
+      var p = document.createElement("p");
+      var strong = document.createElement("strong");
+      strong.textContent = "My remembered search: ";
+      p.appendChild(strong);
+      p.appendChild(document.createTextNode(saved.label));
+      box.appendChild(p);
+      var actions = document.createElement("div");
+      actions.className = "remembered-search-actions";
+      if (!now || now.query !== saved.query) {
+        var a = document.createElement("a");
+        a.href = "/senior-tech-classes/classes/?" + saved.query;
+        a.textContent = "Open my remembered search";
+        actions.appendChild(a);
+      }
+      if (now && now.query !== saved.query) {
+        actions.appendChild(button("Replace with this search", save, "save"));
+      }
+      actions.appendChild(button("Forget my remembered search", function () {
+        try {
+          window.localStorage.removeItem(KEY);
+          render();
+          status.textContent = "Your remembered search was removed.";
+          focusControls();
+        } catch (e) { status.textContent = "Your browser could not remove this search."; box.hidden = false; }
+      }, "forget"));
+      box.appendChild(actions);
+    } else if (now) {
+      box.appendChild(button("Remember this search", save, "save"));
+    }
+    if (saved || now) {
+      var note = document.createElement("p");
+      note.className = "form-note";
+      note.textContent = "Your remembered search stays only in this browser on this device.";
+      box.appendChild(note);
+    }
+    box.hidden = !saved && !now;
+    status.hidden = !status.textContent;
+  }
+  function save() {
+    var now = current();
+    if (!now) return;
+    try {
+      window.localStorage.setItem(KEY, JSON.stringify(now));
+      status.textContent = "Search remembered. You can open it again from Home, Classes, or Saved classes.";
+      render();
+      focusControls();
+    } catch (e) {
+      status.textContent = "Your browser could not remember this search. Check that browser storage is allowed.";
+      status.hidden = false;
+    }
+  }
+  if (box) {
+    if (panel) {
+      ["input", "change", "submit", "click"].forEach(function (name) {
+        panel.addEventListener(name, function (event) {
+          setTimeout(function () {
+            if (event.isTrusted && (name === "input" || name === "change")) status.textContent = "";
+            render();
+          }, 0);
+        });
+      });
+      panel.addEventListener("stc-filters-ready", render);
+    }
+    window.addEventListener("pageshow", render);
+    window.addEventListener("storage", function (event) { if (!event.key || event.key === KEY) render(); });
+    render();
+  }
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  var todayDate = new Date();
+  var today = todayDate.getFullYear() + "-" + pad(todayDate.getMonth() + 1) + "-" + pad(todayDate.getDate());
+
+  var local = document.querySelector("[data-local-time]");
+  if (local && window.Intl && Intl.DateTimeFormat && local.getAttribute("data-start") >= today) {
+    try {
+      var date = new Date(local.getAttribute("data-local-time"));
+      if (!isNaN(date.getTime())) {
+        var formatted = new Intl.DateTimeFormat("en-US", {
+          weekday: "long", month: "long", day: "numeric", year: "numeric",
+          hour: "numeric", minute: "2-digit", timeZoneName: "short"
+        }).format(date);
+        var strong = document.createElement("strong");
+        strong.textContent = "Start time in your device's time zone: ";
+        local.appendChild(strong);
+        var time = document.createElement("time");
+        time.setAttribute("datetime", local.getAttribute("data-local-time"));
+        time.textContent = formatted;
+        local.appendChild(time);
+        local.hidden = false;
+      }
+    } catch (e) { local.hidden = true; }
+  }
+
+  document.querySelectorAll("[data-other-sessions]").forEach(function (section) {
+    var remaining = 0;
+    section.querySelectorAll("[data-session-start]").forEach(function (li) {
+      var start = li.getAttribute("data-session-start"), end = li.getAttribute("data-session-end");
+      var ended = false;
+      if (end && end >= today) ended = false;
+      else if (li.getAttribute("data-session-recurring") === "true") ended = Boolean(end && end < today);
+      else ended = Boolean(start && start < today);
+      li.hidden = ended;
+      if (!ended) remaining++;
+    });
+    section.hidden = remaining === 0;
+  });
 })();
