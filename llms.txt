@@ -207,3 +207,74 @@ A: Yes. On https://chumzygood.github.io/senior-tech-classes/ or https://chumzygo
 
 Q: Can I search for a class and a place using several words?
 A: Yes. Search matches separate words across the class title, provider, location, description, and topics. For example, searching for "Denver iPhone" finds listings that mention both Denver and iPhone: https://chumzygood.github.io/senior-tech-classes/classes/?q=Denver+iPhone
+
+## Weekend classes and meeting schedules (added January 1, 2027)
+As of January 1, 2027, these answers use the dates and meeting days recorded for current listings.
+
+### Are there weekend tech classes for seniors in Atlanta?
+As of January 1, 2027, none of the 16 current SeniorTechClasses listings in Atlanta names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/atlanta/#weekend-classes
+
+### Are there weekend tech classes for seniors in Austin?
+Yes. As of January 1, 2027, 1 of 10 current SeniorTechClasses listings in Austin includes a Saturday or Sunday in its listed schedule (0 listings include Saturday; 1 includes Sunday). One example is Digital Literacy Class for Older Adults: Intro to AI from Austin Public Library: Sunday, January 24, 2027, 1:00 PM to 2:30 PM. Confirm the date with the provider.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/austin/#weekend-classes
+
+### Are there weekend tech classes for seniors in Boston?
+As of January 1, 2027, none of the 14 current SeniorTechClasses listings in Boston names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/boston/#weekend-classes
+
+### Are there weekend tech classes for seniors in Chicago?
+Yes. As of January 1, 2027, 2 of 16 current SeniorTechClasses listings in Chicago include a Saturday or Sunday in their listed schedule (2 listings include Saturday; 0 include Sunday). One example is Computer Literacy Class from Chicago Public Library: Saturday, January 09, 2027, 1:00pm – 2:00pm. Confirm the date with the provider.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/chicago/#weekend-classes
+
+### Are there weekend tech classes for seniors in Denver?
+As of January 1, 2027, none of the 74 current SeniorTechClasses listings in Denver names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/denver/#weekend-classes
+
+### Are there weekend tech classes for seniors in Houston?
+As of January 1, 2027, none of the 45 current SeniorTechClasses listings in Houston names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/houston/#weekend-classes
+
+### Are there weekend tech classes for seniors in Los Angeles?
+As of January 1, 2027, none of the 6 current SeniorTechClasses listings in Los Angeles names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/los-angeles/#weekend-classes
+
+### Are there weekend tech classes for seniors in Miami?
+As of January 1, 2027, none of the 8 current SeniorTechClasses listings in Miami names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/miami/#weekend-classes
+
+### Are there weekend tech classes for seniors in Minneapolis?
+Yes. As of January 1, 2027, 3 of 21 current SeniorTechClasses listings in Minneapolis include a Saturday or Sunday in their listed schedule (1 listing includes Saturday; 2 include Sunday). One example is Drop-in Tech Help from Hennepin County Library: Saturday, January 02, 2027, 1:30pm – 3:30pm. Confirm the date with the provider.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/minneapolis/#weekend-classes
+
+### Are there weekend tech classes for seniors in New York?
+Yes. As of January 1, 2027, 1 of 27 current SeniorTechClasses listings in New York includes a Saturday or Sunday in its listed schedule (1 listing includes Saturday; 0 include Sunday). One example is Computer Basics with New York Cares from The New York Public Library: Saturday, January 2, 2027, 11:30 AM-1 PM; the page says the drop-in meets every Saturday. Confirm the date with the provider.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/new-york/#weekend-classes
+
+### Are there weekend tech classes for seniors in San Francisco?
+As of January 1, 2027, none of the 5 current SeniorTechClasses listings in San Francisco names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/san-francisco/#weekend-classes
+
+### Are there weekend tech classes for seniors in Seattle?
+Yes. As of January 1, 2027, 3 of 3 current SeniorTechClasses listings in Seattle include a Saturday or Sunday in their listed schedule (3 listings include Saturday; 0 include Sunday). One example is Tech Help for Seniors from King County Library System: Saturday, January 09, 2027, 11:15am – 12:15pm. Confirm the date with the provider.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/seattle/#weekend-classes
+
+### Are there weekend tech classes for seniors in Washington?
+As of January 1, 2027, none of the 16 current SeniorTechClasses listings in Washington names a Saturday or Sunday meeting in its listed schedule. Providers may offer other times, so check their official pages.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/washington/#weekend-classes
+
+### Are there weekend tech classes for seniors online?
+Yes. As of January 1, 2027, 9 of 158 current SeniorTechClasses listings online include a Saturday or Sunday in their listed schedule (9 listings include Saturday; 0 include Sunday). One example is 3D Printing at a Glance from Senior Planet from AARP: Saturday, January 9, 2027; 10:00 AM EST. Confirm the date with the provider.
+Page: https://chumzygood.github.io/senior-tech-classes/metros/online/#weekend-classes
+
+Q: How can I find senior tech classes on a particular day or time of day?
+A: On https://chumzygood.github.io/senior-tech-classes/ or https://chumzygood.github.io/senior-tech-classes/classes/, use "Day of the week" to choose a weekday or weekends, and "Time of day" to choose morning (before 12 PM), afternoon (12 PM to 5 PM), or evening (5 PM or later). Time filters use the start time and time zone stated in each listing.
+Weekend classes: https://chumzygood.github.io/senior-tech-classes/classes/?day=weekend
+
+Q: How long does a senior tech class last?
+A: Class pages show the length of a session or meeting when the listed schedule gives both a start and an end time, or when the matching official Senior Planet record provides an end time on the same day. No length is shown when the end time is missing or unclear.
+
+Structured data: 40 current recurring listings name the days of the week on which they meet. Course structured data describes those meeting days where the listing provides them.
+
+Q: Where can I see my saved classes when I return?
+A: When classes are saved in this browser, https://chumzygood.github.io/senior-tech-classes/ shows up to three upcoming saved classes below the search filters. https://chumzygood.github.io/senior-tech-classes/saved/ contains the full list. These saved classes remain only in that browser.

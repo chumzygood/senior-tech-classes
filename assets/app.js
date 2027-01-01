@@ -147,6 +147,40 @@
     );
   }
 
+  /* Noon Jan 1, 2027: find classes by the day and time shown in the listing. */
+  var DAY_NAMES = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+  function classDays(item) {
+    var days = [];
+    if (item.recurring) {
+      var meeting = (item.meeting_schedule || "").toLowerCase();
+      var prefix = meeting.indexOf(",") !== -1 ? meeting.split(",")[0] : "";
+      if (prefix) {
+        var parts = prefix.split("&").map(function (x) { return x.trim(); });
+        if (parts.every(function (x) { return DAY_NAMES.indexOf(x) !== -1; })) return parts;
+      }
+      var sch = (item.schedule || "").toLowerCase();
+      DAY_NAMES.forEach(function (d) {
+        if (sch.indexOf(d + "s,") === 0 || sch.indexOf("every " + d) !== -1) days.push(d);
+      });
+      return days;
+    }
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(item.start_date || "");
+    return m ? [DAY_NAMES[new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay()]] : [];
+  }
+  function listedDayPeriod(item) {
+    var texts = [item.meeting_schedule || "", item.schedule || ""];
+    for (var i = 0; i < texts.length; i++) {
+      var m = /(?:^|[^0-9:])(\d{1,2})(?::(\d{2}))?\s*(am|pm)\b/i.exec(texts[i]);
+      if (m) {
+        var h = +m[1], minute = +(m[2] || 0);
+        if (h < 1 || h > 12 || minute > 59) return "";
+        h = h % 12 + (m[3].toLowerCase() === "pm" ? 12 : 0);
+        return h < 12 ? "morning" : h < 17 ? "afternoon" : "evening";
+      }
+    }
+    return "";
+  }
+
   function matches(item) {
     var q = value("filter-q");
     var metro = value("filter-metro");
@@ -174,6 +208,15 @@
     if (cost && costKey(item) !== cost) return false;
     if (format && item.format !== format) return false;
     if (when && !startsWithin(item, parseInt(when, 10))) return false;
+    var day = value("filter-day");
+    var time = value("filter-time");
+    if (day) {
+      var availableDays = classDays(item);
+      if (day === "weekend") {
+        if (availableDays.indexOf("saturday") === -1 && availableDays.indexOf("sunday") === -1) return false;
+      } else if (availableDays.indexOf(day) === -1) return false;
+    }
+    if (time && listedDayPeriod(item) !== time) return false;
     return true;
   }
 
@@ -199,7 +242,9 @@
     ["topic", "filter-topic"],
     ["cost", "filter-cost"],
     ["format", "filter-format"],
-    ["when", "filter-when"]
+    ["when", "filter-when"],
+    ["day", "filter-day"],
+    ["time", "filter-time"]
   ];
 
   /* Noon Dec 30, 2026: optionally include online classes with a local metro. */
@@ -219,6 +264,48 @@
   }
   var metroControl = document.getElementById("filter-metro");
   if (metroControl) metroControl.addEventListener("change", updateIncludeOnline);
+
+  /* Noon Jan 1, 2027: additional schedule filters, created only when JavaScript is available. */
+  (function () {
+    var grid = panel.querySelector(".filter-grid");
+    if (!grid) return;
+    var submit = grid.querySelector("button[type='submit']");
+    var before = submit ? (submit.parentNode.parentNode === grid ? submit.parentNode : submit) : null;
+    function add(id, label, options, note) {
+      var wrap = document.createElement("div");
+      var lab = document.createElement("label");
+      lab.htmlFor = id;
+      lab.textContent = label;
+      var sel = document.createElement("select");
+      sel.id = id;
+      options.forEach(function (o) {
+        var option = document.createElement("option");
+        option.value = o[0];
+        option.textContent = o[1];
+        sel.appendChild(option);
+      });
+      wrap.appendChild(lab);
+      wrap.appendChild(sel);
+      if (note) {
+        var p = document.createElement("p");
+        p.className = "form-note schedule-filter-note";
+        p.id = id + "-note";
+        p.textContent = note;
+        sel.setAttribute("aria-describedby", p.id);
+        wrap.appendChild(p);
+      }
+      grid.insertBefore(wrap, before);
+    }
+    add("filter-day", "Day of the week", [
+      ["", "Any day"], ["weekend", "Weekend (Saturday or Sunday)"],
+      ["monday", "Monday"], ["tuesday", "Tuesday"], ["wednesday", "Wednesday"],
+      ["thursday", "Thursday"], ["friday", "Friday"], ["saturday", "Saturday"], ["sunday", "Sunday"]
+    ], "Recurring classes match the meeting days in their listing.");
+    add("filter-time", "Time of day", [
+      ["", "Any time"], ["morning", "Morning (before 12 PM)"],
+      ["afternoon", "Afternoon (12 PM to 5 PM)"], ["evening", "Evening (5 PM or later)"]
+    ], "Uses the start time and time zone in each listing. Classes without a clear AM or PM start time are left out when this filter is used.");
+  })();
 
   var resetBtn = null;
   var submitBtn = panel.querySelector("button[type='submit']");
@@ -271,7 +358,7 @@
   }
 
   function active() {
-    return value("filter-q") || value("filter-metro") || value("filter-topic") || value("filter-cost") || value("filter-format") || value("filter-when");
+    return value("filter-q") || value("filter-metro") || value("filter-topic") || value("filter-cost") || value("filter-format") || value("filter-when") || value("filter-day") || value("filter-time");
   }
 
   function apply(keepLimit) {
@@ -583,13 +670,22 @@
     var tools = savedRoot.querySelector("[data-saved-tools]");
     var allClasses = [];
 
+    function savedClassPast(item) {
+      var d = new Date();
+      function p2(n) { return (n < 10 ? "0" : "") + n; }
+      var today = d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate());
+      if (item.end_date && item.end_date >= today) return false;
+      if (item.recurring) return Boolean(item.end_date && item.end_date < today);
+      return Boolean(item.start_date && item.start_date < today);
+    }
     function cardHtml(item) {
       var href = BASE + "classes/" + encodeURIComponent(item.slug) + "/";
       return '<article class="card" data-saved-card="' + escapeHtml(item.slug) + '">' +
         '<div class="meta"><span class="pill">' + escapeHtml(item.metro) + "</span><span>" +
         escapeHtml(item.format) + "</span><span>" + escapeHtml(costLabel(item)) + "</span></div>" +
         '<h3><a href="' + href + '">' + escapeHtml(item.title) + "</a></h3>" +
-        (item.status === "canceled" ? '<p><strong>Canceled class</strong></p>' : "") +
+        (item.status === "canceled" ? '<p><strong>Canceled class</strong></p>' :
+        (savedClassPast(item) ? '<p><strong>Past class</strong></p>' : "")) +
         '<p class="meta"><span>' + escapeHtml(item.provider) + "</span><span>" +
         (item.address && item.venue ? escapeHtml(item.venue) + "</span><span>" : "") +
         escapeHtml(item.city) + ", " + escapeHtml(item.state) + "</span><span>" +
@@ -1081,7 +1177,8 @@
   var FIELDS = [
     ["q", "filter-q", "Search"], ["metro", "filter-metro", "Metro area"],
     ["topic", "filter-topic", "Topic"], ["cost", "filter-cost", "Cost"],
-    ["format", "filter-format", "Format"], ["when", "filter-when", "When"]
+    ["format", "filter-format", "Format"], ["when", "filter-when", "When"],
+    ["day", "filter-day", "Day of the week"], ["time", "filter-time", "Time of day"]
   ];
   var panel = document.querySelector("[data-filter-panel][data-index-url]");
   var savedRoot = document.querySelector("[data-saved-page]");
@@ -1280,4 +1377,124 @@
     });
     section.hidden = remaining === 0;
   });
+})();
+
+/* ---- Noon Jan 1, 2027: homepage reminder of upcoming saved classes; expired cross-links ---- */
+(function () {
+  var BASE = "/senior-tech-classes/";
+  function todayLocal() {
+    var d = new Date();
+    function p(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  }
+  function isPast(start, end, recurring) {
+    var today = todayLocal();
+    if (end && end >= today) return false;
+    if (recurring === true || recurring === "true") return Boolean(end && end < today);
+    return Boolean(start && start < today);
+  }
+  document.querySelectorAll("[data-cross-start]").forEach(function (el) {
+    if (isPast(el.getAttribute("data-cross-start"), el.getAttribute("data-cross-end"), el.getAttribute("data-cross-recurring"))) el.hidden = true;
+  });
+
+  var box = document.querySelector("[data-home-saved]");
+  if (!box || !window.fetch) return;
+  var body = box.querySelector("[data-home-saved-body]");
+  var dataPromise = null;
+  var sequence = 0;
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+  function saved() {
+    try {
+      var list = JSON.parse(window.localStorage.getItem("stc-saved-classes") || "[]");
+      return Array.isArray(list) ? list.filter(function (x) { return typeof x === "string"; }) : [];
+    } catch (e) { return []; }
+  }
+  function load() {
+    if (!dataPromise) {
+      dataPromise = fetch(BASE + "data/classes.json").then(function (r) {
+        if (!r.ok) throw new Error("Class data unavailable");
+        return r.json();
+      }).catch(function (e) { dataPromise = null; throw e; });
+    }
+    return dataPromise;
+  }
+  function render() {
+    var ticket = ++sequence;
+    var list = saved();
+    if (!list.length) { box.hidden = true; body.textContent = ""; return; }
+    load().then(function (payload) {
+      if (ticket !== sequence) return;
+      var bySlug = {};
+      (payload.classes || []).forEach(function (c) { bySlug[c.slug] = c; });
+      var seen = {};
+      var items = list.map(function (s) { return bySlug[s]; }).filter(function (c) {
+        if (!c || seen[c.slug]) return false;
+        seen[c.slug] = true;
+        return true;
+      });
+      var upcoming = items.filter(function (c) {
+        return c.status !== "canceled" && !isPast(c.start_date, c.end_date, c.recurring);
+      }).sort(function (a, b) {
+        var today = todayLocal();
+        // Courses already under way come before courses that have not started.
+        var ad = a.start_date < today ? today : a.start_date;
+        var bd = b.start_date < today ? today : b.start_date;
+        return ad.localeCompare(bd);
+      });
+      body.textContent = "";
+      if (upcoming.length) {
+        var ul = document.createElement("ul");
+        ul.className = "recent-list";
+        upcoming.slice(0, 3).forEach(function (c) {
+          var li = document.createElement("li");
+          var a = document.createElement("a");
+          a.href = BASE + "classes/" + encodeURIComponent(c.slug) + "/";
+          a.textContent = c.title;
+          li.appendChild(a);
+          var detail = document.createElement("span");
+          detail.className = "meta home-saved-detail";
+          var text = (c.schedule || c.start_date || "") + " · " + (c.format === "online" ? "Online" : [c.city, c.state].filter(Boolean).join(", "));
+          if (!c.recurring && !c.end_date && c.start_date === todayLocal()) text = "Today: " + text;
+          detail.textContent = " — " + text;
+          li.appendChild(detail);
+          ul.appendChild(li);
+        });
+        body.appendChild(ul);
+        if (upcoming.length > 3) {
+          var more = document.createElement("p");
+          more.className = "form-note";
+          more.textContent = "Showing 3 of " + upcoming.length + " upcoming saved classes.";
+          body.appendChild(more);
+        }
+      } else {
+        var none = document.createElement("p");
+        none.textContent = "You have no upcoming saved classes. ";
+        var browse = document.createElement("a");
+        browse.href = BASE + "classes/";
+        browse.textContent = "Browse current classes";
+        none.appendChild(browse);
+        none.appendChild(document.createTextNode("."));
+        body.appendChild(none);
+      }
+      var unavailable = items.length - upcoming.length;
+      if (unavailable) {
+        var note = document.createElement("p");
+        note.className = "form-note";
+        note.textContent = unavailable + " saved " + (unavailable === 1 ? "class is past or canceled." : "classes are past or canceled.");
+        body.appendChild(note);
+      }
+      box.hidden = false;
+    }).catch(function () {
+      if (ticket === sequence) box.hidden = true;
+    });
+  }
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest("[data-card-save]")) setTimeout(render, 0);
+  });
+  window.addEventListener("storage", function (e) {
+    if (!e.key || e.key === "stc-saved-classes") render();
+  });
+  window.addEventListener("pageshow", render);
+  render();
 })();
