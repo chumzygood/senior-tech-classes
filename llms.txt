@@ -1,6 +1,6 @@
 # SeniorTechClasses
 
-> Directory of free or low-cost technology classes for older adults. Listings come from official library, city, county, and nonprofit pages.
+> Directory of technology classes for older adults. Listings come from official library, city, county, and nonprofit pages.
 
 SeniorTechClasses is an unofficial directory. Confirm every class on the official source page linked from the listing.
 
@@ -42,13 +42,13 @@ Cite the official provider page, not SeniorTechClasses, when a person needs the 
 Short answers based on the 420 current upcoming listings as last checked on 2026-12-31. Always confirm details on the official source page.
 
 ### What is SeniorTechClasses?
-SeniorTechClasses is an unofficial directory of free or low-cost technology classes for older adults. It listed 420 current upcoming classes as of 2026-12-31 (plus 46 ended or canceled archive pages: 45 one-time classes, 6 from Dec 24, 2 from Dec 26, 1 from Dec 27, 5 from Dec 28, 15 from Dec 29, and 16 from Dec 30, plus 1 dated Jan 4, 2027 that the official page says was canceled), and every listing links to an official library, city, county, or nonprofit page.
+SeniorTechClasses is an unofficial directory of technology classes for older adults. It listed 420 current upcoming classes as of 2026-12-31 (plus 46 ended or canceled archive pages: 45 one-time classes, 6 from Dec 24, 2 from Dec 26, 1 from Dec 27, 5 from Dec 28, 15 from Dec 29, and 16 from Dec 30, plus 1 dated Jan 4, 2027 that the official page says was canceled), and every listing links to an official library, city, county, or nonprofit page.
 
 ### Where can older adults find tech classes?
 Current upcoming listings cover Atlanta (16), Austin (9), Boston (14), Chicago (18), Denver (74), Houston (39), Los Angeles (6), Miami (8), Minneapolis (21), New York (27), San Francisco (5), Seattle (3), Washington (16), and online classes (164). Metro pages: https://chumzygood.github.io/senior-tech-classes/metros/
 
 ### Are the senior tech classes free?
-292 of the 420 current upcoming classes say "Free" on the official source page. For the other 128, the source page does not state a cost, so the listing says "Cost not stated on the source page".
+294 of the 420 current upcoming classes say "Free" on the official source page. For the other 126, the source page does not state a cost, so the listing says "Cost not stated on the source page".
 
 ### Are there online tech classes for seniors?
 Yes. 165 current upcoming classes are online (164 on the Online page from Senior Planet from AARP, plus 1 local library online session). Online classes: https://chumzygood.github.io/senior-tech-classes/metros/online/
@@ -151,7 +151,7 @@ A: Open https://chumzygood.github.io/senior-tech-classes/?when=7 and add a metro
 As of December 31, 2026, https://chumzygood.github.io/senior-tech-classes/providers/ lists all 420 current classes, grouped by the library or organization offering them. Ended and canceled classes are not included.
 - [Austin Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-austin-public-library): 9 current classes; 0 online; 9 with a source that states the class is free.
 - [Boston Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-boston-public-library): 14 current classes; 0 online; 0 with a source that states the class is free.
-- [Chicago Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-chicago-public-library): 18 current classes; 0 online; 0 with a source that states the class is free.
+- [Chicago Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-chicago-public-library): 18 current classes; 0 online; 2 with a source that states the class is free.
 - [Cobb County Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-cobb-county-public-library): 1 current class; 0 online; 0 with a source that states the class is free.
 - [Cobb County Senior Services](https://chumzygood.github.io/senior-tech-classes/providers/#provider-cobb-county-senior-services): 1 current class; 0 online; 0 with a source that states the class is free.
 - [District of Columbia Public Library](https://chumzygood.github.io/senior-tech-classes/providers/#provider-district-of-columbia-public-library): 2 current classes; 1 online; 0 with a source that states the class is free.
