@@ -1,11 +1,11 @@
 {
   "site": "SeniorTechClasses",
   "generated": "2026-12-24",
-  "last_checked": "2026-12-31",
-  "as_of": "late December 2026",
+  "last_checked": "2027-01-01",
+  "as_of": "early January 2027",
   "rule": "Official sources only. A class is listed only when the fetched source page confirmed the title, a senior audience, and an upcoming or recurring schedule.",
   "counts": {
-    "classes": 466,
+    "classes": 473,
     "metros": 14
   },
   "metros": [
@@ -52,7 +52,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -81,7 +81,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -110,7 +110,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -139,7 +139,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -168,7 +168,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -197,7 +197,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -228,7 +228,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -258,7 +258,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -290,7 +290,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -323,7 +323,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -353,7 +353,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -385,7 +385,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -414,7 +414,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -443,7 +443,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -472,7 +472,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -504,7 +504,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -535,7 +535,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -566,7 +566,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -597,7 +597,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -628,7 +628,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -660,7 +660,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -692,7 +692,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -724,7 +724,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -753,7 +753,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -783,7 +783,7 @@
         "internet",
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -813,7 +813,7 @@
         "online-safety",
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -842,7 +842,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -872,7 +872,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -902,7 +902,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -934,7 +934,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -965,7 +965,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -996,7 +996,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1028,7 +1028,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1060,7 +1060,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1089,7 +1089,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1118,7 +1118,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1147,7 +1147,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1176,7 +1176,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1205,7 +1205,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1234,7 +1234,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1263,7 +1263,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1292,7 +1292,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1322,7 +1322,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -1351,7 +1351,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -1380,7 +1380,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -1411,7 +1411,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1440,7 +1440,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1470,7 +1470,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1499,7 +1499,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1528,7 +1528,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1557,7 +1557,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -1586,7 +1586,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -1618,7 +1618,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1647,7 +1647,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1679,7 +1679,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1709,7 +1709,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1748,7 +1748,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1785,7 +1785,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1814,7 +1814,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1844,7 +1844,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1881,7 +1881,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -1914,7 +1914,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1946,7 +1946,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -1976,7 +1976,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2008,7 +2008,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false,
       "status": "canceled"
@@ -2038,7 +2038,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2067,7 +2067,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2097,7 +2097,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2126,7 +2126,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2164,7 +2164,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": true
     },
@@ -2201,7 +2201,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": true
     },
@@ -2240,7 +2240,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": true
     },
@@ -2270,7 +2270,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -2308,7 +2308,7 @@
         "internet",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": true
     },
@@ -2337,7 +2337,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -2366,7 +2366,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -2396,7 +2396,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -2425,7 +2425,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2457,7 +2457,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2486,7 +2486,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2523,7 +2523,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2560,7 +2560,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2589,7 +2589,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2618,7 +2618,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2656,7 +2656,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2693,7 +2693,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2730,7 +2730,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2769,7 +2769,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -2802,7 +2802,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2831,7 +2831,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2862,7 +2862,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2892,7 +2892,7 @@
         "computer-basics",
         "excel"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2923,7 +2923,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2954,7 +2954,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -2986,7 +2986,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3015,7 +3015,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3044,7 +3044,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3073,7 +3073,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3102,7 +3102,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3131,7 +3131,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3160,7 +3160,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3190,7 +3190,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3219,7 +3219,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3248,7 +3248,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3286,7 +3286,7 @@
         "internet",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": true
     },
@@ -3326,7 +3326,7 @@
         "internet",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": true
     },
@@ -3356,7 +3356,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -3385,7 +3385,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -3414,7 +3414,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -3443,7 +3443,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3475,7 +3475,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3505,7 +3505,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3542,7 +3542,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -3579,7 +3579,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -3608,7 +3608,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3645,7 +3645,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -3676,7 +3676,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3708,7 +3708,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3739,7 +3739,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3768,7 +3768,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3798,7 +3798,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3827,7 +3827,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3856,7 +3856,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3885,7 +3885,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -3914,7 +3914,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -3944,7 +3944,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -3976,7 +3976,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -4008,7 +4008,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4037,7 +4037,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4067,7 +4067,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4105,7 +4105,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4136,7 +4136,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4165,7 +4165,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4195,7 +4195,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4225,7 +4225,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4254,7 +4254,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4283,7 +4283,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4312,7 +4312,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4342,7 +4342,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4371,7 +4371,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4401,7 +4401,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -4430,7 +4430,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4460,7 +4460,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4489,7 +4489,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4519,7 +4519,7 @@
         "online-safety",
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4549,7 +4549,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4580,7 +4580,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4609,7 +4609,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4639,7 +4639,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4668,7 +4668,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4700,7 +4700,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4729,7 +4729,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4758,7 +4758,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4787,7 +4787,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4816,7 +4816,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4845,7 +4845,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -4874,7 +4874,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4904,7 +4904,7 @@
         "smartphones",
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4933,7 +4933,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -4965,7 +4965,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -4995,7 +4995,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5024,7 +5024,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5057,7 +5057,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5086,7 +5086,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -5115,7 +5115,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -5147,7 +5147,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5176,7 +5176,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5206,7 +5206,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5238,7 +5238,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5268,7 +5268,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5306,7 +5306,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5345,7 +5345,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5382,7 +5382,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5414,7 +5414,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5443,7 +5443,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5472,7 +5472,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5502,7 +5502,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5531,7 +5531,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5560,7 +5560,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5589,7 +5589,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -5618,7 +5618,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -5647,7 +5647,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -5677,7 +5677,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -5706,7 +5706,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5738,7 +5738,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5767,7 +5767,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5796,7 +5796,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5829,7 +5829,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5858,7 +5858,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5888,7 +5888,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -5927,7 +5927,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -5964,7 +5964,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -6001,7 +6001,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -6031,7 +6031,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6060,7 +6060,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6089,7 +6089,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6118,7 +6118,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6148,7 +6148,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6177,7 +6177,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6207,7 +6207,7 @@
         "ai",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -6237,7 +6237,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -6266,7 +6266,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -6295,7 +6295,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -6324,7 +6324,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -6355,7 +6355,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -6386,7 +6386,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -6418,7 +6418,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -6450,8 +6450,41 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
+      "recurring": false
+    },
+    {
+      "id": "hcpl-6b368eb9a2cc91003a5a7267",
+      "slug": "hcpl-6b368eb9a2cc91003a5a7267-c779a090",
+      "title": "Computer Basics with Harris County Universal Services",
+      "provider": "Harris County Public Library",
+      "city": "Houston",
+      "state": "TX",
+      "metro": "Houston",
+      "metro_slug": "houston",
+      "venue": "Clear Lake City-County Freeman Branch Library",
+      "format": "in-person",
+      "schedule": "Tuesday, January 12, 2027, 1:30pm \u2013 3:00pm",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a7267",
+      "source_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a7267",
+      "source_name": "Harris County Public Library",
+      "source_type": "public library calendar",
+      "audience": "Computers & Technology Adults Senior Adults English",
+      "description": "Harris County Universal Services' mission is to empower residents with the skills and confidence they need to use technology safely and effectively. The team offers beginner friendly computer lessons designed for older adults, those new to computers, and those who would just like a refresher and would like to brush up on their computer knowledge. This six week workshop will cover computer basics in the following modules: Module 1: Introduction to Computers \u2013 What a computer is, its parts, and how it works Module 2: Memory & Storage \u2013 Understanding files, folders, and saving documents Module 3: Using Applications \u2013 Hands-on practice with Word, Excel, web browsers, and email Module 4: Internet Basics \u2013 Searching safely online, avoiding scams, and protecting personal information Module 5: Taking Care of Your Computer \u2013 Tips to keep your device running smoothly Module 6: Navigating Windows \u2013 Learning the desktop, menus, and settings step-by-step Patrons will only need to register once to attend all six modules. This class will be taught in the 2nd floor Computer Lab.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "excel",
+        "online-safety",
+        "internet"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -6480,7 +6513,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6509,7 +6542,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6538,7 +6571,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6567,7 +6600,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6596,7 +6629,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6625,7 +6658,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6654,7 +6687,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6683,7 +6716,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6712,7 +6745,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -6741,7 +6774,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -6770,7 +6803,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -6799,7 +6832,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -6831,7 +6864,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -6863,7 +6896,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -6894,7 +6927,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -6925,7 +6958,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -6954,7 +6987,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -6984,7 +7017,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7014,7 +7047,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7043,7 +7076,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7072,7 +7105,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7101,7 +7134,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7130,7 +7163,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7159,7 +7192,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7188,7 +7221,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -7217,7 +7250,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7246,7 +7279,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7275,7 +7308,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7304,7 +7337,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7333,7 +7366,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7362,7 +7395,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7392,7 +7425,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -7424,7 +7457,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -7454,7 +7487,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7486,7 +7519,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7515,7 +7548,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7552,7 +7585,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -7581,7 +7614,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7610,7 +7643,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7639,7 +7672,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7668,7 +7701,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7697,7 +7730,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7726,7 +7759,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7755,7 +7788,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -7787,7 +7820,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -7817,7 +7850,7 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7847,9 +7880,10 @@
         "smartphones",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
-      "recurring": false
+      "recurring": false,
+      "status": "canceled"
     },
     {
       "id": "atlanta-computer-basics-2027-01-19-south-cobb-regional-library",
@@ -7876,7 +7910,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7905,7 +7939,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7937,7 +7971,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7967,7 +8001,7 @@
         "ai",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -7996,7 +8030,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8025,7 +8059,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8058,7 +8092,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8087,7 +8121,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8117,7 +8151,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8146,7 +8180,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8176,7 +8210,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8205,7 +8239,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8234,7 +8268,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8263,7 +8297,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8292,7 +8326,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8321,7 +8355,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8350,7 +8384,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -8380,7 +8414,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -8410,7 +8444,7 @@
         "online-safety",
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -8439,8 +8473,41 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
+      "recurring": false
+    },
+    {
+      "id": "hcpl-6b368eb9a2cc91003a5a7268",
+      "slug": "hcpl-6b368eb9a2cc91003a5a7268-63c9fd7a",
+      "title": "Computer Basics with Harris County Universal Services",
+      "provider": "Harris County Public Library",
+      "city": "Houston",
+      "state": "TX",
+      "metro": "Houston",
+      "metro_slug": "houston",
+      "venue": "Clear Lake City-County Freeman Branch Library",
+      "format": "in-person",
+      "schedule": "Tuesday, January 19, 2027, 1:30pm \u2013 3:00pm",
+      "start_date": "2027-01-19",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a7268",
+      "source_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a7268",
+      "source_name": "Harris County Public Library",
+      "source_type": "public library calendar",
+      "audience": "Computers & Technology Adults Senior Adults English",
+      "description": "Harris County Universal Services' mission is to empower residents with the skills and confidence they need to use technology safely and effectively. The team offers beginner friendly computer lessons designed for older adults, those new to computers, and those who would just like a refresher and would like to brush up on their computer knowledge. This six week workshop will cover computer basics in the following modules: Module 1: Introduction to Computers \u2013 What a computer is, its parts, and how it works Module 2: Memory & Storage \u2013 Understanding files, folders, and saving documents Module 3: Using Applications \u2013 Hands-on practice with Word, Excel, web browsers, and email Module 4: Internet Basics \u2013 Searching safely online, avoiding scams, and protecting personal information Module 5: Taking Care of Your Computer \u2013 Tips to keep your device running smoothly Module 6: Navigating Windows \u2013 Learning the desktop, menus, and settings step-by-step Patrons will only need to register once to attend all six modules. This class will be taught in the 2nd floor Computer Lab.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "excel",
+        "online-safety",
+        "internet"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -8469,7 +8536,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8498,7 +8565,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8527,7 +8594,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8556,7 +8623,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8585,7 +8652,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8614,7 +8681,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8643,7 +8710,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8672,7 +8739,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8701,7 +8768,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -8731,7 +8798,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -8761,7 +8828,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -8790,7 +8857,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8819,7 +8886,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8848,7 +8915,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8877,7 +8944,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8906,7 +8973,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8936,7 +9003,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8965,7 +9032,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -8994,7 +9061,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9023,7 +9090,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9052,7 +9119,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -9081,7 +9148,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9110,7 +9177,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9139,7 +9206,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9171,7 +9238,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -9201,7 +9268,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -9230,7 +9297,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9259,7 +9326,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9288,7 +9355,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9318,7 +9385,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9347,7 +9414,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9376,7 +9443,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9405,7 +9472,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9434,7 +9501,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9463,7 +9530,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9493,7 +9560,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9523,7 +9590,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9553,7 +9620,7 @@
         "internet",
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9582,7 +9649,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9611,8 +9678,38 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
+      "recurring": false
+    },
+    {
+      "id": "austin-7792629",
+      "slug": "austin-7792629-cec2583c",
+      "title": "Digital Literacy Class for Older Adults: Intro to AI",
+      "provider": "Austin Public Library",
+      "city": "Austin",
+      "state": "TX",
+      "metro": "Austin",
+      "metro_slug": "austin",
+      "venue": "Spicewood Springs Branch",
+      "format": "in-person",
+      "schedule": "Sunday, January 24, 2027, 1:00 PM to 2:30 PM",
+      "start_date": "2027-01-24",
+      "end_date": null,
+      "cost": "Free",
+      "cost_stated": true,
+      "registration_url": "https://library.austintexas.gov/event/tech-time/digital-literacy-class-older-adults-intro-ai-7792629",
+      "source_url": "https://library.austintexas.gov/event/tech-time/digital-literacy-class-older-adults-intro-ai-7792629",
+      "source_name": "Austin Public Library",
+      "source_type": "public library calendar",
+      "audience": "Adults ages 55+, as listed on the library calendar",
+      "description": "Want to stay connected and informed in this fast-paced technological world? Want to learn more about AI from an expert? This is the class you don't want to miss! You will learn new skills, discover tips and tricks, and receive personal 1-on-1 help on your phone or laptop. If you don't have a device, just bring your questions and learn something new. Learn to download books and use digital Library resources.",
+      "topics": [
+        "ai",
+        "tech-help"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -9640,7 +9737,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9669,7 +9766,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9698,7 +9795,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9727,7 +9824,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9756,7 +9853,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9785,7 +9882,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9815,7 +9912,7 @@
         "smartphones",
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9845,7 +9942,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9874,7 +9971,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -9903,7 +10000,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9935,7 +10032,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9964,7 +10061,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -9993,7 +10090,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10026,7 +10123,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10055,7 +10152,7 @@
       "topics": [
         "excel"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10084,7 +10181,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10113,7 +10210,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -10142,7 +10239,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -10171,7 +10268,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -10201,7 +10298,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -10231,7 +10328,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -10260,8 +10357,41 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
+      "recurring": false
+    },
+    {
+      "id": "hcpl-6b368eb9a2cc91003a5a7269",
+      "slug": "hcpl-6b368eb9a2cc91003a5a7269-950fd1c3",
+      "title": "Computer Basics with Harris County Universal Services",
+      "provider": "Harris County Public Library",
+      "city": "Houston",
+      "state": "TX",
+      "metro": "Houston",
+      "metro_slug": "houston",
+      "venue": "Clear Lake City-County Freeman Branch Library",
+      "format": "in-person",
+      "schedule": "Tuesday, January 26, 2027, 1:30pm \u2013 3:00pm",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a7269",
+      "source_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a7269",
+      "source_name": "Harris County Public Library",
+      "source_type": "public library calendar",
+      "audience": "Computers & Technology Adults Senior Adults English",
+      "description": "Harris County Universal Services' mission is to empower residents with the skills and confidence they need to use technology safely and effectively. The team offers beginner friendly computer lessons designed for older adults, those new to computers, and those who would just like a refresher and would like to brush up on their computer knowledge. This six week workshop will cover computer basics in the following modules: Module 1: Introduction to Computers \u2013 What a computer is, its parts, and how it works Module 2: Memory & Storage \u2013 Understanding files, folders, and saving documents Module 3: Using Applications \u2013 Hands-on practice with Word, Excel, web browsers, and email Module 4: Internet Basics \u2013 Searching safely online, avoiding scams, and protecting personal information Module 5: Taking Care of Your Computer \u2013 Tips to keep your device running smoothly Module 6: Navigating Windows \u2013 Learning the desktop, menus, and settings step-by-step Patrons will only need to register once to attend all six modules. This class will be taught in the 2nd floor Computer Lab.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "excel",
+        "online-safety",
+        "internet"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -10290,7 +10420,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10319,7 +10449,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10348,7 +10478,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10377,7 +10507,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10406,7 +10536,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10435,7 +10565,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10465,7 +10595,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10494,7 +10624,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10523,7 +10653,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -10552,7 +10682,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -10581,7 +10711,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -10610,7 +10740,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -10642,7 +10772,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -10672,7 +10802,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -10701,7 +10831,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10730,7 +10860,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -10759,7 +10889,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10788,7 +10918,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10817,7 +10947,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10846,7 +10976,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -10875,7 +11005,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -10904,7 +11034,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -10933,7 +11063,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -10962,7 +11092,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -10991,7 +11121,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -11021,7 +11151,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11050,7 +11180,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11079,7 +11209,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11108,7 +11238,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11140,7 +11270,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -11170,7 +11300,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -11200,7 +11330,7 @@
         "computer-basics",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11229,7 +11359,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11258,7 +11388,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11287,7 +11417,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11316,7 +11446,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11346,7 +11476,7 @@
         "smartphones",
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11375,7 +11505,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11404,7 +11534,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11433,7 +11563,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11462,7 +11592,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11491,7 +11621,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11520,7 +11650,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11549,7 +11679,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-25",
       "recurring": false
     },
@@ -11578,7 +11708,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11607,7 +11737,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11636,7 +11766,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11665,7 +11795,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11695,7 +11825,7 @@
         "online-safety",
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11724,7 +11854,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11753,7 +11883,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11783,7 +11913,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -11812,7 +11942,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11844,7 +11974,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11873,7 +12003,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11902,7 +12032,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11931,7 +12061,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11960,7 +12090,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -11989,7 +12119,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12018,7 +12148,7 @@
       "topics": [
         "online-safety"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12047,7 +12177,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -12078,7 +12208,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -12109,8 +12239,41 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
+      "recurring": false
+    },
+    {
+      "id": "hcpl-6b368eb9a2cc91003a5a726a",
+      "slug": "hcpl-6b368eb9a2cc91003a5a726a-7c04c849",
+      "title": "Computer Basics with Harris County Universal Services",
+      "provider": "Harris County Public Library",
+      "city": "Houston",
+      "state": "TX",
+      "metro": "Houston",
+      "metro_slug": "houston",
+      "venue": "Clear Lake City-County Freeman Branch Library",
+      "format": "in-person",
+      "schedule": "Tuesday, February 2, 2027, 1:30pm \u2013 3:00pm",
+      "start_date": "2027-02-02",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a726a",
+      "source_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a726a",
+      "source_name": "Harris County Public Library",
+      "source_type": "public library calendar",
+      "audience": "Computers & Technology Adults Senior Adults English",
+      "description": "Harris County Universal Services' mission is to empower residents with the skills and confidence they need to use technology safely and effectively. The team offers beginner friendly computer lessons designed for older adults, those new to computers, and those who would just like a refresher and would like to brush up on their computer knowledge. This six week workshop will cover computer basics in the following modules: Module 1: Introduction to Computers \u2013 What a computer is, its parts, and how it works Module 2: Memory & Storage \u2013 Understanding files, folders, and saving documents Module 3: Using Applications \u2013 Hands-on practice with Word, Excel, web browsers, and email Module 4: Internet Basics \u2013 Searching safely online, avoiding scams, and protecting personal information Module 5: Taking Care of Your Computer \u2013 Tips to keep your device running smoothly Module 6: Navigating Windows \u2013 Learning the desktop, menus, and settings step-by-step Patrons will only need to register once to attend all six modules. This class will be taught in the 2nd floor Computer Lab.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "excel",
+        "online-safety",
+        "internet"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -12138,7 +12301,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -12168,7 +12331,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12197,7 +12360,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -12227,7 +12390,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -12256,7 +12419,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12289,7 +12452,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12318,7 +12481,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12347,7 +12510,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12376,7 +12539,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12405,7 +12568,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12434,7 +12597,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12463,7 +12626,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12492,7 +12655,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -12523,7 +12686,7 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -12554,8 +12717,41 @@
         "email",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
+      "recurring": false
+    },
+    {
+      "id": "hcpl-6b368eb9a2cc91003a5a726b",
+      "slug": "hcpl-6b368eb9a2cc91003a5a726b-b34ce787",
+      "title": "Computer Basics with Harris County Universal Services",
+      "provider": "Harris County Public Library",
+      "city": "Houston",
+      "state": "TX",
+      "metro": "Houston",
+      "metro_slug": "houston",
+      "venue": "Clear Lake City-County Freeman Branch Library",
+      "format": "in-person",
+      "schedule": "Tuesday, February 9, 2027, 1:30pm \u2013 3:00pm",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a726b",
+      "source_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a726b",
+      "source_name": "Harris County Public Library",
+      "source_type": "public library calendar",
+      "audience": "Computers & Technology Adults Senior Adults English",
+      "description": "Harris County Universal Services' mission is to empower residents with the skills and confidence they need to use technology safely and effectively. The team offers beginner friendly computer lessons designed for older adults, those new to computers, and those who would just like a refresher and would like to brush up on their computer knowledge. This six week workshop will cover computer basics in the following modules: Module 1: Introduction to Computers \u2013 What a computer is, its parts, and how it works Module 2: Memory & Storage \u2013 Understanding files, folders, and saving documents Module 3: Using Applications \u2013 Hands-on practice with Word, Excel, web browsers, and email Module 4: Internet Basics \u2013 Searching safely online, avoiding scams, and protecting personal information Module 5: Taking Care of Your Computer \u2013 Tips to keep your device running smoothly Module 6: Navigating Windows \u2013 Learning the desktop, menus, and settings step-by-step Patrons will only need to register once to attend all six modules. This class will be taught in the 2nd floor Computer Lab.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "excel",
+        "online-safety",
+        "internet"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -12583,7 +12779,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12612,7 +12808,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12641,7 +12837,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -12670,7 +12866,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -12700,7 +12896,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -12729,7 +12925,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -12758,7 +12954,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12791,7 +12987,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -12820,7 +13016,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -12858,7 +13054,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -12897,7 +13093,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -12934,7 +13130,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -12971,7 +13167,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13008,7 +13204,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13047,7 +13243,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13076,7 +13272,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-29",
       "recurring": false
     },
@@ -13108,8 +13304,41 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
+      "recurring": false
+    },
+    {
+      "id": "hcpl-6b368eb9a2cc91003a5a726c",
+      "slug": "hcpl-6b368eb9a2cc91003a5a726c-4248ca14",
+      "title": "Computer Basics with Harris County Universal Services",
+      "provider": "Harris County Public Library",
+      "city": "Houston",
+      "state": "TX",
+      "metro": "Houston",
+      "metro_slug": "houston",
+      "venue": "Clear Lake City-County Freeman Branch Library",
+      "format": "in-person",
+      "schedule": "Tuesday, February 16, 2027, 1:30pm \u2013 3:00pm",
+      "start_date": "2027-02-16",
+      "end_date": null,
+      "cost": null,
+      "cost_stated": false,
+      "registration_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a726c",
+      "source_url": "https://hcpl.bibliocommons.com/v2/events/6b368eb9a2cc91003a5a726c",
+      "source_name": "Harris County Public Library",
+      "source_type": "public library calendar",
+      "audience": "Computers & Technology Adults Senior Adults English",
+      "description": "Harris County Universal Services' mission is to empower residents with the skills and confidence they need to use technology safely and effectively. The team offers beginner friendly computer lessons designed for older adults, those new to computers, and those who would just like a refresher and would like to brush up on their computer knowledge. This six week workshop will cover computer basics in the following modules: Module 1: Introduction to Computers \u2013 What a computer is, its parts, and how it works Module 2: Memory & Storage \u2013 Understanding files, folders, and saving documents Module 3: Using Applications \u2013 Hands-on practice with Word, Excel, web browsers, and email Module 4: Internet Basics \u2013 Searching safely online, avoiding scams, and protecting personal information Module 5: Taking Care of Your Computer \u2013 Tips to keep your device running smoothly Module 6: Navigating Windows \u2013 Learning the desktop, menus, and settings step-by-step Patrons will only need to register once to attend all six modules. This class will be taught in the 2nd floor Computer Lab.",
+      "topics": [
+        "computer-basics",
+        "email",
+        "excel",
+        "online-safety",
+        "internet"
+      ],
+      "last_checked": "2027-01-01",
+      "first_added": "2027-01-01",
       "recurring": false
     },
     {
@@ -13145,7 +13374,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13182,7 +13411,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13219,7 +13448,7 @@
       "topics": [
         "ai"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13257,7 +13486,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13295,7 +13524,7 @@
         "email",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13332,7 +13561,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13369,7 +13598,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": true
     },
@@ -13400,7 +13629,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -13430,7 +13659,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -13459,7 +13688,7 @@
       "topics": [
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13488,7 +13717,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -13518,7 +13747,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -13547,7 +13776,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13577,7 +13806,7 @@
         "excel",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13610,7 +13839,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -13639,7 +13868,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -13668,7 +13897,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13697,7 +13926,7 @@
       "topics": [
         "computer-basics"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-28",
       "recurring": false
     },
@@ -13727,7 +13956,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -13756,7 +13985,7 @@
       "topics": [
         "smartphones"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13786,7 +14015,7 @@
         "excel",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13819,7 +14048,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -13849,7 +14078,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -13882,7 +14111,7 @@
         "internet",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13911,7 +14140,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -13944,7 +14173,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -13974,7 +14203,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -14003,7 +14232,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -14032,7 +14261,7 @@
       "topics": [
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-24",
       "recurring": false
     },
@@ -14065,7 +14294,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -14095,7 +14324,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -14125,7 +14354,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     },
@@ -14158,7 +14387,7 @@
         "online-safety",
         "internet"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-31",
       "recurring": false
     },
@@ -14188,7 +14417,7 @@
         "computer-basics",
         "tech-help"
       ],
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "first_added": "2026-12-30",
       "recurring": false
     }
